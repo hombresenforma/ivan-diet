@@ -242,55 +242,99 @@ const foodDatabase = {
     "originalBaseRecipeId": "ext_fruta_densa_pltano_manzana_pera"
   },
   "p1_m0": {
-    "name": "Tostada de Centeno con Queso Cottage y Cherries",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68792fea2035ba213493e87e.png",
-    "calories": 193,
-    "protein": 13,
-    "carbs": 25.3,
-    "fats": 4.1000000000000005,
+    "name": "Tostadas francesas con skyr y fresas",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/tostadas-francesas-skyr-fresas.jpg",
+    "calories": 411.3,
+    "protein": 31.419999999999998,
+    "carbs": 37.34,
+    "fats": 14.38,
     "ingredients": [
       {
-        "name": "Tostada de Pan de Centeno",
-        "quantity": "1",
-        "unit": "rebanada",
-        "calories": 108,
-        "protein": 3.5999999999999996,
-        "carbs": 20,
-        "fats": 1.2,
-        "baseCalories": 108,
-        "baseProtein": 3.5999999999999996,
-        "baseCarbs": 20,
-        "baseFats": 1.2
-      },
-      {
-        "name": "Tomates Cherry",
+        "name": "Pan integral",
         "quantity": "50",
         "unit": "g",
-        "calories": 15,
-        "protein": 1,
-        "carbs": 2.5,
-        "fats": 0.1,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
+        "category": "cereals",
+        "calories": 125,
+        "baseCalories": 2.5,
+        "protein": 5,
+        "baseProtein": 0.1,
+        "carbs": 21.5,
+        "baseCarbs": 0.43,
+        "fats": 2,
+        "baseFats": 0.04
+      },
+      {
+        "name": "Huevo",
+        "quantity": "1",
+        "unit": "ud",
+        "category": "eggs",
+        "calories": 78,
+        "baseCalories": 78,
+        "protein": 6.5,
+        "baseProtein": 6.5,
+        "carbs": 0.5,
+        "baseCarbs": 0.5,
+        "fats": 5.5,
+        "baseFats": 5.5
+      },
+      {
+        "name": "Leche semidesnatada",
+        "quantity": "80",
+        "unit": "g",
+        "category": "dairy",
+        "calories": 36.800000000000004,
+        "baseCalories": 0.46,
+        "protein": 2.72,
+        "baseProtein": 0.034,
+        "carbs": 3.84,
+        "baseCarbs": 0.048,
+        "fats": 1.28,
+        "baseFats": 0.016
+      },
+      {
+        "name": "Skyr natural",
+        "quantity": "150",
+        "unit": "g",
+        "category": "dairy",
+        "calories": 94.5,
+        "baseCalories": 0.63,
+        "protein": 16.5,
+        "baseProtein": 0.11,
+        "carbs": 6,
+        "baseCarbs": 0.04,
+        "fats": 0.3,
         "baseFats": 0.002
       },
       {
-        "name": "Queso Cottage",
-        "quantity": "70",
+        "name": "Fresas",
+        "quantity": "100",
         "unit": "g",
-        "calories": 70,
-        "protein": 8.4,
-        "carbs": 2.8000000000000003,
-        "fats": 2.8000000000000003,
-        "baseCalories": 1,
-        "baseProtein": 0.12,
-        "baseCarbs": 0.04,
-        "baseFats": 0.04
+        "category": "fruit",
+        "calories": 32,
+        "baseCalories": 0.32,
+        "protein": 0.7,
+        "baseProtein": 0.006999999999999999,
+        "carbs": 5.5,
+        "baseCarbs": 0.055,
+        "fats": 0.3,
+        "baseFats": 0.003
+      },
+      {
+        "name": "Aceite de oliva virgen extra",
+        "quantity": "5",
+        "unit": "g",
+        "category": "oil",
+        "calories": 45,
+        "baseCalories": 9,
+        "protein": 0,
+        "baseProtein": 0,
+        "carbs": 0,
+        "baseCarbs": 0,
+        "fats": 5,
+        "baseFats": 1
       }
     ],
-    "preparation": "1. Tostar el pan de centeno. 2. Untar el queso cottage sobre las tostadas y añadir los cherries por encima con especias.",
-    "originalBaseRecipeId": "des_tostada_de_centeno_con_queso_cottage_y_cherries"
+    "preparation": "1. Batir el huevo con la leche, empapar el pan y dorar en sartén con el aceite medido hasta que el huevo esté bien cuajado. 2. Servir con skyr y fresas."
   },
   "p1_m2": {
     "name": "Patatas Cocidas con Salteado de Verduras y Hamburguesa a la plancha",
@@ -408,68 +452,43 @@ const foodDatabase = {
     "originalBaseRecipeId": ""
   },
   "p1_m4": {
-    "name": "Sandwich Vegetal de Jamón York",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cd5829b0c67f95e9a8e7e.png",
-    "calories": 324,
-    "protein": 16.6,
-    "carbs": 35.2,
-    "fats": 12.759999999999998,
+    "name": "Hummus Casero con Palitos de Zanahoria",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/prueba-chatgpt/hummus-zanahoria.jpg",
+    "calories": 238.25,
+    "protein": 10.55,
+    "carbs": 25.075,
+    "fats": 12.15,
     "ingredients": [
       {
-        "name": "Pan de Centeno",
-        "quantity": "2",
-        "unit": "rebanada(s)",
-        "calories": 162,
-        "protein": 5.3999999999999995,
-        "carbs": 30,
-        "fats": 1.7999999999999998,
-        "baseCalories": 81,
-        "baseProtein": 2.6999999999999997,
-        "baseCarbs": 15,
-        "baseFats": 0.8999999999999999
+        "name": "Hummus",
+        "quantity": "125",
+        "unit": "g",
+        "category": "legumes",
+        "calories": 207.5,
+        "protein": 9.875,
+        "carbs": 17.875,
+        "fats": 12,
+        "baseCalories": 1.66,
+        "baseProtein": 0.079,
+        "baseCarbs": 0.143,
+        "baseFats": 0.096
       },
       {
-        "name": "Jamón York",
-        "quantity": "60",
+        "name": "Zanahoria",
+        "quantity": "75",
         "unit": "g",
-        "calories": 138,
-        "protein": 9.6,
-        "carbs": 1.2,
-        "fats": 10.799999999999999,
-        "baseCalories": 2.3,
-        "baseProtein": 0.16,
-        "baseCarbs": 0.02,
-        "baseFats": 0.18
-      },
-      {
-        "name": "Tomate",
-        "quantity": "50",
-        "unit": "g",
-        "calories": 15,
-        "protein": 1,
-        "carbs": 2.5,
-        "fats": 0.1,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Lechuga",
-        "quantity": "30",
-        "unit": "g",
-        "calories": 9,
-        "protein": 0.6,
-        "carbs": 1.5,
-        "fats": 0.06,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
+        "category": "vegetables",
+        "calories": 30.749999999999996,
+        "protein": 0.6749999999999999,
+        "carbs": 7.2,
+        "fats": 0.15,
+        "baseCalories": 0.41,
+        "baseProtein": 0.009,
+        "baseCarbs": 0.096,
         "baseFats": 0.002
       }
     ],
-    "preparation": "1. Prepara un bocadillo con un par de rebanadas de Pan de Centeno. 2. Añade el Pavo o Jamón York y opcionalmente tomate y lechuga.",
-    "originalBaseRecipeId": "des_sandwich_vegetal_de_jamn_york"
+    "preparation": "1. Cortar la zanahoria en bastones. 2. Servir junto al hummus para mojar."
   },
   "p1_m5": {
     "name": "Frutas Silvestres / Rojas",
@@ -951,29 +970,43 @@ const foodDatabase = {
     "originalBaseRecipeId": "cc_pasta_de_lentejas_con_sofrito_de_ternera_y_cerdo"
   },
   "p3_m4": {
-    "name": "Tostada de Pan Wasa",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68e7f0c3fa127234824855fb.png",
-    "calories": 108,
-    "protein": 3.5999999999999996,
-    "carbs": 20,
-    "fats": 1.2,
+    "name": "Tortita de arroz con crema de almendra",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/tortita-arroz-crema-almendra.jpg",
+    "calories": 122,
+    "protein": 3.3,
+    "carbs": 13.7,
+    "fats": 6.000000000000001,
     "ingredients": [
       {
-        "name": "Pan Wasa",
-        "quantity": "4",
-        "unit": "rebanada(s)",
-        "calories": 108,
-        "protein": 3.5999999999999996,
-        "carbs": 20,
-        "fats": 1.2,
-        "baseCalories": 27,
-        "baseProtein": 0.8999999999999999,
-        "baseCarbs": 5,
-        "baseFats": 0.3
+        "name": "Tortita de arroz",
+        "quantity": "2",
+        "unit": "ud",
+        "category": "cereals",
+        "calories": 60,
+        "protein": 1.2,
+        "carbs": 13,
+        "fats": 0.4,
+        "baseCalories": 30,
+        "baseProtein": 0.6,
+        "baseCarbs": 6.5,
+        "baseFats": 0.2
+      },
+      {
+        "name": "Crema de almendra 100%",
+        "quantity": "10",
+        "unit": "g",
+        "category": "nuts",
+        "calories": 62,
+        "protein": 2.1,
+        "carbs": 0.7000000000000001,
+        "fats": 5.6000000000000005,
+        "baseCalories": 6.2,
+        "baseProtein": 0.21,
+        "baseCarbs": 0.07,
+        "baseFats": 0.56
       }
     ],
-    "preparation": "1. Servir como base para otros ingredientes o como acompañamiento.",
-    "originalBaseRecipeId": ""
+    "preparation": "1. Untar la crema de almendra sobre la tortita de arroz. 2. Consumir recién preparada para mantener la textura crujiente."
   },
   "intermedio_desayuno": {
     "name": "Pudding de chía alto en proteína",
@@ -1220,19 +1253,19 @@ const foodDatabase = {
     "name": "Ñoquis con ternera y tomate",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/noquis-ternera-tomate.jpg",
     "preparation": "1. Cocer los ñoquis según el envase. 2. Dorar la ternera picada con el aceite, añadir el tomate triturado y cocinar 5–8 minutos. 3. Mezclar con los ñoquis escurridos.",
-    "calories": 788.9,
-    "protein": 45,
-    "carbs": 97.5,
-    "fats": 21.55,
+    "calories": 676.4,
+    "protein": 42.375,
+    "carbs": 75,
+    "fats": 20.8,
     "ingredients": [
       {
         "name": "Ñoquis de patata",
-        "quantity": "300",
+        "quantity": "225",
         "unit": "g",
-        "calories": 450,
-        "protein": 10.500000000000002,
-        "carbs": 90,
-        "fats": 3,
+        "calories": 337.5,
+        "protein": 7.875000000000001,
+        "carbs": 67.5,
+        "fats": 2.25,
         "baseCalories": 1.5,
         "baseProtein": 0.035,
         "baseCarbs": 0.3,
@@ -1809,16 +1842,16 @@ const dailyMenus = [
   {
     "name": "Entreno 2",
     "targetMacros": {
-      "calories": 2300,
-      "protein": 132,
-      "carbs": 260,
-      "fats": 76
+      "calories": 2320,
+      "protein": 142,
+      "carbs": 240,
+      "fats": 85
     },
     "baselineTotals": {
-      "calories": 2298.9,
-      "protein": 132.15,
-      "carbs": 260.25,
-      "fats": 76.36
+      "calories": 2318.95,
+      "protein": 141.89500000000004,
+      "carbs": 239.665,
+      "fats": 85.28000000000002
     },
     "desayuno": [
       "p1_m0"
@@ -1866,16 +1899,16 @@ const dailyMenus = [
   {
     "name": "Libre 2",
     "targetMacros": {
-      "calories": 2050,
-      "protein": 196,
-      "carbs": 84,
-      "fats": 97
+      "calories": 2070,
+      "protein": 195,
+      "carbs": 78,
+      "fats": 102
     },
     "baselineTotals": {
-      "calories": 2052.25,
-      "protein": 195.69000000000003,
-      "carbs": 84.4075,
-      "fats": 97.18249999999999
+      "calories": 2066.25,
+      "protein": 195.39000000000001,
+      "carbs": 78.1075,
+      "fats": 101.98249999999999
     },
     "desayuno": [
       "p3_m0"
