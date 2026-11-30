@@ -5,7 +5,7 @@ const foodDatabase = {
     "calories": 675,
     "protein": 25,
     "carbs": 115,
-    "fats": 12,
+    "fats": 12.2,
     "ingredients": [
       {
         "name": "Copos de Avena",
@@ -53,10 +53,10 @@ const foodDatabase = {
   "p0_m2": {
     "name": "Wok de Verduras con Salmón",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afda0b91eb330dd3d49b2.png",
-    "calories": 494,
+    "calories": 494.2,
     "protein": 41,
     "carbs": 20,
-    "fats": 27,
+    "fats": 26.800000000000004,
     "ingredients": [
       {
         "name": "Tomate",
@@ -143,10 +143,10 @@ const foodDatabase = {
   "p0_m3": {
     "name": "Yogurt Protéico con Frutos Rojos y Secos",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afea2b91eb35e413d4ab6.png",
-    "calories": 265,
-    "protein": 15,
-    "carbs": 19,
-    "fats": 13,
+    "calories": 290,
+    "protein": 15.5,
+    "carbs": 25,
+    "fats": 13.5,
     "ingredients": [
       {
         "name": "Yogur Protéico",
@@ -163,12 +163,12 @@ const foodDatabase = {
       },
       {
         "name": "Frutos Rojos",
-        "quantity": "50",
+        "quantity": "100",
         "unit": "g",
-        "calories": 25,
-        "protein": 0.5,
-        "carbs": 6,
-        "fats": 0.25,
+        "calories": 50,
+        "protein": 1,
+        "carbs": 12,
+        "fats": 0.5,
         "baseCalories": 0.5,
         "baseProtein": 0.01,
         "baseCarbs": 0.12,
@@ -195,8 +195,8 @@ const foodDatabase = {
     "name": "Crema de Cacahuete",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68ee03e1c8952ccb30699d34.png",
     "calories": 180,
-    "protein": 8,
-    "carbs": 4,
+    "protein": 7.5,
+    "carbs": 3.5999999999999996,
     "fats": 15,
     "ingredients": [
       {
@@ -220,9 +220,9 @@ const foodDatabase = {
     "name": "Fruta Densa (Plátano, Manzana, Pera)",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afe4bb91eb325b93d4a82.png",
     "calories": 90,
-    "protein": 1,
-    "carbs": 23,
-    "fats": 0,
+    "protein": 0.75,
+    "carbs": 22.5,
+    "fats": 0.3,
     "ingredients": [
       {
         "name": "Plátano",
@@ -246,8 +246,8 @@ const foodDatabase = {
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68792fea2035ba213493e87e.png",
     "calories": 193,
     "protein": 13,
-    "carbs": 25,
-    "fats": 4,
+    "carbs": 25.3,
+    "fats": 4.1000000000000005,
     "ingredients": [
       {
         "name": "Tostada de Pan de Centeno",
@@ -295,10 +295,10 @@ const foodDatabase = {
   "p1_m2": {
     "name": "Patatas Cocidas con Salteado de Verduras y Hamburguesa a la plancha",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cf8559b0c6709fc9afa98.png",
-    "calories": 583,
+    "calories": 582.5,
     "protein": 32,
-    "carbs": 53,
-    "fats": 27,
+    "carbs": 52.5,
+    "fats": 27.05,
     "ingredients": [
       {
         "name": "Patata",
@@ -373,9 +373,9 @@ const foodDatabase = {
     "name": "Yogur Griego Desnatado con Proteína en Polvo",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68e7efa6d27b18380fc8e8fd.png",
     "calories": 307,
-    "protein": 25,
-    "carbs": 26,
-    "fats": 11,
+    "protein": 24.5,
+    "carbs": 25.75,
+    "fats": 10.6,
     "ingredients": [
       {
         "name": "Yogur Griego Desnatado",
@@ -411,9 +411,9 @@ const foodDatabase = {
     "name": "Sandwich Vegetal de Jamón York",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cd5829b0c67f95e9a8e7e.png",
     "calories": 324,
-    "protein": 17,
-    "carbs": 35,
-    "fats": 13,
+    "protein": 16.6,
+    "carbs": 35.2,
+    "fats": 12.759999999999998,
     "ingredients": [
       {
         "name": "Pan de Centeno",
@@ -472,75 +472,132 @@ const foodDatabase = {
     "originalBaseRecipeId": "des_sandwich_vegetal_de_jamn_york"
   },
   "p1_m5": {
-    "name": "Fruta Densa (Plátano, Manzana, Pera)",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afe4bb91eb325b93d4a82.png",
-    "calories": 90,
-    "protein": 1,
-    "carbs": 23,
-    "fats": 0,
+    "name": "Frutas Silvestres / Rojas",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/684f020655f9650aaa228fc9.png",
+    "preparation": "1. Seleccionar las frutas silvestres o rojas deseadas. 2. Lavar suavemente las frutas bajo un chorro de agua fría. 3. Para fresas: retirar el pedúnculo verde. 4. Consumir directamente como snack o añadir a yogures.",
     "ingredients": [
       {
-        "name": "Manzana",
-        "quantity": "1",
-        "unit": "ud",
-        "calories": 90,
-        "protein": 0.75,
-        "carbs": 22.5,
+        "name": "Uvas",
+        "quantity": "150",
+        "unit": "g",
+        "category": "fruit_dense",
+        "calories": 103.49999999999999,
+        "baseCalories": 0.69,
+        "protein": 1.0499999999999998,
+        "baseProtein": 0.006999999999999999,
+        "carbs": 24,
+        "baseCarbs": 0.16,
         "fats": 0.3,
-        "baseCalories": 90,
-        "baseProtein": 0.75,
-        "baseCarbs": 22.5,
-        "baseFats": 0.3
+        "baseFats": 0.002
       }
     ],
-    "preparation": "1. Seleccionar la fruta densa de preferencia. 2. Para plátanos: pelar la piel y consumir directamente. 3. Para manzanas o peras: lavar bien la fruta. Se puede consumir con piel o pelada.",
-    "originalBaseRecipeId": "ext_fruta_densa_pltano_manzana_pera"
+    "calories": 103.49999999999999,
+    "protein": 1.0499999999999998,
+    "carbs": 24,
+    "fats": 0.3
   },
   "p2_m0": {
-    "name": "Revuelto de Huevos con Jamón",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682ad5e1e819fcb589a8a30e.png",
-    "calories": 366,
-    "protein": 32,
-    "carbs": 2,
-    "fats": 25,
+    "name": "Wrap integral de pollo, huevo y queso",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/wrap-pollo-huevo-queso.jpg",
+    "calories": 488.5,
+    "protein": 48.2,
+    "carbs": 28.05,
+    "fats": 19.475,
     "ingredients": [
       {
-        "name": "Huevos",
-        "quantity": "3",
-        "unit": "ud",
-        "calories": 255.75,
-        "protein": 21.450000000000003,
-        "carbs": 1.8150000000000004,
-        "fats": 18.15,
-        "baseCalories": 85.25,
-        "baseProtein": 7.15,
-        "baseCarbs": 0.6050000000000001,
-        "baseFats": 6.05
-      },
-      {
-        "name": "Jamón Serrano",
+        "name": "Tortilla integral de trigo",
         "quantity": "50",
         "unit": "g",
-        "calories": 110.00000000000001,
-        "protein": 11,
+        "category": "cereals",
+        "calories": 155,
+        "baseCalories": 3.1,
+        "protein": 4.5,
+        "baseProtein": 0.09,
+        "carbs": 25,
+        "baseCarbs": 0.5,
+        "fats": 4,
+        "baseFats": 0.08
+      },
+      {
+        "name": "Pechuga de pollo (cruda)",
+        "quantity": "125",
+        "unit": "g",
+        "category": "poultry",
+        "calories": 137.5,
+        "baseCalories": 1.1,
+        "protein": 28.75,
+        "baseProtein": 0.23,
         "carbs": 0,
-        "fats": 7.000000000000001,
-        "baseCalories": 2.2,
-        "baseProtein": 0.22,
         "baseCarbs": 0,
-        "baseFats": 0.14
+        "fats": 1.875,
+        "baseFats": 0.015
+      },
+      {
+        "name": "Huevo",
+        "quantity": "1",
+        "unit": "ud",
+        "category": "eggs",
+        "calories": 78,
+        "baseCalories": 78,
+        "protein": 6.5,
+        "baseProtein": 6.5,
+        "carbs": 0.5,
+        "baseCarbs": 0.5,
+        "fats": 5.5,
+        "baseFats": 5.5
+      },
+      {
+        "name": "Queso fresco light",
+        "quantity": "40",
+        "unit": "g",
+        "category": "dairy",
+        "calories": 64,
+        "baseCalories": 1.6,
+        "protein": 8,
+        "baseProtein": 0.2,
+        "carbs": 1.2,
+        "baseCarbs": 0.03,
+        "fats": 3,
+        "baseFats": 0.075
+      },
+      {
+        "name": "Tomate",
+        "quantity": "50",
+        "unit": "g",
+        "category": "vegetables",
+        "calories": 9,
+        "baseCalories": 0.18,
+        "protein": 0.45000000000000007,
+        "baseProtein": 0.009000000000000001,
+        "carbs": 1.35,
+        "baseCarbs": 0.027000000000000003,
+        "fats": 0.1,
+        "baseFats": 0.002
+      },
+      {
+        "name": "Aceite de oliva virgen extra",
+        "quantity": "5",
+        "unit": "g",
+        "category": "oil",
+        "calories": 45,
+        "baseCalories": 9,
+        "protein": 0,
+        "baseProtein": 0,
+        "carbs": 0,
+        "baseCarbs": 0,
+        "fats": 5,
+        "baseFats": 1
       }
     ],
-    "preparation": "1. Batir los huevos. 2. Cortar el jamón en taquitos o tiras. 3. Saltear ligeramente el jamón en una sartén con una pizca de aceite (opcional). 4. Verter los huevos batidos y remover constantemente a fuego medio-bajo hasta que cuajen al gusto.",
-    "originalBaseRecipeId": "des_revuelto_de_huevos_con_jamn"
+    "preparation": "1. Cocinar el pollo en tiras y el huevo con el aceite medido. 2. Calentar la tortilla, añadir pollo, huevo, queso y tomate; cerrar y dorar un minuto por cada lado."
   },
   "p2_m2": {
     "name": "Berenjenas Rellenas de Pavo al Horno",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cdf6e7de6638e2767e27.png",
-    "calories": 578,
-    "protein": 62,
-    "carbs": 22,
-    "fats": 23,
+    "calories": 577.5,
+    "protein": 62.25000000000001,
+    "carbs": 22.05,
+    "fats": 23.15,
     "ingredients": [
       {
         "name": "Berenjena",
@@ -614,10 +671,10 @@ const foodDatabase = {
   "p2_m3": {
     "name": "Revuelto de espinacas y champiñones con queso feta",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cfe059b0c6721a19b02e4.png",
-    "calories": 400,
+    "calories": 400.3,
     "protein": 30,
-    "carbs": 8,
-    "fats": 28,
+    "carbs": 8.41,
+    "fats": 27.5,
     "ingredients": [
       {
         "name": "Espinacas",
@@ -678,19 +735,19 @@ const foodDatabase = {
   "p3_m0": {
     "name": "Revuelto de Huevos y Claras con Jamón",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682ad5e1e819fcb589a8a30e.png",
-    "calories": 242,
-    "protein": 28,
-    "carbs": 1,
-    "fats": 13,
+    "calories": 345.5,
+    "protein": 39.05,
+    "carbs": 2.085,
+    "fats": 19.35,
     "ingredients": [
       {
         "name": "Huevos",
-        "quantity": "1",
+        "quantity": "2",
         "unit": "ud",
-        "calories": 85.25,
-        "protein": 7.15,
-        "carbs": 0.6050000000000001,
-        "fats": 6.05,
+        "calories": 170.5,
+        "protein": 14.3,
+        "carbs": 1.2100000000000002,
+        "fats": 12.1,
         "baseCalories": 85.25,
         "baseProtein": 7.15,
         "baseCarbs": 0.6050000000000001,
@@ -698,12 +755,12 @@ const foodDatabase = {
       },
       {
         "name": "Claras de Huevo",
-        "quantity": "90",
+        "quantity": "125",
         "unit": "g",
-        "calories": 46.800000000000004,
-        "protein": 9.9,
-        "carbs": 0.6299999999999999,
-        "fats": 0.18,
+        "calories": 65,
+        "protein": 13.75,
+        "carbs": 0.8749999999999998,
+        "fats": 0.25,
         "baseCalories": 0.52,
         "baseProtein": 0.11,
         "baseCarbs": 0.006999999999999998,
@@ -729,10 +786,10 @@ const foodDatabase = {
   "p3_m2": {
     "name": "Crema de Calabacín con Huevo Poché y Jamón",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cdb9f96c9c55f5257809.png",
-    "calories": 347,
-    "protein": 31,
-    "carbs": 13,
-    "fats": 19,
+    "calories": 346.5,
+    "protein": 30.900000000000002,
+    "carbs": 13.21,
+    "fats": 18.7,
     "ingredients": [
       {
         "name": "Calabacín",
@@ -806,10 +863,10 @@ const foodDatabase = {
   "p3_m3": {
     "name": "Pasta de lentejas con sofrito de ternera y cerdo",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/684efc77653a2c50f9172c7c.png",
-    "calories": 594,
-    "protein": 43,
-    "carbs": 39,
-    "fats": 28,
+    "calories": 605.2,
+    "protein": 43.6,
+    "carbs": 39.4,
+    "fats": 28.300000000000004,
     "ingredients": [
       {
         "name": "Pasta de Lentejas",
@@ -826,12 +883,12 @@ const foodDatabase = {
       },
       {
         "name": "Carne Picada Mixta (Ternera y Cerdo)",
-        "quantity": "120",
+        "quantity": "125",
         "unit": "g",
-        "calories": 264,
-        "protein": 26.4,
+        "calories": 275,
+        "protein": 27.5,
         "carbs": 0,
-        "fats": 16.8,
+        "fats": 17.5,
         "baseCalories": 2.2,
         "baseProtein": 0.22,
         "baseCarbs": 0,
@@ -897,9 +954,9 @@ const foodDatabase = {
     "name": "Tostada de Pan Wasa",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68e7f0c3fa127234824855fb.png",
     "calories": 108,
-    "protein": 4,
+    "protein": 3.5999999999999996,
     "carbs": 20,
-    "fats": 1,
+    "fats": 1.2,
     "ingredients": [
       {
         "name": "Pan Wasa",
@@ -1061,19 +1118,19 @@ const foodDatabase = {
   "intermedio_chocolate": {
     "name": "Onza de Chocolate 85%",
     "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b51011eba487f7273f1096.png",
-    "calories": 165,
-    "protein": 1.7999999999999998,
-    "carbs": 9,
-    "fats": 12,
+    "calories": 275,
+    "protein": 3,
+    "carbs": 15,
+    "fats": 20,
     "ingredients": [
       {
         "name": "Chocolate 85%",
-        "quantity": "30",
+        "quantity": "50",
         "unit": "g",
-        "calories": 165,
-        "protein": 1.7999999999999998,
-        "carbs": 9,
-        "fats": 12,
+        "calories": 275,
+        "protein": 3,
+        "carbs": 15,
+        "fats": 20,
         "baseCalories": 5.5,
         "baseProtein": 0.06,
         "baseCarbs": 0.3,
@@ -1087,19 +1144,19 @@ const foodDatabase = {
     "name": "Arroz Basmati con Pavo y Verduras",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/prueba-chatgpt/arroz-basmati-pavo-verduras.jpg",
     "preparation": "1. Cocer el arroz basmati. 2. Saltear el pavo troceado con el calabacín y la zanahoria. 3. Incorporar el arroz y mezclar antes de servir.",
-    "calories": 586.2,
-    "protein": 55.425,
-    "carbs": 69.825,
-    "fats": 8.675,
+    "calories": 676.2,
+    "protein": 57.175,
+    "carbs": 89.825,
+    "fats": 8.925,
     "ingredients": [
       {
         "name": "Arroz Basmati en Crudo",
-        "quantity": "75",
+        "quantity": "100",
         "unit": "g",
-        "calories": 270,
-        "protein": 5.250000000000001,
-        "carbs": 60,
-        "fats": 0.75,
+        "calories": 360,
+        "protein": 7.000000000000001,
+        "carbs": 80,
+        "fats": 1,
         "baseCalories": 3.6,
         "baseProtein": 0.07,
         "baseCarbs": 0.8,
@@ -1163,19 +1220,19 @@ const foodDatabase = {
     "name": "Ñoquis con ternera y tomate",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/noquis-ternera-tomate.jpg",
     "preparation": "1. Cocer los ñoquis según el envase. 2. Dorar la ternera picada con el aceite, añadir el tomate triturado y cocinar 5–8 minutos. 3. Mezclar con los ñoquis escurridos.",
-    "calories": 676.4,
-    "protein": 42.375,
-    "carbs": 75,
-    "fats": 20.8,
+    "calories": 788.9,
+    "protein": 45,
+    "carbs": 97.5,
+    "fats": 21.55,
     "ingredients": [
       {
         "name": "Ñoquis de patata",
-        "quantity": "225",
+        "quantity": "300",
         "unit": "g",
-        "calories": 337.5,
-        "protein": 7.875000000000001,
-        "carbs": 67.5,
-        "fats": 2.25,
+        "calories": 450,
+        "protein": 10.500000000000002,
+        "carbs": 90,
+        "fats": 3,
         "baseCalories": 1.5,
         "baseProtein": 0.035,
         "baseCarbs": 0.3,
@@ -1226,10 +1283,10 @@ const foodDatabase = {
     "name": "Ensalada de Queso Fresco, Pavo y Nueces",
     "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/699b499d20c03528200c03e2.png",
     "preparation": "1. Lavar los canónigos y los tomates cherry. 2. Cortar el queso fresco y el pavo en dados. 3. Trocear las nueces. 4. En un bol, mezclar todos los ingredientes. 5. Aliñar con una vinagreta suave.",
-    "calories": 545.5500000000001,
-    "protein": 64.522,
-    "carbs": 14.6835,
-    "fats": 24.42,
+    "calories": 555.95,
+    "protein": 54.042,
+    "carbs": 16.0535,
+    "fats": 30.34,
     "ingredients": [
       {
         "name": "Canónigos o Lechuga",
@@ -1259,12 +1316,12 @@ const foodDatabase = {
       },
       {
         "name": "Pechuga de Pavo",
-        "quantity": "200",
+        "quantity": "150",
         "unit": "g",
-        "calories": 220.00000000000003,
-        "protein": 48,
+        "calories": 165,
+        "protein": 36,
         "carbs": 0,
-        "fats": 2.4,
+        "fats": 1.8,
         "baseCalories": 1.1,
         "baseProtein": 0.24,
         "baseCarbs": 0,
@@ -1272,12 +1329,12 @@ const foodDatabase = {
       },
       {
         "name": "Nueces",
-        "quantity": "10",
+        "quantity": "20",
         "unit": "g",
-        "calories": 65.4,
-        "protein": 1.52,
-        "carbs": 1.37,
-        "fats": 6.5200000000000005,
+        "calories": 130.8,
+        "protein": 3.04,
+        "carbs": 2.74,
+        "fats": 13.040000000000001,
         "baseCalories": 6.54,
         "baseProtein": 0.152,
         "baseCarbs": 0.137,
@@ -1723,16 +1780,16 @@ const dailyMenus = [
   {
     "name": "Entreno 1",
     "targetMacros": {
-      "calories": 2300,
-      "protein": 149,
-      "carbs": 248,
-      "fats": 76
+      "calories": 2410,
+      "protein": 147,
+      "carbs": 276,
+      "fats": 77
     },
     "baselineTotals": {
-      "calories": 2290.4,
-      "protein": 144.675,
-      "carbs": 249.92499999999998,
-      "fats": 76.225
+      "calories": 2405.4,
+      "protein": 146.925,
+      "carbs": 275.92499999999995,
+      "fats": 76.725
     },
     "desayuno": [
       "p0_m0"
@@ -1752,16 +1809,16 @@ const dailyMenus = [
   {
     "name": "Entreno 2",
     "targetMacros": {
-      "calories": 2200,
-      "protein": 123,
-      "carbs": 231,
-      "fats": 81
+      "calories": 2300,
+      "protein": 132,
+      "carbs": 260,
+      "fats": 76
     },
     "baselineTotals": {
-      "calories": 2172.9,
-      "protein": 129.225,
-      "carbs": 236.25,
-      "fats": 75.61
+      "calories": 2298.9,
+      "protein": 132.15,
+      "carbs": 260.25,
+      "fats": 76.36
     },
     "desayuno": [
       "p1_m0"
@@ -1781,16 +1838,16 @@ const dailyMenus = [
   {
     "name": "Libre 1",
     "targetMacros": {
-      "calories": 1950,
-      "protein": 195,
-      "carbs": 56,
-      "fats": 98
+      "calories": 2090,
+      "protein": 198,
+      "carbs": 85,
+      "fats": 102
     },
     "baselineTotals": {
-      "calories": 1956.1000000000001,
-      "protein": 192.72200000000004,
-      "carbs": 56.958499999999994,
-      "fats": 101.445
+      "calories": 2089.25,
+      "protein": 197.99200000000005,
+      "carbs": 84.56349999999999,
+      "fats": 101.69
     },
     "desayuno": [
       "p2_m0"
@@ -1809,16 +1866,16 @@ const dailyMenus = [
   {
     "name": "Libre 2",
     "targetMacros": {
-      "calories": 1950,
-      "protein": 181,
-      "carbs": 91,
-      "fats": 88
+      "calories": 2050,
+      "protein": 196,
+      "carbs": 84,
+      "fats": 97
     },
     "baselineTotals": {
-      "calories": 1937.8,
-      "protein": 183.59,
-      "carbs": 83.5575,
-      "fats": 90.3625
+      "calories": 2052.25,
+      "protein": 195.69000000000003,
+      "carbs": 84.4075,
+      "fats": 97.18249999999999
     },
     "desayuno": [
       "p3_m0"
@@ -1838,16 +1895,16 @@ const dailyMenus = [
   {
     "name": "Intermedio",
     "targetMacros": {
-      "calories": 2000,
-      "protein": 130,
-      "carbs": 100,
-      "fats": 110
+      "calories": 2100,
+      "protein": 133,
+      "carbs": 107,
+      "fats": 119
     },
     "baselineTotals": {
-      "calories": 1994.025,
-      "protein": 131.65475,
-      "carbs": 100.74504999999999,
-      "fats": 110.9313
+      "calories": 2104.025,
+      "protein": 132.85475,
+      "carbs": 106.74504999999999,
+      "fats": 118.9313
     },
     "desayuno": [
       "intermedio_desayuno"
