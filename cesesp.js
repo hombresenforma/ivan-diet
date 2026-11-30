@@ -42,19 +42,19 @@ const foodDatabase = {
   "p0_m1": {
     "name": "Ensalada de Pasta con Pollo",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afc47b91eb349463d47dd.png",
-    "calories": 856,
-    "protein": 62,
-    "carbs": 105,
+    "calories": 893,
+    "protein": 64,
+    "carbs": 113,
     "fats": 19,
     "ingredients": [
       {
         "name": "Pasta Integral",
-        "quantity": "120",
+        "quantity": "130",
         "unit": "g",
-        "calories": 438,
-        "protein": 14.399999999999999,
-        "carbs": 90,
-        "fats": 2.4,
+        "calories": 474.5,
+        "protein": 15.6,
+        "carbs": 97.5,
+        "fats": 2.6,
         "baseCalories": 3.65,
         "baseProtein": 0.12,
         "baseCarbs": 0.75,
@@ -196,19 +196,19 @@ const foodDatabase = {
   "p0_m3": {
     "name": "Judía verde con patata y Zanahoria",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cf5c1ddc9c1507857434b.png",
-    "calories": 180,
+    "calories": 186,
     "protein": 6,
-    "carbs": 40,
+    "carbs": 41,
     "fats": 0,
     "ingredients": [
       {
         "name": "Judía Verde",
-        "quantity": "100",
+        "quantity": "120",
         "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
+        "calories": 36,
+        "protein": 2.4,
+        "carbs": 6,
+        "fats": 0.24,
         "baseCalories": 0.3,
         "baseProtein": 0.02,
         "baseCarbs": 0.05,
@@ -361,10 +361,10 @@ const foodDatabase = {
   "p1_m1": {
     "name": "Bocadillo de Pan de Cereales con Lomo, Queso y Pimientos",
     "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b51011bfc81fcaba0b0fc7.png",
-    "calories": 502,
-    "protein": 35,
+    "calories": 546,
+    "protein": 39,
     "carbs": 22,
-    "fats": 29,
+    "fats": 32,
     "ingredients": [
       {
         "name": "Pan de Cereales",
@@ -381,12 +381,12 @@ const foodDatabase = {
       },
       {
         "name": "Lomo de Cerdo",
-        "quantity": "100",
+        "quantity": "120",
         "unit": "g",
-        "calories": 220.00000000000003,
-        "protein": 22,
+        "calories": 264,
+        "protein": 26.4,
         "carbs": 0,
-        "fats": 14.000000000000002,
+        "fats": 16.8,
         "baseCalories": 2.2,
         "baseProtein": 0.22,
         "baseCarbs": 0,
@@ -438,19 +438,19 @@ const foodDatabase = {
   "p1_m2": {
     "name": "Arroz Hervido",
     "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69fee8aca3dd25aa2ac2626b.png",
-    "calories": 164,
-    "protein": 5,
-    "carbs": 34,
+    "calories": 201,
+    "protein": 7,
+    "carbs": 41,
     "fats": 1,
     "ingredients": [
       {
         "name": "Arroz",
-        "quantity": "45",
+        "quantity": "55",
         "unit": "g",
-        "calories": 164.25,
-        "protein": 5.3999999999999995,
-        "carbs": 33.75,
-        "fats": 0.9,
+        "calories": 200.75,
+        "protein": 6.6,
+        "carbs": 41.25,
+        "fats": 1.1,
         "baseCalories": 3.65,
         "baseProtein": 0.12,
         "baseCarbs": 0.75,
@@ -1244,7 +1244,7 @@ const dailyMenus = [
     ]
   },
   {
-    "name": "Libre 1",
+    "name": "Entreno 2",
     "targetMacros": {
       "calories": 1786,
       "protein": 149,
@@ -1274,7 +1274,7 @@ const dailyMenus = [
     ]
   },
   {
-    "name": "Entreno 2",
+    "name": "Libre 1",
     "targetMacros": {
       "calories": 1800,
       "protein": 148,
