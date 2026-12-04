@@ -5,10 +5,10 @@ const foodDatabase = {
   "p0_m0": {
     "name": "Tostada de Centeno con Huevo y Aguacate",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687a695da648331355d3b0b2.png",
-    "calories": 459.4,
-    "protein": 18.7,
-    "carbs": 20.6,
-    "fats": 33.9,
+    "calories": 372.4,
+    "protein": 16.3,
+    "carbs": 16.700000000000003,
+    "fats": 26.4,
     "ingredients": [
       {
         "name": "Tostada de Pan de Centeno",
@@ -103,10 +103,10 @@ const foodDatabase = {
   "p0_m2": {
     "name": "Boniato asado con ensalada de tomate",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/684efcd1f6c48df26aa5ba5b.png",
-    "calories": 291.79999999999995,
-    "protein": 7.56,
-    "carbs": 41.4,
-    "fats": 10.606,
+    "calories": 299.29999999999995,
+    "protein": 7.06,
+    "carbs": 43.9,
+    "fats": 10.531,
     "ingredients": [
       {
         "name": "Boniato",
@@ -211,10 +211,10 @@ const foodDatabase = {
   "p0_m3": {
     "name": "Merluza a la Plancha",
     "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b66b6dad027629d2f1e944.png",
-    "calories": 328.4,
-    "protein": 42.00000000000001,
+    "calories": 248.4,
+    "protein": 29.799999999999997,
     "carbs": 0,
-    "fats": 16,
+    "fats": 14.6,
     "ingredients": [
       {
         "name": "Filete de Merluza",
@@ -297,10 +297,10 @@ const foodDatabase = {
         "fats": 0.525
       }
     ],
-    "calories": 93,
-    "protein": 15.75,
-    "carbs": 6,
-    "fats": 0.45,
+    "calories": 108.5,
+    "protein": 18.375,
+    "carbs": 7,
+    "fats": 0.525,
     "canonicalRecipe": {
       "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
       "sheet": "NUTR_DATA",
@@ -396,10 +396,10 @@ const foodDatabase = {
   "p1_m1": {
     "name": "Ensala de Patata, Atún y Huevo",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afc08b91eb31afe3d4796.png",
-    "calories": 760,
-    "protein": 68.5,
-    "carbs": 71.1,
-    "fats": 19.85,
+    "calories": 767.5,
+    "protein": 67,
+    "carbs": 63.6,
+    "fats": 24.725,
     "ingredients": [
       {
         "name": "Patata",
@@ -650,7 +650,11 @@ const foodDatabase = {
       "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
       "sheet": "NUTR_DATA",
       "name": "Ensalada de Pepino, Tomate y Apio"
-    }
+    },
+    "calories": 98,
+    "protein": 3.05,
+    "carbs": 7.4,
+    "fats": 5.55
   },
   "p1_m3": {
     "name": "Solomillo/Filete de Ternera a la Plancha",
@@ -837,10 +841,10 @@ const foodDatabase = {
   "p2_m1": {
     "name": "Musakka de Patata al horno con verduras y carne picada",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/684efda5653a2c17a7172d67.png",
-    "calories": 840.9,
-    "protein": 48,
-    "carbs": 72.05,
-    "fats": 38.25,
+    "calories": 860.9,
+    "protein": 49.5,
+    "carbs": 69.75,
+    "fats": 40.65,
     "ingredients": [
       {
         "name": "Patata",
@@ -984,10 +988,10 @@ const foodDatabase = {
   "p2_m2": {
     "name": "Pimientos Salteados con Cebolla y Tomate Cherry.",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cd7144d6fb7451eb7bbf9.png",
-    "calories": 111.7,
-    "protein": 4.5,
-    "carbs": 11.25,
-    "fats": 5.45,
+    "calories": 96.7,
+    "protein": 3.5,
+    "carbs": 8.75,
+    "fats": 5.35,
     "ingredients": [
       {
         "name": "Pimiento Rojo",
@@ -1296,7 +1300,11 @@ const foodDatabase = {
       "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
       "sheet": "NUTR_DATA",
       "name": "Quinoa con ternera y verduras"
-    }
+    },
+    "calories": 688,
+    "protein": 54.7,
+    "carbs": 54.300000000000004,
+    "fats": 26.1
   },
   "custom_7cc400d6-5e96-4bd9-91f7-152d22ced790": {
     "name": "Fruta Cítrica (Mandarina, Kiwi, Naranja...)",
@@ -1645,10 +1653,10 @@ const foodDatabase = {
         "fats": 0
       }
     ],
-    "calories": 619.9,
-    "protein": 50.1,
-    "carbs": 15.25,
-    "fats": 38.61,
+    "calories": 597.4000000000001,
+    "protein": 48.6,
+    "carbs": 11.5,
+    "fats": 38.46000000000001,
     "canonicalRecipe": {
       "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
       "sheet": "NUTR_DATA",
@@ -1716,10 +1724,10 @@ const foodDatabase = {
         "fats": 12
       }
     ],
-    "calories": 137.5,
-    "protein": 1.5,
-    "carbs": 7.5,
-    "fats": 10,
+    "calories": 165,
+    "protein": 1.7999999999999998,
+    "carbs": 9,
+    "fats": 12,
     "canonicalRecipe": {
       "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
       "sheet": "NUTR_DATA",
