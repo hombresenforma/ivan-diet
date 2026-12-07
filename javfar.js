@@ -1,6 +1,7 @@
 // Titulo: Javi Fariñas Fariñas — plan de alimentación
 // Ajuste 23/11/2026: desayunos de días 1 y 3 pasan de tres a dos huevos; compensación para conservar aproximadamente 1700 kcal. Misma selección de platos y frutas, con datos completos de DATABASE. Días 2 y 4 conservados.
 // Perfiles: CoFID 2021 para alimentos indicados; bases del plan vigente para productos específicos sin etiqueta disponible. Valores aproximados, confirmar marcas.
+// 07/12/2026: Días 1/2 renombrados Entreno 1/2 con cantidades intactas. Días 3/4 pasan a Libre 1/2: aproximadamente 1550 kcal y CH inferiores a 100 g; comidas y cenas nuevas del catálogo. Libre 1 cambia extras por yogur, tortitas de legumbres y chocolate; desayunos conservados y sin frutas nuevas.
 const foodDatabase = {
   "p0_m0": {
     "name": "Tostada de Centeno con Huevo y Queso Cottage",
@@ -1263,12 +1264,555 @@ const foodDatabase = {
     "protein": 24,
     "carbs": 1.5,
     "fats": 1.2
+  },
+  "l1_ternera": {
+    "name": "Solomillo de Ternera con Pimientos Salteados",
+    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/699b48a055d8bc3caf4b1f0b.png",
+    "preparation": "1. Cortar los pimientos y la cebolla en tiras. 2. Saltear las verduras en una sartén con aceite hasta que estén tiernas. 3. Cocinar el solomillo de ternera a la plancha al punto deseado. 4. Servir el solomillo acompañado de los pimientos salteados.",
+    "ingredients": [
+      {
+        "name": "Solomillo de Ternera",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 1.4000000000000001,
+        "baseProtein": 0.212,
+        "baseCarbs": 0,
+        "baseFats": 0.061,
+        "nutrientSource": "CoFID 2021 18-016 · Beef, fillet steak, raw, lean",
+        "weighing": "crudo, parte comestible",
+        "calories": 280,
+        "protein": 42.4,
+        "carbs": 0,
+        "fats": 12.2
+      },
+      {
+        "name": "Pimiento Rojo",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.31,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.042,
+        "baseFats": 0.003,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 23.25,
+        "protein": 0.75,
+        "carbs": 3.1500000000000004,
+        "fats": 0.225
+      },
+      {
+        "name": "Pimiento Verde",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.15,
+        "baseProtein": 0.008,
+        "baseCarbs": 0.026000000000000002,
+        "baseFats": 0.003,
+        "nutrientSource": "CoFID 2021 13-318 · Peppers, capsicum, green, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 11.25,
+        "protein": 0.6,
+        "carbs": 1.9500000000000002,
+        "fats": 0.225
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.35000000000000003,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.08,
+        "baseFats": 0.001,
+        "nutrientSource": "CoFID 2021 13-499 · Onions, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 26.250000000000004,
+        "protein": 0.75,
+        "carbs": 6,
+        "fats": 0.075
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "unit": "g",
+        "baseCalories": 8.99,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0.999,
+        "nutrientSource": "CoFID 2021 17-038 · aceite de oliva",
+        "calories": 89.9,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 9.99
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 150
+    },
+    "calories": 430.65,
+    "protein": 44.5,
+    "carbs": 11.100000000000001,
+    "fats": 22.714999999999996
+  },
+  "l1_pollo": {
+    "name": "Pollo al limón con espárragos y espinacas",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/pollo-limon-esparragos.jpg",
+    "preparation": "1. Cocinar el pollo a la plancha con parte del aceite. 2. Saltear los espárragos y las espinacas con el resto. 3. Añadir el zumo de limón al pollo y servir.",
+    "ingredients": [
+      {
+        "name": "Pechuga de Pollo",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 1.06,
+        "baseProtein": 0.24,
+        "baseCarbs": 0,
+        "baseFats": 0.011000000000000001,
+        "nutrientSource": "CoFID 2021 18-290 · Chicken, light meat, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 212,
+        "protein": 48,
+        "carbs": 0,
+        "fats": 2.2
+      },
+      {
+        "name": "Espárragos verdes",
+        "quantity": "150",
+        "unit": "g",
+        "baseCalories": 0.25,
+        "baseProtein": 0.028999999999999998,
+        "baseCarbs": 0.02,
+        "baseFats": 0.006,
+        "nutrientSource": "CoFID 2021 13-157 · Asparagus, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 37.5,
+        "protein": 4.35,
+        "carbs": 3,
+        "fats": 0.9
+      },
+      {
+        "name": "Espinacas",
+        "quantity": "125",
+        "unit": "g",
+        "baseCalories": 0.16,
+        "baseProtein": 0.026000000000000002,
+        "baseCarbs": 0.002,
+        "baseFats": 0.006,
+        "nutrientSource": "CoFID 2021 13-521 · Spinach, baby, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 20,
+        "protein": 3.2500000000000004,
+        "carbs": 0.25,
+        "fats": 0.75
+      },
+      {
+        "name": "Zumo de limón",
+        "quantity": "20",
+        "unit": "g",
+        "baseCalories": 0.07,
+        "baseProtein": 0.003,
+        "baseCarbs": 0.016,
+        "baseFats": 0,
+        "nutrientSource": "CoFID 2021 14-277 · Lemon juice, fresh",
+        "weighing": "crudo, parte comestible",
+        "calories": 1.4000000000000001,
+        "protein": 0.06,
+        "carbs": 0.32,
+        "fats": 0
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "unit": "g",
+        "baseCalories": 8.99,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0.999,
+        "nutrientSource": "CoFID 2021 17-038 · aceite de oliva",
+        "calories": 89.9,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 9.99
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 13
+    },
+    "calories": 360.79999999999995,
+    "protein": 55.660000000000004,
+    "carbs": 3.57,
+    "fats": 13.84
+  },
+  "l1_yogur": {
+    "name": "Yogur Protéico (Sabores, Natural...)",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afd789b8ed38b127cbc09.png",
+    "preparation": "1. Seleccionar el yogur proteico de preferencia. 2. Abrir el envase. 3. Consumir directamente con una cuchara.",
+    "ingredients": [
+      {
+        "name": "Yogur Protéico",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 0.62,
+        "baseProtein": 0.105,
+        "baseCarbs": 0.04,
+        "baseFats": 0.003,
+        "nutrientSource": "GitHub dec7-javfar-diet.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 124,
+        "protein": 21,
+        "carbs": 8,
+        "fats": 0.6
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 123
+    },
+    "calories": 124,
+    "protein": 21,
+    "carbs": 8,
+    "fats": 0.6
+  },
+  "l1_tortitas": {
+    "name": "Tortitas de Legumbres (Mercadona)",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682affdd9b8ed3082d7cbefc.png",
+    "preparation": "1. Abrir el paquete de tortitas de legumbres. 2. Consumir directamente como snack crujiente. Son ideales para picar entre horas.",
+    "ingredients": [
+      {
+        "name": "Tortitas de Legumbres",
+        "quantity": "50",
+        "unit": "g",
+        "baseCalories": 3.8,
+        "baseProtein": 0.2,
+        "baseCarbs": 0.55,
+        "baseFats": 0.1,
+        "calories": 190,
+        "protein": 10,
+        "carbs": 27.500000000000004,
+        "fats": 5,
+        "nutrientSource": "GitHub: juadel / ivandt / framoh, lectura 30-11-2026"
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 125
+    },
+    "calories": 190,
+    "protein": 10,
+    "carbs": 27.500000000000004,
+    "fats": 5
+  },
+  "l1_chocolate": {
+    "name": "Onza de Chocolate 85%",
+    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b51011eba487f7273f1096.png",
+    "preparation": "Consumir directamente.",
+    "ingredients": [
+      {
+        "name": "Chocolate 85%",
+        "quantity": "20",
+        "unit": "g",
+        "baseCalories": 5.5,
+        "baseProtein": 0.06,
+        "baseCarbs": 0.3,
+        "baseFats": 0.4,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 110,
+        "protein": 1.2,
+        "carbs": 6,
+        "fats": 8
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 158
+    },
+    "calories": 110,
+    "protein": 1.2,
+    "carbs": 6,
+    "fats": 8
+  },
+  "l2_salmon": {
+    "name": "Wok de Verduras con Salmón",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afda0b91eb330dd3d49b2.png",
+    "preparation": "1. Cortar el salmón en dados de tamaño mediano. Picar el tomate, pimiento rojo, pimiento verde y cebolla en trozos adecuados para wok (ej. juliana gruesa o dados). 2. Calentar un wok o sartén grande con un poco de aceite a fuego alto. Saltear el salmón unos 2-3 minutos hasta que esté dorado por fuera pero ligeramente crudo por dentro. Retirar y reservar. 3. Añadir las verduras más duras (cebolla, pimientos) al wok y saltear durante 3-4 minutos. Luego añadir el tomate y saltear 1-2 minutos más. 4. Incorporar el salmón de nuevo al wok. Añadir salsa de soja (baja en sodio preferiblemente) y un toque de jengibre rallado o ajo picado (opcional). Mezclar bien y cocinar por 1-2 minutos más hasta que el salmón esté cocido y todo bien caliente. Servir inmediatamente, opcionalmente sobre una base de arroz o noodles.",
+    "ingredients": [
+      {
+        "name": "Tomate",
+        "quantity": "175",
+        "unit": "g",
+        "baseCalories": 0.14,
+        "baseProtein": 0.005,
+        "baseCarbs": 0.03,
+        "baseFats": 0.001,
+        "nutrientSource": "CoFID 2021 13-517 · Tomatoes, standard, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 24.500000000000004,
+        "protein": 0.875,
+        "carbs": 5.25,
+        "fats": 0.17500000000000002
+      },
+      {
+        "name": "Pimiento Rojo",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.31,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.042,
+        "baseFats": 0.003,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 23.25,
+        "protein": 0.75,
+        "carbs": 3.1500000000000004,
+        "fats": 0.225
+      },
+      {
+        "name": "Pimiento Verde",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.15,
+        "baseProtein": 0.008,
+        "baseCarbs": 0.026000000000000002,
+        "baseFats": 0.003,
+        "nutrientSource": "CoFID 2021 13-318 · Peppers, capsicum, green, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 11.25,
+        "protein": 0.6,
+        "carbs": 1.9500000000000002,
+        "fats": 0.225
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.35000000000000003,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.08,
+        "baseFats": 0.001,
+        "nutrientSource": "CoFID 2021 13-499 · Onions, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 26.250000000000004,
+        "protein": 0.75,
+        "carbs": 6,
+        "fats": 0.075
+      },
+      {
+        "name": "Lomo de Salmón",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 2.17,
+        "baseProtein": 0.204,
+        "baseCarbs": 0,
+        "baseFats": 0.15,
+        "nutrientSource": "CoFID 2021 16-356 · Salmon, farmed, flesh only, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 434,
+        "protein": 40.8,
+        "carbs": 0,
+        "fats": 30
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "unit": "g",
+        "baseCalories": 8.99,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0.999,
+        "nutrientSource": "CoFID 2021 17-038 · aceite de oliva",
+        "calories": 89.9,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 9.99
+      },
+      {
+        "name": "Salsa de Soja",
+        "quantity": "5",
+        "unit": "ml",
+        "baseCalories": 0.89,
+        "baseProtein": 0.097,
+        "baseCarbs": 0.064,
+        "baseFats": 0,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 4.45,
+        "protein": 0.485,
+        "carbs": 0.32,
+        "fats": 0
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 68
+    },
+    "calories": 613.6,
+    "protein": 44.26,
+    "carbs": 16.67,
+    "fats": 40.69
+  },
+  "l2_garbanzos": {
+    "name": "Menestra de Garbanzos con Pimiento, Cebolla y Cherries",
+    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69fee537a3dd25aa2ac20c1f.png",
+    "preparation": "1. Saltear pimiento y cebolla. 2. Añadir garbanzos y cherries. 3. Cocinar unos minutos y servir.",
+    "ingredients": [
+      {
+        "name": "Garbanzos",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 1.29,
+        "baseProtein": 0.084,
+        "baseCarbs": 0.18300000000000002,
+        "baseFats": 0.03,
+        "nutrientSource": "CoFID 2021 13-670 · Beans, chick peas, canned, re-heated, drained",
+        "weighing": "crudo, parte comestible",
+        "calories": 258,
+        "protein": 16.8,
+        "carbs": 36.6,
+        "fats": 6
+      },
+      {
+        "name": "Pimiento",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.31,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.042,
+        "baseFats": 0.003,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 23.25,
+        "protein": 0.75,
+        "carbs": 3.1500000000000004,
+        "fats": 0.225
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "50",
+        "unit": "g",
+        "baseCalories": 0.35000000000000003,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.08,
+        "baseFats": 0.001,
+        "nutrientSource": "CoFID 2021 13-499 · Onions, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 17.5,
+        "protein": 0.5,
+        "carbs": 4,
+        "fats": 0.05
+      },
+      {
+        "name": "Tomates Cherry",
+        "quantity": "100",
+        "unit": "g",
+        "baseCalories": 0.22,
+        "baseProtein": 0.011000000000000001,
+        "baseCarbs": 0.036000000000000004,
+        "baseFats": 0.005,
+        "nutrientSource": "CoFID 2021 13-519 · Tomatoes, cherry, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 22,
+        "protein": 1.1,
+        "carbs": 3.6000000000000005,
+        "fats": 0.5
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 167
+    },
+    "calories": 320.75,
+    "protein": 19.150000000000002,
+    "carbs": 47.35,
+    "fats": 6.7749999999999995
+  },
+  "l2_pavo": {
+    "name": "Pechuga de Pavo a la Plancha",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/684f003ef6c48dfc43a5bdb3.png",
+    "preparation": "1. Si los filetes de pechuga de pavo son muy gruesos, se pueden abrir tipo libro o golpear ligeramente para que tengan un grosor más uniforme y se cocinen mejor. 2. Sazonar los filetes de pavo con sal, pimienta y tus especias favoritas. 3. Calentar una plancha o sartén antiadherente a fuego medio-alto con una gota de aceite de oliva. 4. Cocinar la pechuga de pavo durante unos 3-4 minutos por cada lado, o hasta que esté dorada por fuera y completamente cocida por dentro.",
+    "ingredients": [
+      {
+        "name": "Pechuga de Pavo",
+        "quantity": "150",
+        "unit": "g",
+        "baseCalories": 1.05,
+        "baseProtein": 0.244,
+        "baseCarbs": 0,
+        "baseFats": 0.008,
+        "nutrientSource": "CoFID 2021 18-349 · Turkey, light meat, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 157.5,
+        "protein": 36.6,
+        "carbs": 0,
+        "fats": 1.2
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "unit": "g",
+        "baseCalories": 8.99,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0.999,
+        "nutrientSource": "CoFID 2021 17-038 · aceite de oliva",
+        "calories": 89.9,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 9.99
+      },
+      {
+        "name": "Sal",
+        "quantity": "0.3",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "nutrientSource": "CoFID 2021 17-367 · Salt",
+        "weighing": "crudo, parte comestible",
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Pimienta negra",
+        "quantity": "0.2",
+        "unit": "g",
+        "baseCalories": 2.51,
+        "baseProtein": 0.1039,
+        "baseCarbs": 0.6395,
+        "baseFats": 0.0326,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 0.502,
+        "protein": 0.020780000000000003,
+        "carbs": 0.12789999999999999,
+        "fats": 0.00652
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 111
+    },
+    "calories": 247.90200000000002,
+    "protein": 36.62078,
+    "carbs": 0.12789999999999999,
+    "fats": 11.19652
   }
 };
 
 const dailyMenus = [
   {
-    "name": "Día 1",
+    "name": "Entreno 1",
     "targetMacros": {
       "calories": 1700,
       "protein": 150,
@@ -1294,7 +1838,7 @@ const dailyMenus = [
     ]
   },
   {
-    "name": "Día 2",
+    "name": "Entreno 2",
     "targetMacros": {
       "calories": 1700,
       "protein": 150,
@@ -1320,52 +1864,57 @@ const dailyMenus = [
     ]
   },
   {
-    "name": "Día 3",
+    "name": "Libre 1",
     "targetMacros": {
-      "calories": 1700,
+      "calories": 1550,
       "protein": 150,
-      "carbs": 150
+      "carbs": 95,
+      "fats": 71
     },
     "baselineTotals": {
-      "calories": 1697.65,
-      "protein": 149.815,
-      "carbs": 149.49,
-      "fats": 54.629999999999995
+      "calories": 1550.7000000000003,
+      "protein": 149.1,
+      "carbs": 76.71000000000001,
+      "fats": 70.57000000000001
     },
     "desayuno": [
       "p2_m0"
     ],
     "comida": [
-      "p2_m1"
+      "l1_ternera"
     ],
     "cena": [
-      "p2_m2"
+      "l1_pollo"
     ],
     "extra": [
-      "p2_m3"
+      "l1_yogur",
+      "l1_tortitas",
+      "l1_chocolate"
     ]
   },
   {
-    "name": "Día 4",
+    "name": "Libre 2",
     "targetMacros": {
-      "calories": 1700,
+      "calories": 1550,
       "protein": 150,
-      "carbs": 150
+      "carbs": 95,
+      "fats": 70
     },
     "baselineTotals": {
-      "calories": 1701.25,
-      "protein": 146.55,
-      "carbs": 146.7,
-      "fats": 56.14
+      "calories": 1550.752,
+      "protein": 152.33078,
+      "carbs": 78.7479,
+      "fats": 70.06152
     },
     "desayuno": [
       "p3_m0"
     ],
     "comida": [
-      "p3_m1"
+      "l2_salmon"
     ],
     "cena": [
-      "p3_m2"
+      "l2_garbanzos",
+      "l2_pavo"
     ],
     "extra": [
       "p3_m3"
