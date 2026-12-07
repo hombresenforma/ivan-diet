@@ -1,22 +1,23 @@
 // Titulo: Plan de Alimentación
 // Alergias: 
+// 07/12/2026: +150 kcal aproximadas en Entreno 1/2 y Libre 1/2, calculadas sobre cantidades actuales. EXTRAS sin cambios. Pan del desayuno normalizado a 50 g y frutos secos de Entreno 2 a 20 g totales; aceites de recetas modificadas contabilizados.
 const foodDatabase = {
   "p0_m0": {
     "name": "Tostada de Centeno con Aguacate y Atún",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682aff33e819fcc7a1a8d946.png",
-    "calories": 509,
-    "protein": 43,
-    "carbs": 40,
-    "fats": 19,
+    "calories": 494,
+    "protein": 47.92000000000001,
+    "carbs": 29.04,
+    "fats": 20.16,
     "ingredients": [
       {
         "name": "Tostada de Pan de Centeno",
-        "quantity": "75",
+        "quantity": "50",
         "unit": "g",
-        "calories": 189,
-        "protein": 6,
-        "carbs": 33,
-        "fats": 3,
+        "calories": 126,
+        "protein": 4,
+        "carbs": 22,
+        "fats": 2,
         "baseCalories": 2.52,
         "baseProtein": 0.08,
         "baseCarbs": 0.44,
@@ -24,12 +25,12 @@ const foodDatabase = {
       },
       {
         "name": "Aguacate",
-        "quantity": "75",
+        "quantity": "80",
         "unit": "g",
-        "calories": 120,
-        "protein": 1.8,
-        "carbs": 6.6,
-        "fats": 11.4,
+        "calories": 128,
+        "protein": 1.92,
+        "carbs": 7.039999999999999,
+        "fats": 12.16,
         "baseCalories": 1.6,
         "baseProtein": 0.024,
         "baseCarbs": 0.088,
@@ -37,12 +38,12 @@ const foodDatabase = {
       },
       {
         "name": "Atún en Conserva",
-        "quantity": "125",
+        "quantity": "150",
         "unit": "g",
-        "calories": 200,
-        "protein": 35,
+        "calories": 240,
+        "protein": 42.00000000000001,
         "carbs": 0,
-        "fats": 5,
+        "fats": 6,
         "baseCalories": 1.6,
         "baseProtein": 0.28,
         "baseCarbs": 0,
@@ -299,19 +300,19 @@ const foodDatabase = {
   "p0_m4": {
     "name": "Fruta Densa (Plátano, Manzana, Pera)",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afe4bb91eb325b93d4a82.png",
-    "calories": 162,
-    "protein": 1.35,
-    "carbs": 40.5,
-    "fats": 0.54,
+    "calories": 234,
+    "protein": 1.95,
+    "carbs": 58.5,
+    "fats": 0.78,
     "ingredients": [
       {
         "name": "Plátano",
-        "quantity": "1",
+        "quantity": "2",
         "unit": "unidad(es)",
-        "calories": 72,
-        "protein": 0.6,
-        "carbs": 18,
-        "fats": 0.24,
+        "calories": 144,
+        "protein": 1.2,
+        "carbs": 36,
+        "fats": 0.48,
         "baseCalories": 72,
         "baseProtein": 0.6,
         "baseCarbs": 18,
@@ -337,19 +338,19 @@ const foodDatabase = {
   "p0_m5": {
     "name": "Yogur Protéico (Sabores, Natural...)",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afd789b8ed38b127cbc09.png",
-    "calories": 80,
-    "protein": 12,
-    "carbs": 5,
-    "fats": 1,
+    "calories": 128,
+    "protein": 19.2,
+    "carbs": 8,
+    "fats": 1.6,
     "ingredients": [
       {
         "name": "Yogur Protéico",
-        "quantity": "125",
+        "quantity": "200",
         "unit": "g",
-        "calories": 80,
-        "protein": 12,
-        "carbs": 5,
-        "fats": 1,
+        "calories": 128,
+        "protein": 19.2,
+        "carbs": 8,
+        "fats": 1.6,
         "baseCalories": 0.64,
         "baseProtein": 0.096,
         "baseCarbs": 0.04,
@@ -362,9 +363,9 @@ const foodDatabase = {
   "p0_m6": {
     "name": "Queso Fresco Batido con Frutos Rojos y Miel",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6879302d02da47667d446b43.png",
-    "calories": 208.4,
+    "calories": 254,
     "protein": 17,
-    "carbs": 26.799999999999997,
+    "carbs": 39.400000000000006,
     "fats": 3.7,
     "ingredients": [
       {
@@ -395,11 +396,11 @@ const foodDatabase = {
       },
       {
         "name": "Miel Cruda",
-        "quantity": "10",
+        "quantity": "25",
         "unit": "g",
-        "calories": 30.4,
+        "calories": 76,
         "protein": 0,
-        "carbs": 8.4,
+        "carbs": 21.000000000000004,
         "fats": 0,
         "baseCalories": 3.04,
         "baseProtein": 0,
@@ -502,19 +503,19 @@ const foodDatabase = {
   "p1_m2": {
     "name": "Ensalada de Pasta con Pollo",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afc47b91eb349463d47dd.png",
-    "calories": 978.4,
-    "protein": 70,
-    "carbs": 124.25,
-    "fats": 20.59,
+    "calories": 1100.15,
+    "protein": 79.7,
+    "carbs": 141.05,
+    "fats": 22.014000000000003,
     "ingredients": [
       {
         "name": "Pasta Integral",
-        "quantity": "150",
+        "quantity": "175",
         "unit": "g",
-        "calories": 547.5,
-        "protein": 18,
-        "carbs": 112.5,
-        "fats": 3,
+        "calories": 638.75,
+        "protein": 21,
+        "carbs": 131.25,
+        "fats": 3.5,
         "baseCalories": 3.65,
         "baseProtein": 0.12000000000000001,
         "baseCarbs": 0.75,
@@ -522,12 +523,12 @@ const foodDatabase = {
       },
       {
         "name": "Pechuga de Pollo",
-        "quantity": "175",
+        "quantity": "200",
         "unit": "g",
-        "calories": 280,
-        "protein": 49,
+        "calories": 320,
+        "protein": 56.00000000000001,
         "carbs": 0,
-        "fats": 7,
+        "fats": 8,
         "baseCalories": 1.6,
         "baseProtein": 0.28,
         "baseCarbs": 0,
@@ -561,12 +562,12 @@ const foodDatabase = {
       },
       {
         "name": "Pimiento Rojo",
-        "quantity": "75",
+        "quantity": "50",
         "unit": "g",
-        "calories": 22.5,
-        "protein": 0.75,
-        "carbs": 4.5,
-        "fats": 0.21,
+        "calories": 15,
+        "protein": 0.5,
+        "carbs": 3,
+        "fats": 0.14,
         "baseCalories": 0.3,
         "baseProtein": 0.01,
         "baseCarbs": 0.06,
@@ -587,12 +588,12 @@ const foodDatabase = {
       },
       {
         "name": "Cebolla",
-        "quantity": "25",
+        "quantity": "20",
         "unit": "g",
-        "calories": 10,
-        "protein": 0.25,
-        "carbs": 2.25,
-        "fats": 0.03,
+        "calories": 8,
+        "protein": 0.2,
+        "carbs": 1.7999999999999998,
+        "fats": 0.023999999999999997,
         "baseCalories": 0.4,
         "baseProtein": 0.01,
         "baseCarbs": 0.09,
@@ -734,19 +735,19 @@ const foodDatabase = {
   "p1_m4": {
     "name": "Frutos Secos (Mezcla)",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68525c0b1d27cfeb580a55f7.png",
-    "calories": 234.8,
-    "protein": 7.48,
-    "carbs": 9.35,
-    "fats": 20.423333333333332,
+    "calories": 117.4,
+    "protein": 3.74,
+    "carbs": 4.675,
+    "fats": 10.211666666666666,
     "ingredients": [
       {
         "name": "Anacardos",
-        "quantity": "10",
+        "quantity": "5",
         "unit": "g",
-        "calories": 55.3,
-        "protein": 1.8199999999999998,
-        "carbs": 3.02,
-        "fats": 4.38,
+        "calories": 27.65,
+        "protein": 0.9099999999999999,
+        "carbs": 1.51,
+        "fats": 2.19,
         "baseCalories": 5.529999999999999,
         "baseProtein": 0.182,
         "baseCarbs": 0.302,
@@ -754,12 +755,12 @@ const foodDatabase = {
       },
       {
         "name": "Almendras",
-        "quantity": "10",
+        "quantity": "5",
         "unit": "g",
-        "calories": 57.9,
-        "protein": 2.12,
-        "carbs": 2.16,
-        "fats": 4.993333333333333,
+        "calories": 28.95,
+        "protein": 1.06,
+        "carbs": 1.08,
+        "fats": 2.4966666666666666,
         "baseCalories": 5.79,
         "baseProtein": 0.21200000000000002,
         "baseCarbs": 0.21600000000000003,
@@ -767,12 +768,12 @@ const foodDatabase = {
       },
       {
         "name": "Nueces",
-        "quantity": "10",
+        "quantity": "5",
         "unit": "g",
-        "calories": 65.4,
-        "protein": 1.52,
-        "carbs": 1.38,
-        "fats": 6.52,
+        "calories": 32.7,
+        "protein": 0.76,
+        "carbs": 0.69,
+        "fats": 3.26,
         "baseCalories": 6.540000000000001,
         "baseProtein": 0.152,
         "baseCarbs": 0.13799999999999998,
@@ -780,12 +781,12 @@ const foodDatabase = {
       },
       {
         "name": "Pistachos",
-        "quantity": "10",
+        "quantity": "5",
         "unit": "g",
-        "calories": 56.2,
-        "protein": 2.02,
-        "carbs": 2.79,
-        "fats": 4.53,
+        "calories": 28.1,
+        "protein": 1.01,
+        "carbs": 1.395,
+        "fats": 2.265,
         "baseCalories": 5.62,
         "baseProtein": 0.202,
         "baseCarbs": 0.279,
@@ -798,10 +799,10 @@ const foodDatabase = {
   "p1_m5": {
     "name": "Yogur Proteico con Cereales de Avena",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68e7ef66df76fef1b58db3f2.png",
-    "calories": 499,
-    "protein": 19.95,
-    "carbs": 77.5,
-    "fats": 11.299999999999999,
+    "calories": 645,
+    "protein": 24.75,
+    "carbs": 107.5,
+    "fats": 12.1,
     "ingredients": [
       {
         "name": "Yogur Protéico",
@@ -818,12 +819,12 @@ const foodDatabase = {
       },
       {
         "name": "Cereales de Avena",
-        "quantity": "60",
+        "quantity": "100",
         "unit": "g",
-        "calories": 219,
-        "protein": 7.199999999999999,
-        "carbs": 45,
-        "fats": 1.2,
+        "calories": 365,
+        "protein": 11.999999999999998,
+        "carbs": 75,
+        "fats": 2,
         "baseCalories": 3.65,
         "baseProtein": 0.11999999999999998,
         "baseCarbs": 0.75,
@@ -925,10 +926,10 @@ const foodDatabase = {
   "p2_m1": {
     "name": "Fajitas de Pollo y Verduras",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afcef0ed50608b742ff33.png",
-    "calories": 638,
-    "protein": 72,
-    "carbs": 61.00000000000001,
-    "fats": 11.5,
+    "calories": 757.702,
+    "protein": 74.02078,
+    "carbs": 75.1279,
+    "fats": 18.00652,
     "ingredients": [
       {
         "name": "Pechuga de Pollo",
@@ -945,12 +946,12 @@ const foodDatabase = {
       },
       {
         "name": "Pan de Fajita",
-        "quantity": "75",
+        "quantity": "100",
         "unit": "g",
-        "calories": 225,
-        "protein": 6,
-        "carbs": 42.00000000000001,
-        "fats": 4.5,
+        "calories": 300,
+        "protein": 8,
+        "carbs": 56.00000000000001,
+        "fats": 6,
         "baseCalories": 3,
         "baseProtein": 0.08,
         "baseCarbs": 0.56,
@@ -1007,6 +1008,45 @@ const foodDatabase = {
         "baseProtein": 0.013333333333333334,
         "baseCarbs": 0.09333333333333334,
         "baseFats": 0
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "5",
+        "unit": "g",
+        "baseCalories": 8.84,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 1,
+        "calories": 44.2,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 5
+      },
+      {
+        "name": "Sal",
+        "quantity": "0.3",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Pimienta negra",
+        "quantity": "0.2",
+        "unit": "g",
+        "baseCalories": 2.51,
+        "baseProtein": 0.1039,
+        "baseCarbs": 0.6395,
+        "baseFats": 0.0326,
+        "calories": 0.502,
+        "protein": 0.020780000000000003,
+        "carbs": 0.12789999999999999,
+        "fats": 0.00652
       }
     ],
     "preparation": "1. Cortar la pechuga de pollo en tiras finas. Cortar el pimiento rojo, pimiento Verde y cebolla en juliana. Picar el tomate en dados pequeños. 2. Calentar un poco de aceite en una sartén grande. Saltear el pollo hasta que esté dorado y cocido. Retirar y reservar. 3. En la misma sartén, añadir un poco más de aceite si es necesario y saltear las verduras (pimientos y cebolla) hasta que estén tiernas pero crujientes. 4. Volver a añadir el pollo a la sartén con las verduras. Sazonar con especias para fajitas (opcional) o sal y pimienta. Mezclar bien. 5. Calentar las tortillas de fajita según las instrucciones del paquete. 6. Rellenar las tortillas con la mezcla de pollo y verduras, y añadir el tomate fresco picado por encima. Opcional: servir con guacamole, crema agria o salsa.",
@@ -1015,9 +1055,9 @@ const foodDatabase = {
   "p2_m2": {
     "name": "Ensalada de Tomate, Aguacate, Cebolla y Lima",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cf9a725d68c4bc3ec3502.png",
-    "calories": 226.2,
+    "calories": 233.7,
     "protein": 4,
-    "carbs": 23,
+    "carbs": 25.5,
     "fats": 16,
     "ingredients": [
       {
@@ -1061,11 +1101,11 @@ const foodDatabase = {
       },
       {
         "name": "Lima",
-        "quantity": "50",
+        "quantity": "75",
         "unit": "g",
-        "calories": 15,
+        "calories": 22.5,
         "protein": 0,
-        "carbs": 5,
+        "carbs": 7.5,
         "fats": 0,
         "baseCalories": 0.3,
         "baseProtein": 0,
@@ -1084,6 +1124,19 @@ const foodDatabase = {
         "protein": 0,
         "carbs": 0,
         "fats": 5
+      },
+      {
+        "name": "Sal",
+        "quantity": "0.3",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
       }
     ],
     "preparation": "1. Cortar el tomate y el aguacate en dados. 2. Picar la cebolla en juliana fina. 3. Mezclar todos los ingredientes en un bol. 4. Exprimir el zumo de media lima por encima, añadir aceite de oliva y sal. Mezclar bien.",
@@ -1130,10 +1183,10 @@ const foodDatabase = {
   "p2_m4": {
     "name": "Yogurt Protéico con Frutos Rojos y Secos",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afea2b91eb35e413d4ab6.png",
-    "calories": 195,
-    "protein": 7.75,
-    "carbs": 20,
-    "fats": 9.25,
+    "calories": 217.5,
+    "protein": 8.25,
+    "carbs": 20.75,
+    "fats": 11.25,
     "ingredients": [
       {
         "name": "Yogur Protéico",
@@ -1163,12 +1216,12 @@ const foodDatabase = {
       },
       {
         "name": "Frutos Secos",
-        "quantity": "10",
+        "quantity": "15",
         "unit": "g",
-        "calories": 45,
-        "protein": 1,
-        "carbs": 1.5,
-        "fats": 4,
+        "calories": 67.5,
+        "protein": 1.5,
+        "carbs": 2.25,
+        "fats": 6,
         "baseCalories": 4.5,
         "baseProtein": 0.1,
         "baseCarbs": 0.15,
@@ -1283,10 +1336,10 @@ const foodDatabase = {
   "p3_m1": {
     "name": "Ensala de Patata, Atún y Huevo",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afc08b91eb31afe3d4796.png",
-    "calories": 798.2,
-    "protein": 65.80000000000001,
-    "carbs": 79.83,
-    "fats": 23.7,
+    "calories": 841.2,
+    "protein": 67.4,
+    "carbs": 89.08333333333334,
+    "fats": 24.3,
     "ingredients": [
       {
         "name": "Patata",
@@ -1355,12 +1408,12 @@ const foodDatabase = {
       },
       {
         "name": "Maíz",
-        "quantity": "75",
+        "quantity": "125",
         "unit": "g",
-        "calories": 64.5,
-        "protein": 2.4,
-        "carbs": 13.88,
-        "fats": 0.9,
+        "calories": 107.5,
+        "protein": 4,
+        "carbs": 23.133333333333336,
+        "fats": 1.5,
         "baseCalories": 0.86,
         "baseProtein": 0.032,
         "baseCarbs": 0.18506666666666668,
@@ -1404,6 +1457,32 @@ const foodDatabase = {
         "protein": 0,
         "carbs": 0,
         "fats": 5
+      },
+      {
+        "name": "Vinagre",
+        "quantity": "5",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Sal",
+        "quantity": "0.3",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
       }
     ],
     "preparation": "1. Cocer las patatas con piel en agua con sal hasta que estén tiernas (unos 20-25 minutos). Dejar enfriar, pelar y cortar en dados. 2. Cocer los huevos en agua hirviendo durante 10 minutos. Dejar enfriar, pelar y cortar en rodajas o trozos. 3. Picar finamente el pimiento verde, pimiento rojo, cebolla y tomate. 4. En un bol grande, mezclar las patatas, los huevos, las verduras picadas, el maíz dulce (escurrido) y el atún (escurrido y desmenuzado). 5. Aliñar con aceite de oliva virgen extra, vinagre y sal al gusto. Mezclar con cuidado.",
@@ -1412,19 +1491,19 @@ const foodDatabase = {
   "p3_m2": {
     "name": "Crema de Verduras Variadas",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cd68425d68cc771ebd10a.png",
-    "calories": 90,
-    "protein": 6,
-    "carbs": 15,
-    "fats": 0.6000000000000001,
+    "calories": 120,
+    "protein": 8,
+    "carbs": 20,
+    "fats": 0.8,
     "ingredients": [
       {
         "name": "Calabaza",
-        "quantity": "100",
+        "quantity": "200",
         "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
+        "calories": 60,
+        "protein": 4,
+        "carbs": 10,
+        "fats": 0.4,
         "baseCalories": 0.3,
         "baseProtein": 0.02,
         "baseCarbs": 0.05,
@@ -1463,19 +1542,19 @@ const foodDatabase = {
   "p3_m3": {
     "name": "Solomillo/Filete de Ternera a la Plancha",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afe6c0ed5060d3743015a.png",
-    "calories": 239.2,
-    "protein": 31.5,
+    "calories": 348.4,
+    "protein": 42,
     "carbs": 0,
-    "fats": 12.5,
+    "fats": 20,
     "ingredients": [
       {
         "name": "Solomillo de Ternera",
-        "quantity": "150",
+        "quantity": "200",
         "unit": "g",
-        "calories": 195,
-        "protein": 31.5,
+        "calories": 260,
+        "protein": 42,
         "carbs": 0,
-        "fats": 7.5,
+        "fats": 10,
         "baseCalories": 1.3,
         "baseProtein": 0.21,
         "baseCarbs": 0,
@@ -1483,16 +1562,16 @@ const foodDatabase = {
       },
       {
         "name": "Aceite de Oliva Virgen Extra",
-        "quantity": "5",
+        "quantity": "10",
         "unit": "g",
         "baseCalories": 8.84,
         "baseProtein": 0,
         "baseCarbs": 0,
         "baseFats": 1,
-        "calories": 44.2,
+        "calories": 88.4,
         "protein": 0,
         "carbs": 0,
-        "fats": 5
+        "fats": 10
       }
     ],
     "preparation": "1. Sacar el filete o solomillo de ternera del refrigerador unos 15-20 minutos antes de cocinar para que se temple. 2. Sazonar la carne con sal y pimienta negra recién molida justo antes de ponerla en la plancha. 3. Calentar una plancha o sartén de fondo grueso a fuego alto hasta que esté bien caliente. Añadir una gota de aceite de oliva y extenderlo. 4. Cocinar el filete al gusto. 5. Dejar reposar la carne un par de minutos antes de servir para que los jugos se redistribuyan.",
@@ -1565,19 +1644,19 @@ const foodDatabase = {
   "p3_m5": {
     "name": "Yogur Protéico (Sabores, Natural...)",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afd789b8ed38b127cbc09.png",
-    "calories": 162.5,
-    "protein": 26.5,
-    "carbs": 10,
-    "fats": 0.5,
+    "calories": 130,
+    "protein": 21.2,
+    "carbs": 8,
+    "fats": 0.4,
     "ingredients": [
       {
         "name": "Yogur Protéico",
-        "quantity": "250",
+        "quantity": "200",
         "unit": "g",
-        "calories": 162.5,
-        "protein": 26.5,
-        "carbs": 10,
-        "fats": 0.5,
+        "calories": 130,
+        "protein": 21.2,
+        "carbs": 8,
+        "fats": 0.4,
         "baseCalories": 0.65,
         "baseProtein": 0.106,
         "baseCarbs": 0.04,
@@ -1999,20 +2078,21 @@ const foodDatabase = {
     "preparation": "1. Seleccionar la fruta densa de preferencia. 2. Para plátanos: pelar la piel y consumir directamente. 3. Para manzanas o peras: lavar bien la fruta. Se puede consumir con piel o pelada."
   }
 };
+
 const dailyMenus = [
   {
     "name": "Entreno 1",
     "targetMacros": {
-      "calories": 2697,
-      "protein": 203,
-      "carbs": 298,
-      "fats": 78
+      "calories": 2910,
+      "protein": 218,
+      "carbs": 332,
+      "fats": 81
     },
     "baselineTotals": {
-      "calories": 2696.25,
-      "protein": 203.22,
-      "carbs": 297.98,
-      "fats": 78.07
+      "calories": 2909.8500000000004,
+      "protein": 218.13666666666666,
+      "carbs": 332.0233333333333,
+      "fats": 80.66666666666666
     },
     "desayuno": [
       "p0_m0"
@@ -2033,16 +2113,16 @@ const dailyMenus = [
   {
     "name": "Entreno 2",
     "targetMacros": {
-      "calories": 2725,
-      "protein": 176,
-      "carbs": 341,
-      "fats": 70
+      "calories": 2984,
+      "protein": 188,
+      "carbs": 410,
+      "fats": 62
     },
     "baselineTotals": {
-      "calories": 2725.2,
-      "protein": 175.98,
-      "carbs": 341.1,
-      "fats": 70.05
+      "calories": 2983.5499999999997,
+      "protein": 187.73999999999998,
+      "carbs": 410.22499999999997,
+      "fats": 62.425666666666665
     },
     "desayuno": [
       "p1_m0",
@@ -2063,15 +2143,16 @@ const dailyMenus = [
   {
     "name": "Libre 1",
     "targetMacros": {
-      "calories": 2000,
-      "protein": 150,
-      "carbs": 151
+      "calories": 2064,
+      "protein": 145,
+      "carbs": 187,
+      "fats": 86
     },
     "baselineTotals": {
-      "calories": 1914.0333333333333,
-      "protein": 142.33333333333334,
-      "carbs": 169.83333333333334,
-      "fats": 77
+      "calories": 2063.7353333333335,
+      "protein": 144.85411333333334,
+      "carbs": 187.21123333333333,
+      "fats": 85.50652
     },
     "desayuno": [
       "p2_m0"
@@ -2091,15 +2172,16 @@ const dailyMenus = [
   {
     "name": "Libre 2",
     "targetMacros": {
-      "calories": 2000,
-      "protein": 150,
-      "carbs": 150
+      "calories": 2133,
+      "protein": 172,
+      "carbs": 211,
+      "fats": 70
     },
     "baselineTotals": {
-      "calories": 1983.5,
-      "protein": 163.44,
-      "carbs": 199.04999999999998,
-      "fats": 61.52
+      "calories": 2133.2000000000003,
+      "protein": 172.23999999999998,
+      "carbs": 211.30333333333334,
+      "fats": 69.72
     },
     "desayuno": [
       "p3_m0"
