@@ -1,3 +1,5 @@
+// Titulo: Plan de Alimentación
+// Ajuste 10/12/2026: dos comidas renovadas con recetas completas de NUTR_DATA; kcal diarias conservadas (diferencia <1 kcal).
 const foodDatabase = {
   "p0_m0": {
     "name": "Tostada de Centeno con Huevo y Queso Cottage",
@@ -62,96 +64,6 @@ const foodDatabase = {
     ],
     "preparation": "1. Tostar el pan de centeno. 2. Cocinar los huevos al gusto (revueltos, pochados, a la plancha). 3. Untar el queso cottage sobre las tostadas. 4. Añadir el aguacate laminado (si se usa en la receta ajustada) y los huevos encima.",
     "originalBaseRecipeId": "des_tostada_de_centeno_con_huevo_y_queso_cottage"
-  },
-  "p0_m1": {
-    "name": "Patatas Cocidas con Salteado de Verduras y Hamburguesa a la plancha",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cf8559b0c6709fc9afa98.png",
-    "calories": 434.2,
-    "protein": 44,
-    "carbs": 17.5,
-    "fats": 21.35,
-    "ingredients": [
-      {
-        "name": "Patata",
-        "quantity": "50",
-        "unit": "g",
-        "calories": 45,
-        "protein": 1,
-        "carbs": 10,
-        "fats": 0.05,
-        "baseCalories": 0.9,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.2,
-        "baseFats": 0.001
-      },
-      {
-        "name": "Pimiento Verde",
-        "quantity": "50",
-        "unit": "g",
-        "calories": 15,
-        "protein": 1,
-        "carbs": 2.5,
-        "fats": 0.1,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Pimiento Rojo",
-        "quantity": "50",
-        "unit": "g",
-        "calories": 15,
-        "protein": 1,
-        "carbs": 2.5,
-        "fats": 0.1,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Cebolla",
-        "quantity": "50",
-        "unit": "g",
-        "calories": 15,
-        "protein": 1,
-        "carbs": 2.5,
-        "fats": 0.1,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Hamburguesa de Pavo-Pollo",
-        "quantity": "200",
-        "unit": "g",
-        "calories": 300,
-        "protein": 40,
-        "carbs": 0,
-        "fats": 16,
-        "baseCalories": 1.5,
-        "baseProtein": 0.2,
-        "baseCarbs": 0,
-        "baseFats": 0.08
-      },
-      {
-        "name": "Aceite de Oliva Virgen Extra",
-        "quantity": "5",
-        "unit": "g",
-        "calories": 44.2,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 5,
-        "baseCalories": 8.84,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 1
-      }
-    ],
-    "preparation": "1. Cocer las patatas en agua con sal. 2. Mientras, saltear las verduras (pimiento, cebolla) en una sartén. 3. Cocinar la hamburguesa a la plancha. 4. Servir las patatas cocidas con el salteado de verduras y la hamburguesa.",
-    "originalBaseRecipeId": "cc_patatas_cocidas_con_salteado_de_verduras_y_hamburguesa_a_la_plancha"
   },
   "p0_m2": {
     "name": "Boniato asado con ensalada de tomate",
@@ -715,95 +627,6 @@ const foodDatabase = {
     "preparation": "1. Prepara un bocadillo con un par de rebanadas de Pan de Centeno. 2. Añade el Atún y opcionalmente tomate y lechuga.",
     "originalBaseRecipeId": "des_sandwich_vegetal_de_atn"
   },
-  "p2_m1": {
-    "name": "Calabacín con Cebolla a la Plancha",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afc8e9b8ed35d8e7cbb0e.png",
-    "calories": 89.2,
-    "protein": 3,
-    "carbs": 7.5,
-    "fats": 5.3,
-    "ingredients": [
-      {
-        "name": "Calabacín",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Cebolla",
-        "quantity": "50",
-        "unit": "g",
-        "calories": 15,
-        "protein": 1,
-        "carbs": 2.5,
-        "fats": 0.1,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Aceite de oliva virgen extra",
-        "quantity": "5",
-        "unit": "g",
-        "calories": 44.2,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 5,
-        "baseCalories": 8.84,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 1
-      }
-    ],
-    "preparation": "1. Lavar el calabacín y cortarlo en rodajas de aproximadamente 0.5 a 1 cm de grosor. Pelar y cortar la cebolla en juliana o rodajas. 2. Calentar una plancha o sartén grande con un chorrito de aceite de oliva a fuego medio-alto. 3. Colocar las rodajas de calabacín y la cebolla sobre la plancha caliente. Cocinar durante 3-5 minutos por cada lado, o hasta que estén tiernos y presenten marcas doradas de la plancha. 4. Sazonar con sal, pimienta y opcionalmente un poco de ajo en polvo u orégano durante la cocción o al final.",
-    "originalBaseRecipeId": "pp_calabacn_con_cebolla_a_la_plancha"
-  },
-  "p2_m2": {
-    "name": "Pechuga de Pollo a la Plancha",
-    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b66b3087f0f2415505fc9a.png",
-    "calories": 324.2,
-    "protein": 49.00000000000001,
-    "carbs": 0,
-    "fats": 12,
-    "ingredients": [
-      {
-        "name": "Pechuga de Pollo",
-        "quantity": "175",
-        "unit": "g",
-        "calories": 280,
-        "protein": 49.00000000000001,
-        "carbs": 0,
-        "fats": 7,
-        "baseCalories": 1.6,
-        "baseProtein": 0.28,
-        "baseCarbs": 0,
-        "baseFats": 0.04
-      },
-      {
-        "name": "Aceite de oliva virgen extra",
-        "quantity": "5",
-        "unit": "g",
-        "calories": 44.2,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 5,
-        "baseCalories": 8.84,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 1
-      }
-    ],
-    "preparation": "1. Sazonar la pechuga de pollo con sal, pimienta y especias al gusto. 2. Calentar una plancha o sartén antiadherente con una gota de aceite. 3. Cocinar la pechuga hasta que esté dorada por fuera y cocida por dentro.",
-    "originalBaseRecipeId": "ac_pechuga_de_pollo_a_la_plancha"
-  },
   "p2_m3": {
     "name": "Quinoa con ternera y verduras",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/quinoa-ternera-verduras.jpg",
@@ -1185,9 +1008,174 @@ const foodDatabase = {
     ],
     "preparation": "1. Abrir el paquete de tortitas de legumbres. 2. Consumir directamente como snack crujiente. Son ideales para picar entre horas.",
     "originalBaseRecipeId": "ext_tortitas_de_legumbres_mercadona"
+  },
+  "p0_m1": {
+    "name": "Solomillo de Ternera con Pimientos Salteados",
+    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/699b48a055d8bc3caf4b1f0b.png",
+    "preparation": "1. Cortar los pimientos y la cebolla en tiras. 2. Saltear las verduras en una sartén con aceite hasta que estén tiernas. 3. Cocinar el solomillo de ternera a la plancha al punto deseado. 4. Servir el solomillo acompañado de los pimientos salteados.",
+    "ingredients": [
+      {
+        "name": "Solomillo de Ternera",
+        "quantity": "200",
+        "unit": "g",
+        "calories": 260,
+        "protein": 42,
+        "carbs": 0,
+        "fats": 10,
+        "baseCalories": 1.3,
+        "baseProtein": 0.21,
+        "baseCarbs": 0,
+        "baseFats": 0.05
+      },
+      {
+        "name": "Pimiento Rojo",
+        "quantity": "125",
+        "unit": "g",
+        "calories": 37.5,
+        "protein": 2.5,
+        "carbs": 6.25,
+        "fats": 0.25,
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002
+      },
+      {
+        "name": "Pimiento Verde",
+        "quantity": "125",
+        "unit": "g",
+        "calories": 37.5,
+        "protein": 2.5,
+        "carbs": 6.25,
+        "fats": 0.25,
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "35",
+        "unit": "g",
+        "calories": 10.5,
+        "protein": 0.7000000000000001,
+        "carbs": 1.75,
+        "fats": 0.07,
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "unit": "g",
+        "calories": 88.4,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 10,
+        "baseCalories": 8.84,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 1
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 150
+    },
+    "calories": 433.9,
+    "protein": 47.7,
+    "carbs": 14.25,
+    "fats": 20.57
+  },
+  "p2_m1": {
+    "name": "Falso Risotto de Coliflor con Pollo y Setas",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cee78c174d4e6d420b9d.png",
+    "preparation": "1. Rallar la coliflor hasta que parezca arroz. 2. Saltear pollo y champiñones con cebolla. 3. Añadir la coliflor y saltear 5 min (no debe ablandarse demasiado). 4. Sazonar al gusto.",
+    "ingredients": [
+      {
+        "name": "Coliflor",
+        "quantity": "125",
+        "unit": "g",
+        "calories": 37.5,
+        "protein": 3.125,
+        "carbs": 5.500000000000001,
+        "fats": 0.5,
+        "baseCalories": 0.3,
+        "baseProtein": 0.025,
+        "baseCarbs": 0.044000000000000004,
+        "baseFats": 0.004,
+        "category": "default_veg",
+        "nutritionReference": "CoFID 2021 13-512 Cauliflower, raw"
+      },
+      {
+        "name": "Pechuga de Pollo",
+        "quantity": "200",
+        "unit": "g",
+        "calories": 320,
+        "protein": 56.00000000000001,
+        "carbs": 0,
+        "fats": 8,
+        "baseCalories": 1.6,
+        "baseProtein": 0.28,
+        "baseCarbs": 0,
+        "baseFats": 0.04
+      },
+      {
+        "name": "Champiñones",
+        "quantity": "100",
+        "unit": "g",
+        "calories": 7.000000000000001,
+        "protein": 1,
+        "carbs": 0.3,
+        "fats": 0.2,
+        "baseCalories": 0.07,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.003,
+        "baseFats": 0.002,
+        "category": "default_veg",
+        "nutritionReference": "CoFID 2021 13-505 Mushrooms, white, raw"
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "15",
+        "unit": "g",
+        "calories": 4.5,
+        "protein": 0.3,
+        "carbs": 0.75,
+        "fats": 0.03,
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "5",
+        "unit": "g",
+        "calories": 44.2,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 5,
+        "baseCalories": 8.84,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 1
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 87
+    },
+    "calories": 413.2,
+    "protein": 60.425000000000004,
+    "carbs": 6.550000000000001,
+    "fats": 13.729999999999999
   }
 };
-
 const dailyMenus = [
   {
     "name": "Entreno 1",
@@ -1211,10 +1199,10 @@ const dailyMenus = [
       "p0_m5"
     ],
     "baselineTotals": {
-      "calories": 1698.9200000000003,
-      "protein": 155.9328,
-      "carbs": 138.2053,
-      "fats": 56.845
+      "calories": 1698.62,
+      "protein": 159.63280000000003,
+      "carbs": 134.9553,
+      "fats": 56.065
     }
   },
   {
@@ -1255,8 +1243,7 @@ const dailyMenus = [
       "p2_m0"
     ],
     "comida": [
-      "p2_m1",
-      "p2_m2"
+      "p2_m1"
     ],
     "cena": [
       "p2_m3"
@@ -1266,10 +1253,10 @@ const dailyMenus = [
       "p2_m5"
     ],
     "baselineTotals": {
-      "calories": 1551.6000000000001,
-      "protein": 154.45000000000002,
-      "carbs": 97.5,
-      "fats": 49.9
+      "calories": 1551.4,
+      "protein": 162.875,
+      "carbs": 96.55,
+      "fats": 46.33
     }
   },
   {
@@ -1299,4 +1286,3 @@ const dailyMenus = [
     }
   }
 ];
-
