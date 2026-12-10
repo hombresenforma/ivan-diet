@@ -1,6 +1,5 @@
 // Titulo: Plan de Alimentación
-// Alergias: 
-// Ajuste 27/11/2026: Libre 1 y Libre 2 a ~1500 kcal. Se preservan entreno y Extras INVIERNO. Recetas tocadas verificadas completas en NUTR_DATA.
+// Ajuste 10/12/2026: dos comidas de entreno renovadas, recorte moderado calculado sobre cantidades; libres e invierno conservados.
 const foodDatabase = {
   "p0_m0": {
     "name": "Revuelto de Huevos con Jamón",
@@ -708,54 +707,27 @@ const foodDatabase = {
     "originalBaseRecipeId": "des_tostada_de_centeno_con_huevo_y_aguacate"
   },
   "p2_m1": {
-    "name": "Ensalada de berenjena y tomate asado, queso y pollo con arroz",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/684ef97c6202d51cbcde28c8.png",
-    "calories": 655,
-    "protein": 58,
-    "carbs": 60,
-    "fats": 18,
+    "name": "Potaje de Garbanzos con Espinacas y Bacalao",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cfb06984f10e4539887a.png",
+    "preparation": "1. Sofreír cebolla y ajo. 2. Añadir espinacas y rehogar. 3. Añadir garbanzos y caldo (o agua). Cocer 10 min. 4. Añadir el bacalao desmigado y cocer 5 min más. 5. Servir con huevo duro picado.",
     "ingredients": [
       {
-        "name": "Berenjena",
-        "quantity": "50",
+        "name": "Garbanzos Cocidos",
+        "quantity": "125",
         "unit": "g",
-        "calories": 15,
-        "protein": 1,
-        "carbs": 2.5,
-        "fats": 0.1,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
+        "baseCalories": 1.29,
+        "baseProtein": 0.084,
+        "baseCarbs": 0.18300000000000002,
+        "baseFats": 0.03,
+        "nutrientSource": "CoFID 2021 13-670 · Beans, chick peas, canned, re-heated, drained",
+        "weighing": "crudo, parte comestible",
+        "calories": 161.25,
+        "protein": 10.5,
+        "carbs": 22.875000000000004,
+        "fats": 3.75
       },
       {
-        "name": "Tomate",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Queso de Cabra",
-        "quantity": "20",
-        "unit": "g",
-        "calories": 70,
-        "protein": 5,
-        "carbs": 0.4,
-        "fats": 5,
-        "baseCalories": 3.5,
-        "baseProtein": 0.25,
-        "baseCarbs": 0.02,
-        "baseFats": 0.25
-      },
-      {
-        "name": "Pechuga de Pollo",
+        "name": "Bacalao Desalado",
         "quantity": "150",
         "unit": "g",
         "calories": 240,
@@ -768,72 +740,90 @@ const foodDatabase = {
         "baseFats": 0.04
       },
       {
-        "name": "Arroz",
-        "quantity": "70",
+        "name": "Espinacas",
+        "quantity": "100",
         "unit": "g",
-        "calories": 255.5,
-        "protein": 8.4,
-        "carbs": 52.5,
-        "fats": 1.4000000000000001,
-        "baseCalories": 3.65,
-        "baseProtein": 0.12,
-        "baseCarbs": 0.75,
-        "baseFats": 0.02
+        "baseCalories": 0.16,
+        "baseProtein": 0.026000000000000002,
+        "baseCarbs": 0.002,
+        "baseFats": 0.006,
+        "nutrientSource": "CoFID 2021 13-521 · Spinach, baby, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 16,
+        "protein": 2.6,
+        "carbs": 0.2,
+        "fats": 0.6
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "50",
+        "unit": "g",
+        "baseCalories": 0.35000000000000003,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.08,
+        "baseFats": 0.001,
+        "nutrientSource": "CoFID 2021 13-499 · Onions, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 17.5,
+        "protein": 0.5,
+        "carbs": 4,
+        "fats": 0.05
+      },
+      {
+        "name": "Ajo",
+        "quantity": "3",
+        "unit": "g",
+        "baseCalories": 0.98,
+        "baseProtein": 0.079,
+        "baseCarbs": 0.163,
+        "baseFats": 0.006,
+        "nutrientSource": "CoFID 2021 13-244 · Garlic, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 2.94,
+        "protein": 0.237,
+        "carbs": 0.489,
+        "fats": 0.018000000000000002
+      },
+      {
+        "name": "Huevo Cocido",
+        "quantity": "1",
+        "unit": "ud",
+        "baseCalories": 78.6,
+        "baseProtein": 7.56,
+        "baseCarbs": 0,
+        "baseFats": 5.3999999999999995,
+        "nutrientSource": "CoFID 2021 12-937 · Eggs, chicken, whole, raw",
+        "weighing": "crudo, parte comestible",
+        "gramsPerUnit": 60,
+        "calories": 78.6,
+        "protein": 7.56,
+        "carbs": 0,
+        "fats": 5.3999999999999995
       },
       {
         "name": "Aceite de Oliva Virgen Extra",
         "quantity": "5",
         "unit": "g",
-        "calories": 44.2,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 5,
-        "baseCalories": 8.84,
+        "baseCalories": 8.99,
         "baseProtein": 0,
         "baseCarbs": 0,
-        "baseFats": 1
-      },
-      {
-        "name": "Sal",
-        "quantity": "1",
-        "unit": "g",
-        "calories": 0,
+        "baseFats": 0.999,
+        "nutrientSource": "CoFID 2021 17-038 · aceite de oliva",
+        "calories": 44.95,
         "protein": 0,
         "carbs": 0,
-        "fats": 0,
-        "baseCalories": 0,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 0
-      },
-      {
-        "name": "Pimienta",
-        "quantity": "1",
-        "unit": "g",
-        "calories": 0,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 0,
-        "baseCalories": 0,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 0
-      },
-      {
-        "name": "Albahaca",
-        "quantity": "1",
-        "unit": "g",
-        "calories": 0,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 0,
-        "baseCalories": 0,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 0
+        "fats": 4.995
       }
     ],
-    "preparation": "1. Precalentar el horno a 200°C. Cortar la berenjena en rodajas o dados y los tomates por la mitad o en cuartos. Rociar con aceite de oliva, salpimentar y asar durante 20-25 minutos o hasta que estén tiernos. 2. Cocinar la pechuga de pollo (a la plancha, asada o hervida) y cortarla en trozos o tiras. 3. Cocer el arroz según las instrucciones del paquete. Puede usarse caliente, tibio o frío. 4. Cortar el queso (tipo feta, mozzarella fresca, o el de preferencia) en dados. 5. En un bol grande, combinar el arroz, la berenjena y tomate asados, el pollo y el queso. 6. Aliñar con aceite de oliva virgen extra, vinagre balsámico (opcional) y hierbas frescas como albahaca u orégano. Mezclar suavemente."
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 83
+    },
+    "calories": 561.24,
+    "protein": 63.39700000000001,
+    "carbs": 27.564000000000004,
+    "fats": 20.813000000000002
   },
   "p2_m2": {
     "name": "Patata con brócoli y pollo asado",
@@ -1040,80 +1030,94 @@ const foodDatabase = {
     "originalBaseRecipeId": "des_tostada_de_centeno_con_huevo_y_queso_cottage"
   },
   "p3_m1": {
-    "name": "Cuscús integral con pavo y calabaza",
-    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/cuscus-pavo-calabaza.jpg",
-    "calories": 516,
-    "protein": 44,
-    "carbs": 45,
-    "fats": 16,
+    "name": "Pollo al limón con espárragos y espinacas",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/pollo-limon-esparragos.jpg",
+    "preparation": "1. Cocinar el pollo a la plancha con parte del aceite. 2. Saltear los espárragos y las espinacas con el resto. 3. Añadir el zumo de limón al pollo y servir.",
     "ingredients": [
       {
-        "name": "Cuscús integral",
-        "quantity": "50",
+        "name": "Pechuga de Pollo",
+        "quantity": "200",
         "unit": "g",
-        "calories": 182.5,
-        "protein": 6,
-        "carbs": 37.5,
-        "fats": 1,
-        "baseCalories": 3.65,
-        "baseProtein": 0.12,
-        "baseCarbs": 0.75,
-        "baseFats": 0.02
-      },
-      {
-        "name": "Pechuga de pavo",
-        "quantity": "125",
-        "unit": "g",
-        "calories": 200,
-        "protein": 35,
-        "carbs": 0,
-        "fats": 5,
-        "baseCalories": 1.6,
-        "baseProtein": 0.28,
+        "baseCalories": 1.06,
+        "baseProtein": 0.24,
         "baseCarbs": 0,
-        "baseFats": 0.04
+        "baseFats": 0.011000000000000001,
+        "nutrientSource": "CoFID 2021 18-290 · Chicken, light meat, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 212,
+        "protein": 48,
+        "carbs": 0,
+        "fats": 2.2
       },
       {
-        "name": "Calabaza",
-        "quantity": "50",
+        "name": "Espárragos verdes",
+        "quantity": "150",
         "unit": "g",
-        "calories": 15,
-        "protein": 1,
-        "carbs": 2.5,
-        "fats": 0.1,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
+        "baseCalories": 0.25,
+        "baseProtein": 0.028999999999999998,
+        "baseCarbs": 0.02,
+        "baseFats": 0.006,
+        "nutrientSource": "CoFID 2021 13-157 · Asparagus, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 37.5,
+        "protein": 4.35,
+        "carbs": 3,
+        "fats": 0.9
       },
       {
-        "name": "Pimiento rojo",
-        "quantity": "100",
+        "name": "Espinacas",
+        "quantity": "150",
         "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
+        "baseCalories": 0.16,
+        "baseProtein": 0.026000000000000002,
+        "baseCarbs": 0.002,
+        "baseFats": 0.006,
+        "nutrientSource": "CoFID 2021 13-521 · Spinach, baby, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 24,
+        "protein": 3.9000000000000004,
+        "carbs": 0.3,
+        "fats": 0.9
       },
       {
-        "name": "Aceite de oliva virgen extra",
+        "name": "Zumo de limón",
+        "quantity": "20",
+        "unit": "g",
+        "baseCalories": 0.07,
+        "baseProtein": 0.003,
+        "baseCarbs": 0.016,
+        "baseFats": 0,
+        "nutrientSource": "CoFID 2021 14-277 · Lemon juice, fresh",
+        "weighing": "crudo, parte comestible",
+        "calories": 1.4000000000000001,
+        "protein": 0.06,
+        "carbs": 0.32,
+        "fats": 0
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
         "quantity": "10",
         "unit": "g",
-        "calories": 88.4,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 10,
-        "baseCalories": 8.84,
+        "baseCalories": 8.99,
         "baseProtein": 0,
         "baseCarbs": 0,
-        "baseFats": 1
+        "baseFats": 0.999,
+        "nutrientSource": "CoFID 2021 17-038 · aceite de oliva",
+        "calories": 89.9,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 9.99
       }
     ],
-    "preparation": "1. Cortar la calabaza en dados pequeños y ablandarla 4–5 minutos en microondas. 2. Hidratar el cuscús según el envase. 3. Saltear el pavo y el pimiento con el aceite; incorporar la calabaza y el cuscús."
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 13
+    },
+    "calories": 364.79999999999995,
+    "protein": 56.31,
+    "carbs": 3.6199999999999997,
+    "fats": 13.99
   },
   "p3_m3": {
     "name": "Pollo al curry thai con arroz",
@@ -1689,15 +1693,16 @@ const dailyMenus = [
   {
     "name": "Entreno 1",
     "targetMacros": {
-      "calories": 2000,
-      "protein": 150,
-      "carbs": 150
+      "calories": 1622,
+      "protein": 126,
+      "carbs": 100,
+      "fats": 78
     },
     "baselineTotals": {
-      "calories": 1715,
-      "protein": 121,
-      "carbs": 133,
-      "fats": 75
+      "calories": 1621.54,
+      "protein": 126.34700000000001,
+      "carbs": 100.114,
+      "fats": 77.813
     },
     "desayuno": [
       "p2_m0"
@@ -1716,15 +1721,16 @@ const dailyMenus = [
   {
     "name": "Entreno 2",
     "targetMacros": {
-      "calories": 2000,
-      "protein": 150,
-      "carbs": 150
+      "calories": 1609,
+      "protein": 151,
+      "carbs": 105,
+      "fats": 63
     },
     "baselineTotals": {
-      "calories": 1760,
-      "protein": 139,
-      "carbs": 146,
-      "fats": 65
+      "calories": 1608.6,
+      "protein": 151.06,
+      "carbs": 104.72,
+      "fats": 62.63
     },
     "desayuno": [
       "p3_m0"
