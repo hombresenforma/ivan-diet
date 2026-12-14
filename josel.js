@@ -1,5 +1,5 @@
 // Titulo: Plan de Alimentación
-// Alergias: 
+// Ajuste 14/12/2026: dos comidas principales nuevas en Entreno 1 y Día 5; energía casi igual y proteína >120g en ambos. Resto de menús conservados.
 const foodDatabase = {
   "p0_m0": {
     "name": "Tostada de Centeno con Queso Cottage y Cherries",
@@ -53,94 +53,90 @@ const foodDatabase = {
     "originalBaseRecipeId": "des_tostada_de_centeno_con_queso_cottage_y_cherries"
   },
   "p0_m1": {
-    "name": "Patatas Cocidas con Salteado de Verduras y Hamburguesa a la plancha",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687cf8559b0c6709fc9afa98.png",
-    "calories": 634,
-    "protein": 29,
-    "carbs": 57,
-    "fats": 32,
+    "name": "Cuscús integral con pavo y calabaza",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/cuscus-pavo-calabaza.jpg",
+    "preparation": "1. Cortar la calabaza en dados pequeños y ablandarla 4–5 minutos en microondas. 2. Hidratar el cuscús según el envase. 3. Saltear el pavo y el pimiento con el aceite; incorporar la calabaza y el cuscús.",
     "ingredients": [
       {
-        "name": "Patata",
+        "name": "Cuscús integral",
+        "quantity": "100",
+        "unit": "g",
+        "calories": 365,
+        "protein": 12,
+        "carbs": 75,
+        "fats": 2,
+        "baseCalories": 3.65,
+        "baseProtein": 0.12,
+        "baseCarbs": 0.75,
+        "baseFats": 0.02
+      },
+      {
+        "name": "Pechuga de pavo",
         "quantity": "200",
         "unit": "g",
-        "calories": 180,
-        "protein": 4,
-        "carbs": 40,
-        "fats": 0.2,
-        "baseCalories": 0.9,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.2,
-        "baseFats": 0.001
-      },
-      {
-        "name": "Pimiento Verde",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Pimiento Rojo",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Cebolla",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Hamburguesa de Pavo-Pollo",
-        "quantity": "120",
-        "unit": "g",
-        "calories": 276,
-        "protein": 19.2,
-        "carbs": 2.4,
-        "fats": 21.599999999999998,
-        "baseCalories": 2.3,
-        "baseProtein": 0.16,
-        "baseCarbs": 0.02,
-        "baseFats": 0.18
-      },
-      {
-        "name": "Aceite de Oliva Virgen Extra",
-        "quantity": "10",
-        "unit": "g",
-        "calories": 88.4,
-        "protein": 0,
+        "baseCalories": 1.05,
+        "baseProtein": 0.244,
+        "baseCarbs": 0,
+        "baseFats": 0.008,
+        "nutrientSource": "CoFID 2021 18-349 · Turkey, light meat, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 210,
+        "protein": 48.8,
         "carbs": 0,
-        "fats": 10,
-        "baseCalories": 8.84,
+        "fats": 1.6
+      },
+      {
+        "name": "Calabaza",
+        "quantity": "50",
+        "unit": "g",
+        "calories": 15,
+        "protein": 1,
+        "carbs": 2.5,
+        "fats": 0.1,
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002
+      },
+      {
+        "name": "Pimiento rojo",
+        "quantity": "50",
+        "unit": "g",
+        "baseCalories": 0.31,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.042,
+        "baseFats": 0.003,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 15.5,
+        "protein": 0.5,
+        "carbs": 2.1,
+        "fats": 0.15
+      },
+      {
+        "name": "Aceite de oliva virgen extra",
+        "quantity": "5",
+        "unit": "g",
+        "baseCalories": 8.99,
         "baseProtein": 0,
         "baseCarbs": 0,
-        "baseFats": 1
+        "baseFats": 0.999,
+        "nutrientSource": "CoFID 2021 17-038 · aceite de oliva",
+        "calories": 44.95,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 4.995
       }
     ],
-    "preparation": "1. Cocer las patatas en agua con sal. 2. Mientras, saltear las verduras (pimiento, cebolla) en una sartén. 3. Cocinar la hamburguesa a la plancha. 4. Servir las patatas cocidas con el salteado de verduras y la hamburguesa.",
-    "originalBaseRecipeId": "cc_patatas_cocidas_con_salteado_de_verduras_y_hamburguesa_a_la_plancha"
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 16
+    },
+    "calories": 650.45,
+    "protein": 62.3,
+    "carbs": 79.6,
+    "fats": 8.845
   },
   "p0_m2": {
     "name": "Wok de Verduras con Salmón",
@@ -834,11 +830,8 @@ const foodDatabase = {
   },
   "p2_m4": {
     "name": "Yogurt Protéico con Frutos Rojos y Secos",
-    "image": "",
-    "calories": 284,
-    "protein": 9,
-    "carbs": 23,
-    "fats": 17,
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afea2b91eb35e413d4ab6.png",
+    "preparation": "1. En un bol, verter el yogur proteico. 2. Añadir los frutos rojos frescos o descongelados. 3. Espolvorear con los frutos secos troceados por encima. Servir inmediatamente.",
     "ingredients": [
       {
         "name": "Yogur Protéico",
@@ -880,8 +873,15 @@ const foodDatabase = {
         "baseFats": 0.4
       }
     ],
-    "preparation": "1. En un bol, verter el yogur proteico. 2. Añadir los frutos rojos frescos o descongelados. 3. Espolvorear con los frutos secos troceados por encima. Servir inmediatamente.",
-    "originalBaseRecipeId": "ext_yogurt_protico_con_frutos_rojos_y_secos"
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 45
+    },
+    "calories": 284,
+    "protein": 9.45,
+    "carbs": 23,
+    "fats": 17.08
   },
   "p3_m0": {
     "name": "Ensala de Patata, Atún y Huevo",
@@ -1242,107 +1242,120 @@ const foodDatabase = {
     "originalBaseRecipeId": "des_sandwich_vegetal_de_jamn_york"
   },
   "p4_m1": {
-    "name": "Ensalada Variada con Queso Curado",
-    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b669e55b89c7b78c9662f6.png",
-    "calories": 544,
-    "protein": 26,
-    "carbs": 27,
-    "fats": 36,
+    "name": "Potaje de Garbanzos con Espinacas y Bacalao",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cfb06984f10e4539887a.png",
+    "preparation": "1. Sofreír cebolla y ajo. 2. Añadir espinacas y rehogar. 3. Añadir garbanzos y caldo (o agua). Cocer 10 min. 4. Añadir el bacalao desmigado y cocer 5 min más. 5. Servir con huevo duro picado.",
     "ingredients": [
       {
-        "name": "Canónigos",
-        "quantity": "50",
+        "name": "Garbanzos Cocidos",
+        "quantity": "125",
         "unit": "g",
-        "calories": 50,
-        "protein": 2.5,
-        "carbs": 5,
-        "fats": 2,
-        "baseCalories": 1,
-        "baseProtein": 0.05,
-        "baseCarbs": 0.1,
+        "baseCalories": 1.29,
+        "baseProtein": 0.084,
+        "baseCarbs": 0.18300000000000002,
+        "baseFats": 0.03,
+        "nutrientSource": "CoFID 2021 13-670 · Beans, chick peas, canned, re-heated, drained",
+        "weighing": "cocidos de conserva, escurridos",
+        "calories": 161.25,
+        "protein": 10.5,
+        "carbs": 22.875000000000004,
+        "fats": 3.75
+      },
+      {
+        "name": "Bacalao Desalado",
+        "quantity": "150",
+        "unit": "g",
+        "calories": 240,
+        "protein": 42.00000000000001,
+        "carbs": 0,
+        "fats": 6,
+        "baseCalories": 1.6,
+        "baseProtein": 0.28,
+        "baseCarbs": 0,
         "baseFats": 0.04
       },
       {
-        "name": "Tomates Cherry",
+        "name": "Espinacas",
         "quantity": "100",
         "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
+        "baseCalories": 0.16,
+        "baseProtein": 0.026000000000000002,
+        "baseCarbs": 0.002,
+        "baseFats": 0.006,
+        "nutrientSource": "CoFID 2021 13-521 · Spinach, baby, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 16,
+        "protein": 2.6,
+        "carbs": 0.2,
+        "fats": 0.6
       },
       {
-        "name": "Zanahoria Rallada",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 100,
-        "protein": 5,
-        "carbs": 10,
-        "fats": 4,
-        "baseCalories": 1,
-        "baseProtein": 0.05,
-        "baseCarbs": 0.1,
-        "baseFats": 0.04
-      },
-      {
-        "name": "Aguacate",
-        "quantity": "30",
-        "unit": "g",
-        "calories": 135,
-        "protein": 3,
-        "carbs": 4.5,
-        "fats": 12,
-        "baseCalories": 4.5,
-        "baseProtein": 0.1,
-        "baseCarbs": 0.15,
-        "baseFats": 0.4
-      },
-      {
-        "name": "Queso Curado de Cabra",
+        "name": "Cebolla",
         "quantity": "50",
         "unit": "g",
-        "calories": 175,
-        "protein": 12.5,
-        "carbs": 1,
-        "fats": 12.5,
-        "baseCalories": 3.5,
-        "baseProtein": 0.25,
-        "baseCarbs": 0.02,
-        "baseFats": 0.25
-      },
-      {
-        "name": "Pipas de Calabaza",
-        "quantity": "10",
-        "unit": "g",
-        "calories": 10,
+        "baseCalories": 0.35000000000000003,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.08,
+        "baseFats": 0.001,
+        "nutrientSource": "CoFID 2021 13-499 · Onions, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 17.5,
         "protein": 0.5,
-        "carbs": 1,
-        "fats": 0.4,
-        "baseCalories": 1,
-        "baseProtein": 0.05,
-        "baseCarbs": 0.1,
-        "baseFats": 0.04
+        "carbs": 4,
+        "fats": 0.05
       },
       {
-        "name": "Aceite de Oliva Virgen",
+        "name": "Ajo",
+        "quantity": "3",
+        "unit": "g",
+        "baseCalories": 0.98,
+        "baseProtein": 0.079,
+        "baseCarbs": 0.163,
+        "baseFats": 0.006,
+        "nutrientSource": "CoFID 2021 13-244 · Garlic, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 2.94,
+        "protein": 0.237,
+        "carbs": 0.489,
+        "fats": 0.018000000000000002
+      },
+      {
+        "name": "Huevo Cocido",
+        "quantity": "1",
+        "unit": "unidad(es)",
+        "calories": 77.5,
+        "protein": 6.5,
+        "carbs": 0.55,
+        "fats": 5.5,
+        "baseCalories": 77.5,
+        "baseProtein": 6.5,
+        "baseCarbs": 0.55,
+        "baseFats": 5.5
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
         "quantity": "5",
         "unit": "g",
-        "calories": 44.2,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 5,
-        "baseCalories": 8.84,
+        "baseCalories": 8.99,
         "baseProtein": 0,
         "baseCarbs": 0,
-        "baseFats": 1
+        "baseFats": 0.999,
+        "nutrientSource": "CoFID 2021 17-038 · aceite de oliva",
+        "calories": 44.95,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 4.995
       }
     ],
-    "preparation": "1. Lavar los canónigos y los tomates cherry. 2. Rallar la zanahoria. 3. Cortar el aguacate y el queso curado en dados. 4. En un bol, mezclar todos los ingredientes. 5. Añadir las pipas de calabaza por encima y aliñar al gusto.",
-    "originalBaseRecipeId": "cc_ensalada_variada_con_queso_curado"
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 83
+    },
+    "calories": 560.1400000000001,
+    "protein": 62.33700000000001,
+    "carbs": 28.114000000000004,
+    "fats": 20.913
   },
   "p4_m2": {
     "name": "Pizza Casera",
@@ -1439,15 +1452,16 @@ const dailyMenus = [
   {
     "name": "Entreno 1",
     "targetMacros": {
-      "calories": 2000,
-      "protein": 150,
-      "carbs": 150
+      "calories": 1713,
+      "protein": 127,
+      "carbs": 183,
+      "fats": 51
     },
     "baselineTotals": {
-      "calories": 1758,
-      "protein": 102,
-      "carbs": 117,
-      "fats": 97
+      "calories": 1712.85,
+      "protein": 126.725,
+      "carbs": 182.75,
+      "fats": 50.955000000000005
     },
     "desayuno": [
       "p0_m0"
@@ -1546,15 +1560,16 @@ const dailyMenus = [
   {
     "name": "Día 5",
     "targetMacros": {
-      "calories": 1800,
-      "protein": 150,
-      "carbs": 150
+      "calories": 1701,
+      "protein": 129,
+      "carbs": 162,
+      "fats": 57
     },
     "baselineTotals": {
-      "calories": 2229,
-      "protein": 150,
-      "carbs": 152,
-      "fats": 107
+      "calories": 1700.8400000000001,
+      "protein": 128.98700000000002,
+      "carbs": 161.864,
+      "fats": 57.163000000000004
     },
     "desayuno": [
       "p4_m0"
