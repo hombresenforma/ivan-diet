@@ -42,19 +42,19 @@ const foodDatabase = {
   "p0_m1": {
     "name": "Ensalada de Pasta con Pollo",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afc47b91eb349463d47dd.png",
-    "calories": 893,
-    "protein": 64,
-    "carbs": 113,
+    "calories": 856,
+    "protein": 62,
+    "carbs": 105,
     "fats": 19,
     "ingredients": [
       {
         "name": "Pasta Integral",
-        "quantity": "130",
+        "quantity": "120",
         "unit": "g",
-        "calories": 474.5,
-        "protein": 15.6,
-        "carbs": 97.5,
-        "fats": 2.6,
+        "calories": 438,
+        "protein": 14.399999999999999,
+        "carbs": 90,
+        "fats": 2.4,
         "baseCalories": 3.65,
         "baseProtein": 0.12,
         "baseCarbs": 0.75,
@@ -285,19 +285,19 @@ const foodDatabase = {
   "p0_m5": {
     "name": "Frutos Secos (Mezcla)",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68525c0b1d27cfeb580a55f7.png",
-    "calories": 135,
-    "protein": 3,
-    "carbs": 5,
-    "fats": 12,
+    "calories": 90,
+    "protein": 2,
+    "carbs": 3,
+    "fats": 8,
     "ingredients": [
       {
         "name": "Frutos Secos",
-        "quantity": "30",
+        "quantity": "20",
         "unit": "g",
-        "calories": 135,
-        "protein": 3,
-        "carbs": 4.5,
-        "fats": 12,
+        "calories": 90,
+        "protein": 2,
+        "carbs": 3,
+        "fats": 8,
         "baseCalories": 4.5,
         "baseProtein": 0.1,
         "baseCarbs": 0.15,
@@ -551,31 +551,6 @@ const foodDatabase = {
     "originalBaseRecipeId": ""
   },
   "p1_m4": {
-    "name": "Onza de Chocolate 85%",
-    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b51011eba487f7273f1096.png",
-    "calories": 138,
-    "protein": 2,
-    "carbs": 8,
-    "fats": 10,
-    "ingredients": [
-      {
-        "name": "Chocolate 85%",
-        "quantity": "25",
-        "unit": "g",
-        "calories": 137.5,
-        "protein": 1.5,
-        "carbs": 7.5,
-        "fats": 10,
-        "baseCalories": 5.5,
-        "baseProtein": 0.06,
-        "baseCarbs": 0.3,
-        "baseFats": 0.4
-      }
-    ],
-    "preparation": "Consumir directamente.",
-    "originalBaseRecipeId": ""
-  },
-  "p1_m5": {
     "name": "Yogur Protéico (Sabores, Natural...)",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afd789b8ed38b127cbc09.png",
     "calories": 125,
@@ -600,7 +575,7 @@ const foodDatabase = {
     "preparation": "1. Seleccionar el yogur proteico de preferencia. 2. Abrir el envase. 3. Consumir directamente con una cuchara.",
     "originalBaseRecipeId": ""
   },
-  "p1_m6": {
+  "p1_m5": {
     "name": "Tortita de arroz con crema de almendra",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/tortita-arroz-crema-almendra.jpg",
     "calories": 215,
@@ -1269,8 +1244,7 @@ const dailyMenus = [
     ],
     "extra": [
       "p1_m4",
-      "p1_m5",
-      "p1_m6"
+      "p1_m5"
     ]
   },
   {
