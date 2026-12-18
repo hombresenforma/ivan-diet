@@ -841,19 +841,19 @@ const foodDatabase = {
   "p2_m1": {
     "name": "Musakka de Patata al horno con verduras y carne picada",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/684efda5653a2c17a7172d67.png",
-    "calories": 860.9,
-    "protein": 49.5,
-    "carbs": 69.75,
-    "fats": 40.65,
+    "calories": 656.7,
+    "protein": 42.5,
+    "carbs": 49.35,
+    "fats": 30.55,
     "ingredients": [
       {
         "name": "Patata",
-        "quantity": "300",
+        "quantity": "200",
         "unit": "g",
-        "calories": 270,
-        "protein": 6,
-        "carbs": 60,
-        "fats": 0.3,
+        "calories": 180,
+        "protein": 4,
+        "carbs": 40,
+        "fats": 0.2,
         "baseCalories": 0.9,
         "baseProtein": 0.02,
         "baseCarbs": 0.2,
@@ -900,12 +900,12 @@ const foodDatabase = {
       },
       {
         "name": "Queso Rallado",
-        "quantity": "50",
+        "quantity": "30",
         "unit": "g",
-        "calories": 175,
-        "protein": 12.5,
-        "carbs": 1,
-        "fats": 12.5,
+        "calories": 105,
+        "protein": 7.5,
+        "carbs": 0.6,
+        "fats": 7.5,
         "baseCalories": 3.5,
         "baseProtein": 0.25,
         "baseCarbs": 0.02,
@@ -926,12 +926,12 @@ const foodDatabase = {
       },
       {
         "name": "Aceite de Oliva Virgen Extra",
-        "quantity": "10",
+        "quantity": "5",
         "unit": "g",
-        "calories": 88.4,
+        "calories": 44.2,
         "protein": 0,
         "carbs": 0,
-        "fats": 10,
+        "fats": 5,
         "baseCalories": 8.84,
         "baseProtein": 0,
         "baseCarbs": 0,
@@ -1427,29 +1427,29 @@ const foodDatabase = {
     "ingredients": [
       {
         "name": "Pan Integral",
-        "quantity": "50",
+        "quantity": "30",
         "unit": "g",
         "baseCalories": 2.7,
-        "calories": 135,
+        "calories": 81,
         "baseProtein": 0.09,
-        "protein": 4.5,
+        "protein": 2.6999999999999997,
         "baseCarbs": 0.5,
-        "carbs": 25,
+        "carbs": 15,
         "baseFats": 0.03,
-        "fats": 1.5
+        "fats": 0.8999999999999999
       },
       {
         "name": "Requesón",
-        "quantity": "125",
+        "quantity": "150",
         "unit": "g",
         "baseCalories": 1,
-        "calories": 125,
+        "calories": 150,
         "baseProtein": 0.12,
-        "protein": 15,
+        "protein": 18,
         "baseCarbs": 0.04,
-        "carbs": 5,
+        "carbs": 6,
         "baseFats": 0.04,
-        "fats": 5
+        "fats": 6
       },
       {
         "name": "Miel",
@@ -1465,10 +1465,10 @@ const foodDatabase = {
         "fats": 0
       }
     ],
-    "calories": 290.4,
-    "protein": 19.53,
-    "carbs": 38.2,
-    "fats": 6.5,
+    "calories": 261.4,
+    "protein": 20.73,
+    "carbs": 29.2,
+    "fats": 6.9,
     "canonicalRecipe": {
       "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
       "sheet": "NUTR_DATA",
@@ -1482,16 +1482,16 @@ const foodDatabase = {
     "ingredients": [
       {
         "name": "Cuscús",
-        "quantity": "100",
+        "quantity": "50",
         "unit": "g",
         "baseCalories": 3.65,
-        "calories": 365,
+        "calories": 182.5,
         "baseProtein": 0.12,
-        "protein": 12,
+        "protein": 6,
         "baseCarbs": 0.75,
-        "carbs": 75,
+        "carbs": 37.5,
         "baseFats": 0.02,
-        "fats": 2
+        "fats": 1
       },
       {
         "name": "Atún",
@@ -1520,10 +1520,10 @@ const foodDatabase = {
         "fats": 0.4
       }
     ],
-    "calories": 665,
-    "protein": 58.00000000000001,
-    "carbs": 85,
-    "fats": 8.4,
+    "calories": 482.5,
+    "protein": 52.00000000000001,
+    "carbs": 47.5,
+    "fats": 7.4,
     "canonicalRecipe": {
       "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
       "sheet": "NUTR_DATA",
@@ -1738,7 +1738,7 @@ const foodDatabase = {
 
 const dailyMenus = [
   {
-    "name": "Opciones 1",
+    "name": "Entreno 1",
     "targetMacros": {
       "calories": 1879,
       "protein": 128,
@@ -1768,7 +1768,7 @@ const dailyMenus = [
     ]
   },
   {
-    "name": "Opciones 2",
+    "name": "Entreno 2",
     "targetMacros": {
       "calories": 1883,
       "protein": 135,
@@ -1798,18 +1798,18 @@ const dailyMenus = [
     ]
   },
   {
-    "name": "Opciones 3",
+    "name": "Libre 1",
     "targetMacros": {
-      "calories": 1827,
-      "protein": 142,
-      "carbs": 107,
-      "fats": 89
+      "calories": 1623,
+      "protein": 135,
+      "carbs": 87,
+      "fats": 79
     },
     "baselineTotals": {
-      "calories": 1826.8000000000002,
-      "protein": 142.05,
-      "carbs": 107.19999999999999,
-      "fats": 88.89999999999999
+      "calories": 1622.6000000000001,
+      "protein": 135.05,
+      "carbs": 86.79999999999998,
+      "fats": 78.8
     },
     "desayuno": [
       "p2_m0"
@@ -1828,18 +1828,18 @@ const dailyMenus = [
     ]
   },
   {
-    "name": "Opciones 4",
+    "name": "Libre 2",
     "targetMacros": {
-      "calories": 1794,
-      "protein": 144,
-      "carbs": 145,
+      "calories": 1582,
+      "protein": 139,
+      "carbs": 98,
       "fats": 66
     },
     "baselineTotals": {
-      "calories": 1793.8000000000002,
-      "protein": 143.93,
-      "carbs": 144.7,
-      "fats": 66.16
+      "calories": 1582.3000000000002,
+      "protein": 139.13,
+      "carbs": 98.2,
+      "fats": 65.56
     },
     "desayuno": [
       "o4_des"
