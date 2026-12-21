@@ -1,6 +1,5 @@
-// Titulo: Raúl - cuatro menús de unas 1700 kcal, con variedad
-// Recetas canónicas DATABASE / NUTR_DATA. Cereales en seco y carnes/pescados en crudo; conservas escurridas y legumbres cocidas.
-
+// Titulo: Raúl - Entreno 1/2 y Libre 1/2
+// 21/12/2026: Entreno 1/2 conservados; Libre 1/2 reducen aproximadamente 150–200 kcal, CH <=100g; recetas verificadas DATABASE/NUTR_DATA.
 const foodDatabase = {
   "r27": {
     "name": "Tostada Integral con Requesón y Miel",
@@ -665,10 +664,10 @@ const foodDatabase = {
     "name": "Bol crujiente de yogur proteico, whey y manzana",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/sin-cocina/bol-yogur-proteico-manzana.jpg",
     "preparation": "Mezclar el yogur con la whey y añadir los cereales y la manzana en dados. Se prepara en 3 minutos, sin cocinar.",
-    "calories": 497,
-    "protein": 44.875,
-    "carbs": 66.25,
-    "fats": 6.225,
+    "calories": 407,
+    "protein": 39.875,
+    "carbs": 52.5,
+    "fats": 4.725,
     "ingredients": [
       {
         "name": "Yogur proteico natural",
@@ -698,15 +697,15 @@ const foodDatabase = {
       },
       {
         "name": "Cereales integrales altos en proteína listos para comer",
-        "quantity": "75",
+        "quantity": "50",
         "unit": "g",
-        "calories": 270,
+        "calories": 180,
         "baseCalories": 3.6,
-        "protein": 15,
+        "protein": 10,
         "baseProtein": 0.2,
-        "carbs": 41.25,
+        "carbs": 27.500000000000004,
         "baseCarbs": 0.55,
-        "fats": 4.5,
+        "fats": 3,
         "baseFats": 0.06
       },
       {
@@ -728,134 +727,6 @@ const foodDatabase = {
       "sheet": "NUTR_DATA",
       "name": "Bol crujiente de yogur proteico, whey y manzana"
     }
-  },
-  "r81": {
-    "name": "Potaje de Garbanzos con Espinacas y Bacalao",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cfb06984f10e4539887a.png",
-    "preparation": "1. Sofreír cebolla y ajo. 2. Añadir espinacas y rehogar. 3. Añadir garbanzos y caldo (o agua). Cocer 10 min. 4. Añadir el bacalao desmigado y cocer 5 min más. 5. Servir con huevo duro picado.",
-    "ingredients": [
-      {
-        "name": "Garbanzos Cocidos",
-        "quantity": "200",
-        "baseCalories": 1.3,
-        "baseProtein": 0.08,
-        "baseCarbs": 0.22,
-        "baseFats": 0.005,
-        "unit": "g",
-        "nutrientSource": "GitHub: juadel / ivandt / framoh, lectura 30-11-2026",
-        "calories": 260,
-        "protein": 16,
-        "carbs": 44,
-        "fats": 1
-      },
-      {
-        "name": "Bacalao Desalado",
-        "quantity": "175",
-        "baseCalories": 0.87,
-        "baseProtein": 0.2,
-        "baseCarbs": 0,
-        "baseFats": 0.008,
-        "unit": "g",
-        "nutrientSource": "Etiqueta Pescanova: https://www.hipercor.es/supermercado/B001018910502238-pescanova-porciones-de-bacalao-desalado-tradicional-estuche-400-g/",
-        "calories": 152.25,
-        "protein": 35,
-        "carbs": 0,
-        "fats": 1.4000000000000001
-      },
-      {
-        "name": "Espinacas",
-        "quantity": "100",
-        "baseCalories": 0.23,
-        "baseProtein": 0.028999999999999998,
-        "baseCarbs": 0.013999999999999999,
-        "baseFats": 0.004,
-        "unit": "g",
-        "nutrientSource": "GitHub raugar/juadel/ivandt; Espinacas",
-        "calories": 23,
-        "protein": 2.9,
-        "carbs": 1.4,
-        "fats": 0.4
-      },
-      {
-        "name": "Cebolla",
-        "quantity": "50",
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002,
-        "unit": "g",
-        "nutrientSource": "GitHub raugar/juadel/ivandt; Cebolla",
-        "calories": 15,
-        "protein": 1,
-        "carbs": 2.5,
-        "fats": 0.1
-      },
-      {
-        "name": "Ajo",
-        "quantity": "5",
-        "baseCalories": 1.49,
-        "baseProtein": 0.0636,
-        "baseCarbs": 0.3306,
-        "baseFats": 0.005,
-        "unit": "g",
-        "nutrientSource": "GitHub raugar/juadel/ivandt; Ajo",
-        "calories": 7.45,
-        "protein": 0.318,
-        "carbs": 1.653,
-        "fats": 0.025
-      },
-      {
-        "name": "Huevo Cocido",
-        "quantity": "1",
-        "baseCalories": 77.5,
-        "baseProtein": 6.5,
-        "baseCarbs": 0.55,
-        "baseFats": 5.5,
-        "unit": "unidad(es)",
-        "nutrientSource": "GitHub raugar/juadel/ivandt; Huevo Cocido",
-        "calories": 77.5,
-        "protein": 6.5,
-        "carbs": 0.55,
-        "fats": 5.5
-      },
-      {
-        "name": "Aceite de Oliva Virgen Extra",
-        "quantity": "5",
-        "baseCalories": 8.84,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 1,
-        "unit": "g",
-        "nutrientSource": "GitHub raugar/juadel/ivandt; Aceite de Oliva Virgen Extra",
-        "calories": 44.2,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 5
-      },
-      {
-        "name": "Agua",
-        "quantity": "200",
-        "baseCalories": 0,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 0,
-        "unit": "ml",
-        "nutrientSource": "Agua potable, sin nutrientes energéticos",
-        "calories": 0,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 0
-      }
-    ],
-    "canonicalRecipe": {
-      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
-      "sheet": "NUTR_DATA",
-      "name": "Potaje de Garbanzos con Espinacas y Bacalao"
-    },
-    "calories": 579.4000000000001,
-    "protein": 61.717999999999996,
-    "carbs": 50.102999999999994,
-    "fats": 13.425
   },
   "r12": {
     "name": "Pollo al limón con espárragos y espinacas",
@@ -942,22 +813,22 @@ const foodDatabase = {
     "name": "Naranja con anacardos",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/naranja-anacardos.jpg",
     "preparation": "1. Pelar la naranja, separar los gajos y servir con los anacardos pesados.",
-    "calories": 289.7,
-    "protein": 7.65,
-    "carbs": 30.6,
-    "fats": 14.05,
+    "calories": 242.7,
+    "protein": 6.75,
+    "carbs": 21.6,
+    "fats": 13.950000000000001,
     "ingredients": [
       {
         "name": "Naranja",
-        "quantity": "250",
+        "quantity": "150",
         "unit": "g",
-        "calories": 117.5,
+        "calories": 70.5,
         "baseCalories": 0.47,
-        "protein": 2.2500000000000004,
+        "protein": 1.35,
         "baseProtein": 0.009000000000000001,
-        "carbs": 22.5,
+        "carbs": 13.5,
         "baseCarbs": 0.09,
-        "fats": 0.25,
+        "fats": 0.15,
         "baseFats": 0.001
       },
       {
@@ -1270,92 +1141,6 @@ const foodDatabase = {
     "carbs": 24.6,
     "fats": 0.6
   },
-  "r4_quinoa": {
-    "name": "Quinoa con ternera y verduras",
-    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/quinoa-ternera-verduras.jpg",
-    "preparation": "1. Lavar y cocer la quinoa según el envase. 2. Saltear el pimiento y el calabacín con el aceite medido, añadir la ternera en tiras y cocinar; mezclar con la quinoa.",
-    "ingredients": [
-      {
-        "name": "Quinoa",
-        "quantity": "100",
-        "baseCalories": 3.68,
-        "baseProtein": 0.14,
-        "baseCarbs": 0.64,
-        "baseFats": 0.06,
-        "unit": "g",
-        "nutrientSource": "GitHub raugar/juadel/ivandt; Quinoa (seca)",
-        "calories": 368,
-        "protein": 14.000000000000002,
-        "carbs": 64,
-        "fats": 6
-      },
-      {
-        "name": "Ternera magra",
-        "quantity": "200",
-        "baseCalories": 1.37,
-        "baseProtein": 0.21,
-        "baseCarbs": 0,
-        "baseFats": 0.055,
-        "unit": "g",
-        "nutrientSource": "GitHub raugar/juadel/ivandt; Ternera magra (cruda)",
-        "calories": 274,
-        "protein": 42,
-        "carbs": 0,
-        "fats": 11
-      },
-      {
-        "name": "Pimiento rojo",
-        "quantity": "100",
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002,
-        "unit": "g",
-        "nutrientSource": "GitHub raugar/juadel/ivandt; Pimiento Rojo",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2
-      },
-      {
-        "name": "Calabacín",
-        "quantity": "100",
-        "baseCalories": 0.17,
-        "baseProtein": 0.012,
-        "baseCarbs": 0.021,
-        "baseFats": 0.003,
-        "unit": "g",
-        "nutrientSource": "GitHub: juadel / ivandt / framoh, lectura 30-11-2026",
-        "calories": 17,
-        "protein": 1.2,
-        "carbs": 2.1,
-        "fats": 0.3
-      },
-      {
-        "name": "Aceite de Oliva Virgen Extra",
-        "quantity": "10",
-        "baseCalories": 8.84,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 1,
-        "unit": "g",
-        "nutrientSource": "GitHub raugar/juadel/ivandt; Aceite de Oliva Virgen Extra",
-        "calories": 88.4,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 10
-      }
-    ],
-    "canonicalRecipe": {
-      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
-      "sheet": "NUTR_DATA",
-      "name": "Quinoa con ternera y verduras"
-    },
-    "calories": 777.4,
-    "protein": 59.2,
-    "carbs": 71.1,
-    "fats": 27.5
-  },
   "r4_cod": {
     "name": "Bacalao con Pisto de Verduras",
     "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69fee682bc1f77cc3522d18f.png",
@@ -1473,12 +1258,200 @@ const foodDatabase = {
     "protein": 1.2,
     "carbs": 31.8,
     "fats": 0
+  },
+  "r_libre1_ternera": {
+    "name": "Ternera con brócoli y sésamo",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/ternera-brocoli-sesamo.jpg",
+    "calories": 562,
+    "protein": 52.6,
+    "carbs": 12.4,
+    "fats": 32,
+    "ingredients": [
+      {
+        "name": "Ternera magra",
+        "quantity": "200",
+        "unit": "g",
+        "calories": 274,
+        "protein": 42,
+        "carbs": 0,
+        "fats": 11,
+        "baseCalories": 1.37,
+        "baseProtein": 0.21,
+        "baseCarbs": 0,
+        "baseFats": 0.055
+      },
+      {
+        "name": "Brócoli",
+        "quantity": "250",
+        "unit": "g",
+        "calories": 85,
+        "protein": 7,
+        "carbs": 10,
+        "fats": 1,
+        "baseCalories": 0.34,
+        "baseProtein": 0.028,
+        "baseCarbs": 0.04,
+        "baseFats": 0.004
+      },
+      {
+        "name": "Semillas de sésamo",
+        "quantity": "20",
+        "unit": "g",
+        "calories": 114.60000000000001,
+        "protein": 3.5999999999999996,
+        "carbs": 2.4,
+        "fats": 10,
+        "baseCalories": 5.73,
+        "baseProtein": 0.18,
+        "baseCarbs": 0.12,
+        "baseFats": 0.5
+      },
+      {
+        "name": "Aceite de oliva virgen extra",
+        "quantity": "10",
+        "unit": "g",
+        "calories": 88.4,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 10,
+        "baseCalories": 8.84,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 1
+      }
+    ],
+    "preparation": "1. Cocer el brócoli al vapor 3–4 minutos. 2. Saltear la ternera en tiras con el aceite, incorporar el brócoli y terminar con el sésamo.",
+    "originalBaseRecipeId": "",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 25
+    }
+  },
+  "r_libre2_salmon": {
+    "name": "Wok de Verduras con Salmón",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afda0b91eb330dd3d49b2.png",
+    "preparation": "1. Cortar el salmón en dados de tamaño mediano. Picar el tomate, pimiento rojo, pimiento verde y cebolla en trozos adecuados para wok (ej. juliana gruesa o dados). 2. Calentar un wok o sartén grande con un poco de aceite a fuego alto. Saltear el salmón unos 2-3 minutos hasta que esté dorado por fuera pero ligeramente crudo por dentro. Retirar y reservar. 3. Añadir las verduras más duras (cebolla, pimientos) al wok y saltear durante 3-4 minutos. Luego añadir el tomate y saltear 1-2 minutos más. 4. Incorporar el salmón de nuevo al wok. Añadir salsa de soja (baja en sodio preferiblemente) y un toque de jengibre rallado o ajo picado (opcional). Mezclar bien y cocinar por 1-2 minutos más hasta que el salmón esté cocido y todo bien caliente. Servir inmediatamente, opcionalmente sobre una base de arroz o noodles.",
+    "ingredients": [
+      {
+        "name": "Tomate",
+        "quantity": "175",
+        "unit": "g",
+        "baseCalories": 0.14,
+        "baseProtein": 0.005,
+        "baseCarbs": 0.03,
+        "baseFats": 0.001,
+        "nutrientSource": "CoFID 2021 13-517 · Tomatoes, standard, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 24.500000000000004,
+        "protein": 0.875,
+        "carbs": 5.25,
+        "fats": 0.17500000000000002
+      },
+      {
+        "name": "Pimiento Rojo",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.31,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.042,
+        "baseFats": 0.003,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 23.25,
+        "protein": 0.75,
+        "carbs": 3.1500000000000004,
+        "fats": 0.225
+      },
+      {
+        "name": "Pimiento Verde",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.15,
+        "baseProtein": 0.008,
+        "baseCarbs": 0.026000000000000002,
+        "baseFats": 0.003,
+        "nutrientSource": "CoFID 2021 13-318 · Peppers, capsicum, green, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 11.25,
+        "protein": 0.6,
+        "carbs": 1.9500000000000002,
+        "fats": 0.225
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.35000000000000003,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.08,
+        "baseFats": 0.001,
+        "nutrientSource": "CoFID 2021 13-499 · Onions, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 26.250000000000004,
+        "protein": 0.75,
+        "carbs": 6,
+        "fats": 0.075
+      },
+      {
+        "name": "Lomo de Salmón",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 2.17,
+        "baseProtein": 0.204,
+        "baseCarbs": 0,
+        "baseFats": 0.15,
+        "nutrientSource": "CoFID 2021 16-356 · Salmon, farmed, flesh only, raw",
+        "weighing": "crudo, parte comestible",
+        "calories": 434,
+        "protein": 40.8,
+        "carbs": 0,
+        "fats": 30
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "unit": "g",
+        "baseCalories": 8.99,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0.999,
+        "nutrientSource": "CoFID 2021 17-038 · aceite de oliva",
+        "calories": 89.9,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 9.99
+      },
+      {
+        "name": "Salsa de Soja",
+        "quantity": "5",
+        "unit": "ml",
+        "baseCalories": 0.89,
+        "baseProtein": 0.097,
+        "baseCarbs": 0.064,
+        "baseFats": 0,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 4.45,
+        "protein": 0.485,
+        "carbs": 0.32,
+        "fats": 0
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 68
+    },
+    "calories": 613.6,
+    "protein": 44.26,
+    "carbs": 16.67,
+    "fats": 40.69
   }
 };
-
 const dailyMenus = [
   {
-    "name": "Opciones 1",
+    "name": "Entreno 1",
     "targetMacros": {
       "calories": 1700,
       "protein": 139,
@@ -1507,7 +1480,7 @@ const dailyMenus = [
     }
   },
   {
-    "name": "Opciones 2",
+    "name": "Entreno 2",
     "targetMacros": {
       "calories": 1700,
       "protein": 140,
@@ -1536,18 +1509,18 @@ const dailyMenus = [
     }
   },
   {
-    "name": "Opciones 3",
+    "name": "Libre 1",
     "targetMacros": {
-      "calories": 1700,
-      "protein": 159,
-      "carbs": 150,
-      "fats": 47
+      "calories": 1536,
+      "protein": 144,
+      "carbs": 90,
+      "fats": 64
     },
     "desayuno": [
       "r7"
     ],
     "comida": [
-      "r81"
+      "r_libre1_ternera"
     ],
     "cena": [
       "r12"
@@ -1556,26 +1529,26 @@ const dailyMenus = [
       "r21"
     ],
     "baselineTotals": {
-      "calories": 1690.2500000000002,
-      "protein": 158.948,
-      "carbs": 150.403,
-      "fats": 46.765
+      "calories": 1535.8500000000001,
+      "protein": 143.93,
+      "carbs": 89.95000000000002,
+      "fats": 63.74
     }
   },
   {
-    "name": "Opciones 4",
+    "name": "Libre 2",
     "targetMacros": {
-      "calories": 1700,
-      "protein": 159,
-      "carbs": 146,
-      "fats": 49
+      "calories": 1541,
+      "protein": 144,
+      "carbs": 92,
+      "fats": 62
     },
     "desayuno": [
       "r4_eggs",
       "r4_wasa"
     ],
     "comida": [
-      "r4_quinoa"
+      "r_libre2_salmon"
     ],
     "cena": [
       "r4_cod"
@@ -1585,10 +1558,10 @@ const dailyMenus = [
       "r4_pear"
     ],
     "baselineTotals": {
-      "calories": 1704.453,
-      "protein": 158.63117,
-      "carbs": 146.25185,
-      "fats": 49.05978
+      "calories": 1540.653,
+      "protein": 143.69117,
+      "carbs": 91.82185,
+      "fats": 62.24978
     }
   }
 ];
