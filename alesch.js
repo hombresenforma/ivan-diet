@@ -1,134 +1,119 @@
 // Titulo: Plan de Alimentación
-// Alergias: const foodDatabase = {
+// Alergias registradas: lacteos, pescados, nueces pecanas. Seleccionar productos sin esos ingredientes y comprobar etiquetado de elaborados (embutidos, pan, caldo, frutos secos, cremas y salsa).
+// 22/12/2026: ajustar menus a energia real previa, proteina y CH, recetas canónicas de DATABASE/NUTR_DATA.
 const foodDatabase = {
-  "p0_m0": {
+  "a_a": {
     "name": "Fajita con Revuelto de Jamón Dulce",
     "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b51120eba48737da3f22f1.png",
-    "calories": 293,
-    "protein": 16,
-    "carbs": 31,
-    "fats": 11,
+    "calories": 378,
+    "protein": 24.6,
+    "carbs": 22.1,
+    "fats": 21.2,
     "ingredients": [
       {
         "name": "Pan de Fajita",
         "quantity": "1",
-        "unit": "rebanada",
+        "unit": "unidad(es)",
+        "gramsPerUnit": 50,
         "calories": 108,
-        "protein": 3.5999999999999996,
+        "protein": 3.6,
         "carbs": 20,
         "fats": 1.2,
         "baseCalories": 108,
-        "baseProtein": 3.5999999999999996,
+        "baseProtein": 3.6,
         "baseCarbs": 20,
         "baseFats": 1.2
       },
       {
         "name": "Jamón Dulce",
-        "quantity": "100",
+        "quantity": "50",
         "unit": "g",
-        "calories": 100,
-        "protein": 5,
-        "carbs": 10,
-        "fats": 4,
-        "baseCalories": 1,
-        "baseProtein": 0.05,
-        "baseCarbs": 0.1,
-        "baseFats": 0.04
+        "calories": 114.99999999999999,
+        "protein": 8,
+        "carbs": 1,
+        "fats": 9,
+        "baseCalories": 2.3,
+        "baseProtein": 0.16,
+        "baseCarbs": 0.02,
+        "baseFats": 0.18
       },
       {
         "name": "Huevos",
-        "quantity": "1",
-        "unit": "ud",
-        "calories": 85.25,
-        "protein": 7.15,
-        "carbs": 0.6050000000000001,
-        "fats": 6.05,
-        "baseCalories": 85.25,
-        "baseProtein": 7.15,
-        "baseCarbs": 0.6050000000000001,
-        "baseFats": 6.05
+        "quantity": "2",
+        "unit": "unidad(es)",
+        "gramsPerUnit": 50,
+        "calories": 155,
+        "protein": 13,
+        "carbs": 1.1,
+        "fats": 11,
+        "baseCalories": 77.5,
+        "baseProtein": 6.5,
+        "baseCarbs": 0.55,
+        "baseFats": 5.5
       }
     ],
     "preparation": "1. Preparar un revuelto con los huevos y el jamón dulce. 2. Rellenar la fajita caliente.",
-    "originalBaseRecipeId": "des_fajita_con_revuelto_de_jamn_dulce"
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 155
+    }
   },
-  "p0_m1": {
-    "name": "Gnoccis con sofrito de ternera, calabacín, cebolla y cerdo",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/684efd20653a2c44bb172cef.png",
-    "calories": 688,
-    "protein": 43,
-    "carbs": 55,
-    "fats": 32,
+  "a_b": {
+    "name": "Lomo de Cerdo con Boniato y Espinacas",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/prueba-chatgpt/lomo-cerdo-boniato-espinacas.jpg",
+    "calories": 592.9,
+    "protein": 48.85,
+    "carbs": 52.35,
+    "fats": 21.35,
     "ingredients": [
       {
-        "name": "Gnocchis",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 180,
-        "protein": 4,
-        "carbs": 40,
-        "fats": 0.2,
-        "baseCalories": 1.8,
-        "baseProtein": 0.04,
-        "baseCarbs": 0.4,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Carne Picada Mixta (Ternera y Cerdo)",
+        "name": "Lomo de Cerdo",
         "quantity": "150",
         "unit": "g",
-        "calories": 330,
-        "protein": 33,
+        "category": "lean_protein",
+        "calories": 255,
+        "protein": 40.5,
         "carbs": 0,
-        "fats": 21.000000000000004,
-        "baseCalories": 2.2,
-        "baseProtein": 0.22,
+        "fats": 10.500000000000002,
+        "baseCalories": 1.7,
+        "baseProtein": 0.27,
         "baseCarbs": 0,
-        "baseFats": 0.14
+        "baseFats": 0.07
       },
       {
-        "name": "Calabacín",
-        "quantity": "100",
+        "name": "Boniato",
+        "quantity": "250",
         "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
+        "category": "tuber",
+        "calories": 215,
+        "protein": 4,
+        "carbs": 50.25,
+        "fats": 0.25,
+        "baseCalories": 0.86,
+        "baseProtein": 0.016,
+        "baseCarbs": 0.201,
+        "baseFats": 0.001
       },
       {
-        "name": "Cebolla",
-        "quantity": "100",
+        "name": "Espinacas",
+        "quantity": "150",
         "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Tomate Frito",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
+        "category": "vegetables",
+        "calories": 34.5,
+        "protein": 4.3500000000000005,
+        "carbs": 2.1,
+        "fats": 0.6,
+        "baseCalories": 0.23,
+        "baseProtein": 0.029,
+        "baseCarbs": 0.014,
+        "baseFats": 0.004
       },
       {
         "name": "Aceite de Oliva Virgen",
         "quantity": "10",
         "unit": "g",
+        "category": "oil",
         "calories": 88.4,
         "protein": 0,
         "carbs": 0,
@@ -139,25 +124,29 @@ const foodDatabase = {
         "baseFats": 1
       }
     ],
-    "preparation": "1. Picar finamente la cebolla. Rallar o picar el calabacín en dados pequeños. 2. En una sartén grande, calentar un poco de aceite de oliva y sofreír la cebolla hasta que esté transparente. 3. Añadir la carne picada mixta y cocinar a fuego medio-alto, deshaciendo los grumos, hasta que se dore. 4. Incorporar el calabacín y cocinar unos minutos hasta que empiece a ablandarse. Añadir el tomate frito y sazonar con sal, pimienta y orégano o albahaca al gusto. Cocinar a fuego lento durante 10-15 minutos para que la salsa espese ligeramente y se mezclen los sabores. 5. Mientras tanto, cocer los gnocchis según las instrucciones del paquete (normalmente están listos cuando flotan en la superficie del agua hirviendo, unos 2-3 minutos). 6. Escurrir los gnocchis y mezclarlos suavemente con la salsa de carne y verduras. Servir caliente, opcionalmente con queso parmesano rallado.",
-    "originalBaseRecipeId": "cc_gnoccis_con_sofrito_de_ternera_calabacn_cebolla_y_cerdo"
+    "preparation": "1. Asar el boniato en dados. 2. Cocinar el lomo a la plancha. 3. Saltear las espinacas y servir todo junto.",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 30
+    }
   },
-  "p0_m2": {
+  "a_c": {
     "name": "Arroz Basmati con Pavo y Verduras",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/prueba-chatgpt/arroz-basmati-pavo-verduras.jpg",
-    "calories": 709,
-    "protein": 58,
-    "carbs": 85,
+    "calories": 632.95,
+    "protein": 56.00000000000001,
+    "carbs": 68.75,
     "fats": 13,
     "ingredients": [
       {
         "name": "Arroz Basmati en Crudo",
-        "quantity": "100",
+        "quantity": "75",
         "unit": "g",
-        "calories": 365,
-        "protein": 12,
-        "carbs": 75,
-        "fats": 2,
+        "calories": 273.75,
+        "protein": 9,
+        "carbs": 56.25,
+        "fats": 1.5,
         "baseCalories": 3.65,
         "baseProtein": 0.12,
         "baseCarbs": 0.75,
@@ -178,12 +167,12 @@ const foodDatabase = {
       },
       {
         "name": "Calabacín",
-        "quantity": "100",
+        "quantity": "150",
         "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
+        "calories": 45,
+        "protein": 3,
+        "carbs": 7.5,
+        "fats": 0.3,
         "baseCalories": 0.3,
         "baseProtein": 0.02,
         "baseCarbs": 0.05,
@@ -217,382 +206,195 @@ const foodDatabase = {
       }
     ],
     "preparation": "1. Cocer el arroz basmati. 2. Saltear el pavo troceado con el calabacín y la zanahoria. 3. Incorporar el arroz y mezclar antes de servir.",
-    "originalBaseRecipeId": "cc_arroz_basmati_con_pavo_y_verduras"
+    "originalBaseRecipeId": "cc_arroz_basmati_con_pavo_y_verduras",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 29
+    }
   },
-  "p0_m3": {
+  "a_d": {
     "name": "Naranja con anacardos",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/naranja-anacardos.jpg",
-    "calories": 203,
-    "protein": 2,
-    "carbs": 46,
-    "fats": 3,
+    "preparation": "1. Pelar la naranja, separar los gajos y servir con los anacardos pesados.",
+    "calories": 266.2,
+    "protein": 7.200000000000001,
+    "carbs": 26.1,
+    "fats": 14,
     "ingredients": [
       {
         "name": "Naranja",
-        "quantity": "2",
-        "unit": "ud",
-        "calories": 180,
-        "protein": 1.5,
-        "carbs": 45,
-        "fats": 0.6,
-        "baseCalories": 90,
-        "baseProtein": 0.75,
-        "baseCarbs": 22.5,
-        "baseFats": 0.3
+        "quantity": "200",
+        "unit": "g",
+        "calories": 94,
+        "baseCalories": 0.47,
+        "protein": 1.8000000000000003,
+        "baseProtein": 0.009000000000000001,
+        "carbs": 18,
+        "baseCarbs": 0.09,
+        "fats": 0.2,
+        "baseFats": 0.001
       },
       {
         "name": "Anacardos",
-        "quantity": "5",
+        "quantity": "30",
         "unit": "g",
-        "calories": 22.5,
-        "protein": 0.5,
-        "carbs": 0.75,
-        "fats": 2,
-        "baseCalories": 4.5,
-        "baseProtein": 0.1,
-        "baseCarbs": 0.15,
-        "baseFats": 0.4
+        "calories": 172.2,
+        "baseCalories": 5.739999999999999,
+        "protein": 5.4,
+        "baseProtein": 0.18000000000000002,
+        "carbs": 8.1,
+        "baseCarbs": 0.26999999999999996,
+        "fats": 13.8,
+        "baseFats": 0.46
       }
     ],
-    "preparation": "1. Pelar la naranja, separar los gajos y servir con los anacardos pesados.",
-    "originalBaseRecipeId": "ext_naranja_con_anacardos"
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 22
+    }
   },
-  "p1_m0": {
+  "a_e": {
     "name": "Tostada de Centeno con Huevo y Aguacate",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687a695da648331355d3b0b2.png",
-    "calories": 504,
-    "protein": 23,
-    "carbs": 29,
-    "fats": 33,
+    "calories": 444.4,
+    "protein": 17.2,
+    "carbs": 17.6,
+    "fats": 33.15,
     "ingredients": [
       {
         "name": "Tostada de Pan de Centeno",
         "quantity": "1",
-        "unit": "rebanada",
-        "calories": 108,
-        "protein": 3.5999999999999996,
-        "carbs": 20,
-        "fats": 1.2,
-        "baseCalories": 108,
-        "baseProtein": 3.5999999999999996,
-        "baseCarbs": 20,
-        "baseFats": 1.2
+        "unit": "rebanada(s)",
+        "calories": 81,
+        "protein": 2.6999999999999997,
+        "carbs": 15,
+        "fats": 0.8999999999999999,
+        "baseCalories": 81,
+        "baseProtein": 2.6999999999999997,
+        "baseCarbs": 15,
+        "baseFats": 0.8999999999999999
       },
       {
         "name": "Huevos",
         "quantity": "2",
-        "unit": "ud",
-        "calories": 170.5,
-        "protein": 14.3,
-        "carbs": 1.2100000000000002,
-        "fats": 12.1,
-        "baseCalories": 85.25,
-        "baseProtein": 7.15,
-        "baseCarbs": 0.6050000000000001,
-        "baseFats": 6.05
+        "unit": "unidad(es)",
+        "calories": 155,
+        "protein": 13,
+        "carbs": 1.1,
+        "fats": 11,
+        "baseCalories": 77.5,
+        "baseProtein": 6.5,
+        "baseCarbs": 0.55,
+        "baseFats": 5.5
       },
       {
         "name": "Aguacate",
-        "quantity": "50",
-        "unit": "g",
-        "calories": 225,
-        "protein": 5,
-        "carbs": 7.5,
-        "fats": 20,
-        "baseCalories": 4.5,
-        "baseProtein": 0.1,
-        "baseCarbs": 0.15,
-        "baseFats": 0.4
-      }
-    ],
-    "preparation": "1. Tostar el pan de centeno. 2. Cocinar los huevos al gusto (revueltos, pochados, a la plancha). 3. Machacar el aguacate sobre las tostadas y añadir aceite y especias.",
-    "originalBaseRecipeId": "des_tostada_de_centeno_con_huevo_y_aguacate"
-  },
-  "p1_m1": {
-    "name": "Cuscús integral con pavo y calabaza",
-    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/cuscus-pavo-calabaza.jpg",
-    "calories": 600,
-    "protein": 47,
-    "carbs": 68,
-    "fats": 14,
-    "ingredients": [
-      {
-        "name": "Cuscús integral",
-        "quantity": "80",
-        "unit": "g",
-        "calories": 292,
-        "protein": 9.6,
-        "carbs": 60,
-        "fats": 1.6,
-        "baseCalories": 3.65,
-        "baseProtein": 0.12,
-        "baseCarbs": 0.75,
-        "baseFats": 0.02
-      },
-      {
-        "name": "Pechuga de pavo",
-        "quantity": "120",
-        "unit": "g",
-        "calories": 192,
-        "protein": 33.6,
-        "carbs": 0,
-        "fats": 4.8,
+        "quantity": "75",
         "baseCalories": 1.6,
-        "baseProtein": 0.28,
-        "baseCarbs": 0,
-        "baseFats": 0.04
-      },
-      {
-        "name": "Calabaza",
-        "quantity": "55",
-        "unit": "g",
-        "calories": 55,
-        "protein": 2.75,
-        "carbs": 5.5,
-        "fats": 2.2,
-        "baseCalories": 1,
-        "baseProtein": 0.05,
-        "baseCarbs": 0.1,
-        "baseFats": 0.04
-      },
-      {
-        "name": "Pimiento rojo",
-        "quantity": "55",
-        "unit": "g",
-        "calories": 16.5,
-        "protein": 1.1,
-        "carbs": 2.75,
-        "fats": 0.11,
-        "baseCalories": 0.3,
         "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
+        "baseCarbs": 0.02,
+        "baseFats": 0.15,
+        "unit": "g",
+        "nutrientSource": "Perfil de ingredientes leído en GitHub: carfor / juadel / ivandt; Aguacate (sin piel ni hueso)",
+        "calories": 120,
+        "protein": 1.5,
+        "carbs": 1.5,
+        "fats": 11.25
       },
       {
-        "name": "Aceite de oliva virgen extra",
-        "quantity": "5",
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
         "unit": "g",
-        "calories": 44.2,
+        "calories": 88.4,
         "protein": 0,
         "carbs": 0,
-        "fats": 5,
+        "fats": 10,
         "baseCalories": 8.84,
         "baseProtein": 0,
         "baseCarbs": 0,
         "baseFats": 1
-      }
-    ],
-    "preparation": "1. Cortar la calabaza en dados pequeños y ablandarla 4–5 minutos en microondas. 2. Hidratar el cuscús según el envase. 3. Saltear el pavo y el pimiento con el aceite; incorporar la calabaza y el cuscús.",
-    "originalBaseRecipeId": "cc_cuscs_integral_con_pavo_y_calabaza"
-  },
-  "p1_m2": {
-    "name": "Ñoquis con ternera y tomate",
-    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/noquis-ternera-tomate.jpg",
-    "calories": 424,
-    "protein": 30,
-    "carbs": 24,
-    "fats": 22,
-    "ingredients": [
-      {
-        "name": "Ñoquis de patata",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 90,
-        "protein": 2,
-        "carbs": 20,
-        "fats": 0.1,
-        "baseCalories": 0.9,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.2,
-        "baseFats": 0.001
       },
       {
-        "name": "Ternera magra",
-        "quantity": "120",
+        "name": "Sal",
+        "quantity": "0.5",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
         "unit": "g",
-        "calories": 264,
-        "protein": 26.4,
+        "nutrientSource": "Perfil de ingredientes leído en GitHub: carfor / juadel / ivandt; Sal",
+        "calories": 0,
+        "protein": 0,
         "carbs": 0,
-        "fats": 16.8,
+        "fats": 0
+      },
+      {
+        "name": "Pimienta",
+        "quantity": "0.3",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "unit": "g",
+        "nutrientSource": "Perfil de ingredientes leído en GitHub: carfor / juadel / ivandt; Pimienta",
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      }
+    ],
+    "preparation": "1. Tostar el pan de centeno. 2. Cocinar los huevos al gusto (revueltos, pochados, a la plancha). 3. Machacar el aguacate sobre las tostadas y añadir aceite y especias.",
+    "originalBaseRecipeId": "des_tostada_de_centeno_con_huevo_y_aguacate",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 38
+    }
+  },
+  "a_f": {
+    "name": "Solomillo de Cerdo con Verduras y Salsa de Soja",
+    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69fee46d7285562721e421f3.png",
+    "calories": 514.2,
+    "protein": 44,
+    "carbs": 13.5,
+    "fats": 30.400000000000002,
+    "ingredients": [
+      {
+        "name": "Solomillo de Cerdo",
+        "quantity": "175",
+        "unit": "g",
+        "calories": 385.00000000000006,
+        "protein": 38.5,
+        "carbs": 0,
+        "fats": 24.500000000000004,
         "baseCalories": 2.2,
         "baseProtein": 0.22,
         "baseCarbs": 0,
         "baseFats": 0.14
       },
       {
-        "name": "Tomate",
-        "quantity": "85",
+        "name": "Verduras",
+        "quantity": "250",
         "unit": "g",
-        "calories": 25.5,
-        "protein": 1.7,
-        "carbs": 4.25,
-        "fats": 0.17,
+        "calories": 75,
+        "protein": 5,
+        "carbs": 12.5,
+        "fats": 0.5,
         "baseCalories": 0.3,
         "baseProtein": 0.02,
         "baseCarbs": 0.05,
         "baseFats": 0.002
       },
       {
-        "name": "Aceite de oliva virgen extra",
-        "quantity": "5",
+        "name": "Salsa de Soja",
+        "quantity": "10",
         "unit": "g",
-        "calories": 44.2,
-        "protein": 0,
-        "carbs": 0,
-        "fats": 5,
-        "baseCalories": 8.84,
-        "baseProtein": 0,
-        "baseCarbs": 0,
-        "baseFats": 1
-      }
-    ],
-    "preparation": "1. Cocer los ñoquis según el envase. 2. Dorar la ternera picada con el aceite, añadir el tomate triturado y cocinar 5–8 minutos. 3. Mezclar con los ñoquis escurridos.",
-    "originalBaseRecipeId": "cc_oquis_con_ternera_y_tomate"
-  },
-  "p1_m3": {
-    "name": "Fruta Cítrica (Mandarina, Kiwi, Naranja...)",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afd3d0ed506305442ffe4.png",
-    "calories": 270,
-    "protein": 2,
-    "carbs": 68,
-    "fats": 1,
-    "ingredients": [
-      {
-        "name": "Kiwi",
-        "quantity": "1",
-        "unit": "ud",
-        "calories": 90,
-        "protein": 0.75,
-        "carbs": 22.5,
-        "fats": 0.3,
-        "baseCalories": 90,
-        "baseProtein": 0.75,
-        "baseCarbs": 22.5,
-        "baseFats": 0.3
-      },
-      {
-        "name": "Mandarina",
-        "quantity": "1",
-        "unit": "ud",
-        "calories": 90,
-        "protein": 0.75,
-        "carbs": 22.5,
-        "fats": 0.3,
-        "baseCalories": 90,
-        "baseProtein": 0.75,
-        "baseCarbs": 22.5,
-        "baseFats": 0.3
-      },
-      {
-        "name": "Naranja",
-        "quantity": "1",
-        "unit": "ud",
-        "calories": 90,
-        "protein": 0.75,
-        "carbs": 22.5,
-        "fats": 0.3,
-        "baseCalories": 90,
-        "baseProtein": 0.75,
-        "baseCarbs": 22.5,
-        "baseFats": 0.3
-      }
-    ],
-    "preparation": "1. Seleccionar la fruta cítrica de preferencia. 2. Lavar bien la fruta bajo el grifo. 3. Para mandarinas y naranjas: pelar la piel con las manos. 4. Para kiwis: cortar por la mitad y comer la pulpa con una cucharita.",
-    "originalBaseRecipeId": "ext_fruta_ctrica_mandarina_kiwi_naranja"
-  },
-  "p2_m0": {
-    "name": "Tostada de Centeno con Aguacate y Atún",
-    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682aff33e819fcc7a1a8d946.png",
-    "calories": 573,
-    "protein": 51,
-    "carbs": 28,
-    "fats": 27,
-    "ingredients": [
-      {
-        "name": "Tostada de Pan de Centeno",
-        "quantity": "1",
-        "unit": "rebanada",
-        "calories": 108,
-        "protein": 3.5999999999999996,
-        "carbs": 20,
-        "fats": 1.2,
-        "baseCalories": 108,
-        "baseProtein": 3.5999999999999996,
-        "baseCarbs": 20,
-        "baseFats": 1.2
-      },
-      {
-        "name": "Aguacate",
-        "quantity": "50",
-        "unit": "g",
-        "calories": 225,
-        "protein": 5,
-        "carbs": 7.5,
-        "fats": 20,
-        "baseCalories": 4.5,
-        "baseProtein": 0.1,
-        "baseCarbs": 0.15,
-        "baseFats": 0.4
-      },
-      {
-        "name": "Atún en Conserva",
-        "quantity": "150",
-        "unit": "g",
-        "calories": 240,
-        "protein": 42.00000000000001,
-        "carbs": 0,
-        "fats": 6,
-        "baseCalories": 1.6,
-        "baseProtein": 0.28,
-        "baseCarbs": 0,
-        "baseFats": 0.04
-      }
-    ],
-    "preparation": "1. Tostar el pan de centeno hasta que esté dorado y crujiente. 2. Mientras tanto, machacar o laminar el aguacate. 3. Extender el aguacate sobre la tostada. 4. Escurrir bien el atún y desmenuzarlo sobre el aguacate. Opcional: añadir un chorrito de zumo de limón sobre el aguacate para evitar que se oxide y un poco de pimienta negra.",
-    "originalBaseRecipeId": "des_tostada_de_centeno_con_aguacate_y_atn"
-  },
-  "p2_m1": {
-    "name": "Pasta tricolor con pisto de verduras, y carne picada",
-    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b50fe5fc5128125e8bc1e4.png",
-    "calories": 426,
-    "protein": 15,
-    "carbs": 67,
-    "fats": 11,
-    "ingredients": [
-      {
-        "name": "Pasta Tricolor",
-        "quantity": "69",
-        "unit": "g",
-        "calories": 251.85,
-        "protein": 8.28,
-        "carbs": 51.75,
-        "fats": 1.3800000000000001,
-        "baseCalories": 3.65,
-        "baseProtein": 0.12,
-        "baseCarbs": 0.75,
-        "baseFats": 0.02
-      },
-      {
-        "name": "Pisto de Verduras",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 30,
-        "protein": 2,
-        "carbs": 5,
-        "fats": 0.2,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
-      },
-      {
-        "name": "Carne Picada",
-        "quantity": "100",
-        "unit": "g",
-        "calories": 100,
-        "protein": 5,
-        "carbs": 10,
-        "fats": 4,
+        "calories": 10,
+        "protein": 0.5,
+        "carbs": 1,
+        "fats": 0.4,
         "baseCalories": 1,
         "baseProtein": 0.05,
         "baseCarbs": 0.1,
@@ -612,68 +414,60 @@ const foodDatabase = {
         "baseFats": 1
       }
     ],
-    "preparation": "1. Cocer la pasta. 2. Saltear la carne picada con el pisto. 3. Mezclar todo.",
-    "originalBaseRecipeId": "cc_pasta_tricolor_con_pisto_de_verduras_y_carne_picada"
+    "preparation": "1. Saltear el solomillo troceado. 2. Añadir verduras y cocinar hasta que estén tiernas. 3. Añadir salsa de soja al final.",
+    "originalBaseRecipeId": "cc_solomillo_de_cerdo_con_verduras_y_salsa_de_soja",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 166
+    }
   },
-  "p2_m2": {
-    "name": "Quinoa con ternera y verduras",
-    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/quinoa-ternera-verduras.jpg",
-    "calories": 798,
-    "protein": 47,
-    "carbs": 76,
-    "fats": 33,
+  "a_g": {
+    "name": "Ternera con brócoli y sésamo",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/ternera-brocoli-sesamo.jpg",
+    "calories": 562,
+    "protein": 52.6,
+    "carbs": 12.4,
+    "fats": 32,
     "ingredients": [
       {
-        "name": "Quinoa",
-        "quantity": "90",
-        "unit": "g",
-        "calories": 328.5,
-        "protein": 10.799999999999999,
-        "carbs": 67.5,
-        "fats": 1.8,
-        "baseCalories": 3.65,
-        "baseProtein": 0.12,
-        "baseCarbs": 0.75,
-        "baseFats": 0.02
-      },
-      {
         "name": "Ternera magra",
-        "quantity": "150",
+        "quantity": "200",
         "unit": "g",
-        "calories": 330,
-        "protein": 33,
+        "calories": 274,
+        "protein": 42,
         "carbs": 0,
-        "fats": 21.000000000000004,
-        "baseCalories": 2.2,
-        "baseProtein": 0.22,
+        "fats": 11,
+        "baseCalories": 1.37,
+        "baseProtein": 0.21,
         "baseCarbs": 0,
-        "baseFats": 0.14
+        "baseFats": 0.055
       },
       {
-        "name": "Pimiento rojo",
-        "quantity": "85",
+        "name": "Brócoli",
+        "quantity": "250",
         "unit": "g",
-        "calories": 25.5,
-        "protein": 1.7,
-        "carbs": 4.25,
-        "fats": 0.17,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
+        "calories": 85,
+        "protein": 7,
+        "carbs": 10,
+        "fats": 1,
+        "baseCalories": 0.34,
+        "baseProtein": 0.028,
+        "baseCarbs": 0.04,
+        "baseFats": 0.004
       },
       {
-        "name": "Calabacín",
-        "quantity": "85",
+        "name": "Semillas de sésamo",
+        "quantity": "20",
         "unit": "g",
-        "calories": 25.5,
-        "protein": 1.7,
-        "carbs": 4.25,
-        "fats": 0.17,
-        "baseCalories": 0.3,
-        "baseProtein": 0.02,
-        "baseCarbs": 0.05,
-        "baseFats": 0.002
+        "calories": 114.60000000000001,
+        "protein": 3.5999999999999996,
+        "carbs": 2.4,
+        "fats": 10,
+        "baseCalories": 5.73,
+        "baseProtein": 0.18,
+        "baseCarbs": 0.12,
+        "baseFats": 0.5
       },
       {
         "name": "Aceite de oliva virgen extra",
@@ -689,127 +483,380 @@ const foodDatabase = {
         "baseFats": 1
       }
     ],
-    "preparation": "1. Lavar y cocer la quinoa según el envase. 2. Saltear el pimiento y el calabacín con el aceite medido, añadir la ternera en tiras y cocinar; mezclar con la quinoa.",
-    "originalBaseRecipeId": "cc_quinoa_con_ternera_y_verduras"
+    "preparation": "1. Cocer el brócoli al vapor 3–4 minutos. 2. Saltear la ternera en tiras con el aceite, incorporar el brócoli y terminar con el sésamo.",
+    "originalBaseRecipeId": "",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 25
+    }
   },
-  "p2_m3": {
+  "a_h": {
+    "name": "Hummus Casero con Palitos de Zanahoria",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/prueba-chatgpt/hummus-zanahoria.jpg",
+    "calories": 248.5,
+    "protein": 10.775,
+    "carbs": 27.475,
+    "fats": 12.2,
+    "ingredients": [
+      {
+        "name": "Hummus",
+        "quantity": "125",
+        "unit": "g",
+        "category": "legumes",
+        "calories": 207.5,
+        "protein": 9.875,
+        "carbs": 17.875,
+        "fats": 12,
+        "baseCalories": 1.66,
+        "baseProtein": 0.079,
+        "baseCarbs": 0.143,
+        "baseFats": 0.096
+      },
+      {
+        "name": "Zanahoria",
+        "quantity": "100",
+        "unit": "g",
+        "category": "vegetables",
+        "calories": 41,
+        "protein": 0.8999999999999999,
+        "carbs": 9.6,
+        "fats": 0.2,
+        "baseCalories": 0.41,
+        "baseProtein": 0.009,
+        "baseCarbs": 0.096,
+        "baseFats": 0.002
+      }
+    ],
+    "preparation": "1. Cortar la zanahoria en bastones. 2. Servir junto al hummus para mojar.",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 31
+    }
+  },
+  "a_i": {
+    "name": "Pan wasa con Jamón Ibérico",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68cc570eeaa0586bf6a8d560.png",
+    "calories": 343,
+    "protein": 22.1,
+    "carbs": 30.75,
+    "fats": 11.950000000000001,
+    "ingredients": [
+      {
+        "name": "Pan Wasa",
+        "quantity": "50",
+        "unit": "g",
+        "baseCalories": 3.34,
+        "baseProtein": 0.09,
+        "baseCarbs": 0.615,
+        "baseFats": 0.015,
+        "nutrientSource": "https://www.wasa.com/es-es/productos/original/",
+        "calories": 167,
+        "protein": 4.5,
+        "carbs": 30.75,
+        "fats": 0.75
+      },
+      {
+        "name": "Jamón Ibérico",
+        "quantity": "80",
+        "unit": "g",
+        "calories": 176,
+        "protein": 17.6,
+        "carbs": 0,
+        "fats": 11.200000000000001,
+        "baseCalories": 2.2,
+        "baseProtein": 0.22,
+        "baseCarbs": 0,
+        "baseFats": 0.14
+      }
+    ],
+    "preparation": "1. Colocar las lonchas de jamón ibérico sobre el pan wasa.",
+    "originalBaseRecipeId": "des_pan_wasa_con_jamn_ibrico",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 56
+    }
+  },
+  "a_j": {
+    "name": "Patata con brócoli y pollo asado",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687de454838c601605b6e271.png",
+    "calories": 703.4,
+    "protein": 69.825,
+    "carbs": 60.3,
+    "fats": 19.465,
+    "ingredients": [
+      {
+        "name": "Patata",
+        "quantity": "275",
+        "unit": "g",
+        "calories": 225.50000000000003,
+        "protein": 5.225,
+        "carbs": 53.9,
+        "fats": 0.275,
+        "baseCalories": 0.8200000000000001,
+        "baseProtein": 0.019,
+        "baseCarbs": 0.196,
+        "baseFats": 0.001,
+        "category": "tuber_carb",
+        "nutritionReference": "CoFID 2021 13-489 Potatoes, old, raw, flesh only"
+      },
+      {
+        "name": "Brócoli",
+        "quantity": "200",
+        "unit": "g",
+        "calories": 68,
+        "protein": 8.6,
+        "carbs": 6.4,
+        "fats": 1.2,
+        "baseCalories": 0.34,
+        "baseProtein": 0.043,
+        "baseCarbs": 0.032,
+        "baseFats": 0.006,
+        "category": "default_veg",
+        "nutritionReference": "CoFID 2021 13-502 Broccoli, green, raw"
+      },
+      {
+        "name": "Pechuga de Pollo",
+        "quantity": "200",
+        "unit": "g",
+        "calories": 320,
+        "protein": 56.00000000000001,
+        "carbs": 0,
+        "fats": 8,
+        "baseCalories": 1.6,
+        "baseProtein": 0.28,
+        "baseCarbs": 0,
+        "baseFats": 0.04,
+        "category": "lean_protein",
+        "nutritionReference": "Base del plan vigente del cliente; confirmar etiqueta de la marca. "
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "unit": "g",
+        "baseCalories": 8.99,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0.999,
+        "nutritionReference": "Base AOVE del plan verificado: 899 kcal/100 g",
+        "calories": 89.9,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 9.99
+      }
+    ],
+    "preparation": "1. Cocer la patata y el brócoli al vapor o en agua hirviendo hasta que estén tiernos. 2. Cocinar la pechuga de pollo a la plancha o asada al horno, sazonada al gusto. 3. Servir la patata y el brócoli como base y colocar el pollo troceado por encima. Aliñar con aceite de oliva y especias si se desea.",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 77
+    },
+    "notes": "Pesos: pasta, patata y verduras en crudo; pollo y pavo según el perfil de ración cocinada del plan vigente. Fruta y frutos secos conservados, sin introducir variedades nuevas. Cantidades sencillas para preparar varias raciones."
+  },
+  "a_k": {
+    "name": "Quinoa con ternera y verduras",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/quinoa-ternera-verduras.jpg",
+    "preparation": "1. Lavar y cocer la quinoa según el envase. 2. Saltear el pimiento y el calabacín con el aceite medido, añadir la ternera en tiras y cocinar; mezclar con la quinoa.",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": "100",
+        "baseCalories": 3.68,
+        "baseProtein": 0.14,
+        "baseCarbs": 0.64,
+        "baseFats": 0.06,
+        "unit": "g",
+        "nutrientSource": "Perfil de ingredientes leído en GitHub: carfor / juadel / ivandt; Quinoa (seca)",
+        "calories": 368,
+        "protein": 14.000000000000002,
+        "carbs": 64,
+        "fats": 6
+      },
+      {
+        "name": "Ternera magra",
+        "quantity": "200",
+        "baseCalories": 1.37,
+        "baseProtein": 0.21,
+        "baseCarbs": 0,
+        "baseFats": 0.055,
+        "unit": "g",
+        "nutrientSource": "Perfil de ingredientes leído en GitHub: carfor / juadel / ivandt; Ternera magra (cruda)",
+        "calories": 274,
+        "protein": 42,
+        "carbs": 0,
+        "fats": 11
+      },
+      {
+        "name": "Pimiento rojo",
+        "quantity": "100",
+        "baseCalories": 0.31,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.042,
+        "baseFats": 0.003,
+        "unit": "g",
+        "nutrientSource": "Perfil de ingredientes leído en GitHub: carfor / juadel / ivandt; Pimiento rojo",
+        "calories": 31,
+        "protein": 1,
+        "carbs": 4.2,
+        "fats": 0.3
+      },
+      {
+        "name": "Calabacín",
+        "quantity": "100",
+        "baseCalories": 0.17,
+        "baseProtein": 0.012,
+        "baseCarbs": 0.021,
+        "baseFats": 0.003,
+        "unit": "g",
+        "nutrientSource": "Perfil de ingredientes leído en GitHub: carfor / juadel / ivandt; Calabacín",
+        "calories": 17,
+        "protein": 1.2,
+        "carbs": 2.1,
+        "fats": 0.3
+      },
+      {
+        "name": "Aceite de oliva virgen extra",
+        "quantity": "10",
+        "baseCalories": 9,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 1,
+        "unit": "g",
+        "nutrientSource": "Perfil de ingredientes leído en GitHub: carfor / juadel / ivandt; Aceite de oliva virgen extra",
+        "calories": 90,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 10
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 12
+    },
+    "calories": 780,
+    "protein": 58.2,
+    "carbs": 70.3,
+    "fats": 27.6
+  },
+  "a_l": {
     "name": "Tortita de arroz con crema de almendra",
     "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/tortita-arroz-crema-almendra.jpg",
-    "calories": 284,
-    "protein": 9,
-    "carbs": 42,
-    "fats": 8,
+    "calories": 276,
+    "protein": 8.1,
+    "carbs": 21.6,
+    "fats": 17.400000000000002,
     "ingredients": [
       {
         "name": "Tortita de arroz",
-        "quantity": "2",
-        "unit": "rebanada",
-        "calories": 216,
-        "protein": 7.199999999999999,
-        "carbs": 40,
-        "fats": 2.4,
-        "baseCalories": 108,
-        "baseProtein": 3.5999999999999996,
-        "baseCarbs": 20,
-        "baseFats": 1.2
+        "quantity": "3",
+        "unit": "ud",
+        "category": "cereals",
+        "calories": 90,
+        "protein": 1.7999999999999998,
+        "carbs": 19.5,
+        "fats": 0.6000000000000001,
+        "baseCalories": 30,
+        "baseProtein": 0.6,
+        "baseCarbs": 6.5,
+        "baseFats": 0.2
       },
       {
         "name": "Crema de almendra 100%",
-        "quantity": "15",
+        "quantity": "30",
         "unit": "g",
-        "calories": 67.5,
-        "protein": 1.5,
-        "carbs": 2.25,
-        "fats": 6,
-        "baseCalories": 4.5,
-        "baseProtein": 0.1,
-        "baseCarbs": 0.15,
-        "baseFats": 0.4
+        "category": "nuts",
+        "calories": 186,
+        "protein": 6.3,
+        "carbs": 2.1,
+        "fats": 16.8,
+        "baseCalories": 6.2,
+        "baseProtein": 0.21,
+        "baseCarbs": 0.07,
+        "baseFats": 0.56
       }
     ],
     "preparation": "1. Untar la crema de almendra sobre la tortita de arroz. 2. Consumir recién preparada para mantener la textura crujiente.",
-    "originalBaseRecipeId": "ext_tortita_de_arroz_con_crema_de_almendra"
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 18
+    }
   },
-  "p3_m0": {
-    "name": "Bol crujiente de yogur proteico, whey y manzana",
-    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/sin-cocina/bol-yogur-proteico-manzana.jpg",
-    "calories": 537,
-    "protein": 89,
-    "carbs": 31,
-    "fats": 6,
+  "a_m": {
+    "name": "Revuelto de Huevos y Claras con Jamón",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682ad5e1e819fcb589a8a30e.png",
+    "calories": 384.5,
+    "protein": 47.3,
+    "carbs": 2.61,
+    "fats": 19.5,
     "ingredients": [
       {
-        "name": "Yogur proteico natural",
-        "quantity": "80",
-        "unit": "g",
-        "calories": 48,
-        "protein": 4,
-        "carbs": 3.2,
-        "fats": 1.6,
-        "baseCalories": 0.6,
-        "baseProtein": 0.05,
-        "baseCarbs": 0.04,
-        "baseFats": 0.02
-      },
-      {
-        "name": "Proteína whey",
-        "quantity": "25",
-        "unit": "g",
-        "calories": 95,
-        "protein": 20,
-        "carbs": 1.25,
-        "fats": 1,
-        "baseCalories": 3.8,
-        "baseProtein": 0.8,
-        "baseCarbs": 0.05,
-        "baseFats": 0.04
-      },
-      {
-        "name": "Cereales integrales altos en proteína listos para comer",
-        "quantity": "80",
-        "unit": "g",
-        "calories": 304,
-        "protein": 64,
-        "carbs": 4,
-        "fats": 3.2,
-        "baseCalories": 3.8,
-        "baseProtein": 0.8,
-        "baseCarbs": 0.05,
-        "baseFats": 0.04
-      },
-      {
-        "name": "Manzana",
-        "quantity": "1",
+        "name": "Huevos",
+        "quantity": "2",
         "unit": "ud",
-        "calories": 90,
-        "protein": 0.75,
-        "carbs": 22.5,
-        "fats": 0.3,
-        "baseCalories": 90,
-        "baseProtein": 0.75,
-        "baseCarbs": 22.5,
-        "baseFats": 0.3
+        "calories": 170.5,
+        "protein": 14.3,
+        "carbs": 1.2100000000000002,
+        "fats": 12.1,
+        "baseCalories": 85.25,
+        "baseProtein": 7.15,
+        "baseCarbs": 0.6050000000000001,
+        "baseFats": 6.05
+      },
+      {
+        "name": "Claras de Huevo",
+        "quantity": "200",
+        "unit": "g",
+        "calories": 104,
+        "protein": 22,
+        "carbs": 1.3999999999999997,
+        "fats": 0.4,
+        "baseCalories": 0.52,
+        "baseProtein": 0.11,
+        "baseCarbs": 0.006999999999999998,
+        "baseFats": 0.002
+      },
+      {
+        "name": "Jamón Serrano",
+        "quantity": "50",
+        "unit": "g",
+        "calories": 110.00000000000001,
+        "protein": 11,
+        "carbs": 0,
+        "fats": 7.000000000000001,
+        "baseCalories": 2.2,
+        "baseProtein": 0.22,
+        "baseCarbs": 0,
+        "baseFats": 0.14
       }
     ],
-    "preparation": "Mezclar el yogur con la whey y añadir los cereales y la manzana en dados. Se prepara en 3 minutos, sin cocinar.",
-    "originalBaseRecipeId": "des_bol_crujiente_de_yogur_proteico_whey_y_manzana"
+    "preparation": "1. Batir los huevos y las claras. 2. Cortar el jamón en taquitos o tiras. 3. Saltear ligeramente el jamón en una sartén con una pizca de aceite (opcional). 4. Verter la mezcla de huevo y remover constantemente a fuego medio-bajo hasta que cuaje al gusto.",
+    "originalBaseRecipeId": "des_revuelto_de_huevos_y_claras_con_jamn",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 43
+    }
   },
-  "p3_m1": {
+  "a_n": {
     "name": "Estofado de Lentejas con Verduras y Costilla",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cf648c174dc51742182c.png",
-    "calories": 465,
-    "protein": 32,
-    "carbs": 43,
-    "fats": 17,
+    "calories": 675.9,
+    "protein": 51.25,
+    "carbs": 33.75,
+    "fats": 35.65,
     "ingredients": [
       {
         "name": "Lentejas Cocidas",
-        "quantity": "150",
+        "quantity": "100",
         "unit": "g",
-        "calories": 195,
-        "protein": 12,
-        "carbs": 33,
-        "fats": 0.75,
+        "calories": 130,
+        "protein": 8,
+        "carbs": 22,
+        "fats": 0.5,
         "baseCalories": 1.3,
         "baseProtein": 0.08,
         "baseCarbs": 0.22,
@@ -817,12 +864,12 @@ const foodDatabase = {
       },
       {
         "name": "Costilla de Cerdo",
-        "quantity": "75",
+        "quantity": "175",
         "unit": "g",
-        "calories": 165,
-        "protein": 16.5,
+        "calories": 385.00000000000006,
+        "protein": 38.5,
         "carbs": 0,
-        "fats": 10.500000000000002,
+        "fats": 24.500000000000004,
         "baseCalories": 2.2,
         "baseProtein": 0.22,
         "baseCarbs": 0,
@@ -843,12 +890,12 @@ const foodDatabase = {
       },
       {
         "name": "Pimiento Rojo",
-        "quantity": "55",
+        "quantity": "75",
         "unit": "g",
-        "calories": 16.5,
-        "protein": 1.1,
-        "carbs": 2.75,
-        "fats": 0.11,
+        "calories": 22.5,
+        "protein": 1.5,
+        "carbs": 3.75,
+        "fats": 0.15,
         "baseCalories": 0.3,
         "baseProtein": 0.02,
         "baseCarbs": 0.05,
@@ -856,12 +903,12 @@ const foodDatabase = {
       },
       {
         "name": "Cebolla",
-        "quantity": "55",
+        "quantity": "75",
         "unit": "g",
-        "calories": 16.5,
-        "protein": 1.1,
-        "carbs": 2.75,
-        "fats": 0.11,
+        "calories": 22.5,
+        "protein": 1.5,
+        "carbs": 3.75,
+        "fats": 0.15,
         "baseCalories": 0.3,
         "baseProtein": 0.02,
         "baseCarbs": 0.05,
@@ -882,37 +929,81 @@ const foodDatabase = {
       },
       {
         "name": "Aceite de Oliva Virgen",
-        "quantity": "5",
+        "quantity": "10",
         "unit": "g",
-        "calories": 44.2,
+        "calories": 88.4,
         "protein": 0,
         "carbs": 0,
-        "fats": 5,
+        "fats": 10,
         "baseCalories": 8.84,
         "baseProtein": 0,
         "baseCarbs": 0,
         "baseFats": 1
+      },
+      {
+        "name": "Agua",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Laurel",
+        "quantity": "1",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Pimentón",
+        "quantity": "1",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
       }
     ],
     "preparation": "1. Sofreír la costilla troceada hasta dorar. 2. Añadir las verduras picadas y pochar. 3. Añadir las lentejas (si son de bote, lavadas; si son secas, remojadas) y cubrir con agua/caldo. 4. Cocer hasta que todo esté tierno. Sazonar con laurel y pimentón.",
-    "originalBaseRecipeId": "cc_estofado_de_lentejas_con_verduras_y_costilla"
+    "originalBaseRecipeId": "cc_estofado_de_lentejas_con_verduras_y_costilla",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 82
+    }
   },
-  "p3_m2": {
+  "a_o": {
     "name": "Estofado de Ternera con Alcachofas y Setas",
     "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cd70f96c9c3ef3256a9c.png",
-    "calories": 416,
-    "protein": 30,
-    "carbs": 18,
-    "fats": 24,
+    "calories": 668.4,
+    "protein": 49.75,
+    "carbs": 25.5,
+    "fats": 39.300000000000004,
     "ingredients": [
       {
         "name": "Ternera para guisar",
-        "quantity": "100",
+        "quantity": "175",
         "unit": "g",
-        "calories": 220.00000000000003,
-        "protein": 22,
+        "calories": 385.00000000000006,
+        "protein": 38.5,
         "carbs": 0,
-        "fats": 14.000000000000002,
+        "fats": 24.500000000000004,
         "baseCalories": 2.2,
         "baseProtein": 0.22,
         "baseCarbs": 0,
@@ -920,12 +1011,12 @@ const foodDatabase = {
       },
       {
         "name": "Alcachofas",
-        "quantity": "75",
+        "quantity": "150",
         "unit": "g",
-        "calories": 22.5,
-        "protein": 1.5,
-        "carbs": 3.75,
-        "fats": 0.15,
+        "calories": 45,
+        "protein": 3,
+        "carbs": 7.5,
+        "fats": 0.3,
         "baseCalories": 0.3,
         "baseProtein": 0.02,
         "baseCarbs": 0.05,
@@ -933,12 +1024,12 @@ const foodDatabase = {
       },
       {
         "name": "Setas",
-        "quantity": "25",
+        "quantity": "100",
         "unit": "g",
-        "calories": 7.5,
-        "protein": 0.5,
-        "carbs": 1.25,
-        "fats": 0.05,
+        "calories": 30,
+        "protein": 2,
+        "carbs": 5,
+        "fats": 0.2,
         "baseCalories": 0.3,
         "baseProtein": 0.02,
         "baseCarbs": 0.05,
@@ -946,12 +1037,12 @@ const foodDatabase = {
       },
       {
         "name": "Cebolla",
-        "quantity": "55",
+        "quantity": "50",
         "unit": "g",
-        "calories": 16.5,
-        "protein": 1.1,
-        "carbs": 2.75,
-        "fats": 0.11,
+        "calories": 15,
+        "protein": 1,
+        "carbs": 2.5,
+        "fats": 0.1,
         "baseCalories": 0.3,
         "baseProtein": 0.02,
         "baseCarbs": 0.05,
@@ -985,12 +1076,12 @@ const foodDatabase = {
       },
       {
         "name": "Aceite de Oliva Virgen",
-        "quantity": "5",
+        "quantity": "10",
         "unit": "g",
-        "calories": 44.2,
+        "calories": 88.4,
         "protein": 0,
         "carbs": 0,
-        "fats": 5,
+        "fats": 10,
         "baseCalories": 8.84,
         "baseProtein": 0,
         "baseCarbs": 0,
@@ -998,137 +1089,209 @@ const foodDatabase = {
       }
     ],
     "preparation": "1. Salpimentar y sellar la ternera en una olla. Reservar. 2. En el mismo aceite, sofreír cebolla y ajo. 3. Añadir las setas y alcachofas (limpias). 4. Reincorporar la carne, cubrir con caldo y cocer a fuego lento hasta que la carne esté tierna (aprox 45-60 min).",
-    "originalBaseRecipeId": "cc_estofado_de_ternera_con_alcachofas_y_setas"
+    "originalBaseRecipeId": "cc_estofado_de_ternera_con_alcachofas_y_setas",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 81
+    }
   },
-  "p3_m3": {
-    "name": "Onza de Chocolate 85%",
-    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b51011eba487f7273f1096.png",
-    "calories": 550,
-    "protein": 6,
-    "carbs": 30,
-    "fats": 40,
+  "a_p": {
+    "name": "Fruta Densa (Plátano, Manzana, Pera)",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682afe4bb91eb325b93d4a82.png",
+    "preparation": "1. Seleccionar la fruta densa de preferencia. 2. Para plátanos: pelar la piel y consumir directamente. 3. Para manzanas o peras: lavar bien la fruta. Se puede consumir con piel o pelada.",
     "ingredients": [
       {
-        "name": "Chocolate 85%",
-        "quantity": "100",
+        "name": "Pera",
+        "quantity": "150",
         "unit": "g",
-        "calories": 550,
-        "protein": 6,
-        "carbs": 30,
-        "fats": 40,
-        "baseCalories": 5.5,
-        "baseProtein": 0.06,
-        "baseCarbs": 0.3,
-        "baseFats": 0.4
+        "baseCalories": 0.49,
+        "baseProtein": 0.004,
+        "baseCarbs": 0.106,
+        "baseFats": 0,
+        "nutrientSource": "https://fen.org.es/MercadoAlimentosFEN/pdfs/pera.pdf",
+        "calories": 73.5,
+        "protein": 0.6,
+        "carbs": 15.9,
+        "fats": 0
       }
     ],
-    "preparation": "Consumir directamente.",
-    "originalBaseRecipeId": "ext_onza_de_chocolate_85"
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 124
+    },
+    "calories": 73.5,
+    "protein": 0.6,
+    "carbs": 15.9,
+    "fats": 0
+  },
+  "a_q": {
+    "name": "Crema de Cacahuete",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68ee03e1c8952ccb30699d34.png",
+    "preparation": "Untar sobre tostadas, añadir a batidos o consumir directamente.",
+    "ingredients": [
+      {
+        "name": "Crema de Cacahuete",
+        "quantity": "30",
+        "baseCalories": 5.88,
+        "baseProtein": 0.25,
+        "baseCarbs": 0.2,
+        "baseFats": 0.5,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Crema de Cacahuete 100%",
+        "calories": 176.4,
+        "protein": 7.5,
+        "carbs": 6,
+        "fats": 15
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 146
+    },
+    "calories": 176.4,
+    "protein": 7.5,
+    "carbs": 6,
+    "fats": 15
+  },
+  "a_r": {
+    "name": "Fiambre de Pavo/Pollo",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/68f27f364c291a8923682d43.png",
+    "calories": 63,
+    "protein": 13.2,
+    "carbs": 0.8999999999999999,
+    "fats": 0.8999999999999999,
+    "ingredients": [
+      {
+        "name": "Lonchas de pechuga de pavo alta en carne",
+        "quantity": "60",
+        "unit": "g",
+        "category": "poultry",
+        "calories": 63,
+        "protein": 13.2,
+        "carbs": 0.8999999999999999,
+        "fats": 0.8999999999999999,
+        "baseCalories": 1.05,
+        "baseProtein": 0.22,
+        "baseCarbs": 0.015,
+        "baseFats": 0.015
+      }
+    ],
+    "preparation": "Servir las lonchas directamente o añadir a ensaladas y bocadillos.",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "row": 116
+    }
   }
 };
 const dailyMenus = [
   {
     "name": "Entreno 1",
     "targetMacros": {
-      "calories": 2050,
-      "protein": 140,
-      "carbs": 225
+      "calories": 1870,
+      "protein": 137,
+      "carbs": 169
     },
     "baselineTotals": {
-      "calories": 2185,
-      "protein": 141,
-      "carbs": 225,
-      "fats": 77
+      "calories": 1870.05,
+      "protein": 136.65,
+      "carbs": 169.29999999999998,
+      "fats": 69.55
     },
     "desayuno": [
-      "p0_m0"
+      "a_a"
     ],
     "comida": [
-      "p0_m1"
+      "a_b"
     ],
     "cena": [
-      "p0_m2"
+      "a_c"
     ],
     "extra": [
-      "p0_m3"
+      "a_d"
     ]
   },
   {
     "name": "Libre 1",
     "targetMacros": {
-      "calories": 2100,
-      "protein": 140,
-      "carbs": 235
+      "calories": 1832,
+      "protein": 138,
+      "carbs": 72
     },
     "baselineTotals": {
-      "calories": 2601,
-      "protein": 140,
-      "carbs": 235,
-      "fats": 113
+      "calories": 1832.1,
+      "protein": 137.775,
+      "carbs": 71.875,
+      "fats": 108.65
     },
     "desayuno": [
-      "p1_m0"
+      "a_e"
     ],
     "comida": [
-      "p1_m1"
+      "a_f"
     ],
     "cena": [
-      "p1_m2"
+      "a_g"
     ],
     "extra": [
-      "p1_m3"
+      "a_h",
+      "a_r"
     ]
   },
   {
     "name": "Entreno 2",
     "targetMacros": {
-      "calories": 1900,
-      "protein": 140,
-      "carbs": 195
+      "calories": 2102,
+      "protein": 158,
+      "carbs": 183
     },
     "baselineTotals": {
-      "calories": 1966,
-      "protein": 140,
-      "carbs": 194,
-      "fats": 67
+      "calories": 2102.4,
+      "protein": 158.225,
+      "carbs": 182.95,
+      "fats": 76.415
     },
     "desayuno": [
-      "p2_m0"
+      "a_i"
     ],
     "comida": [
-      "p2_m1"
+      "a_j"
     ],
     "cena": [
-      "p2_m2"
+      "a_k"
     ],
     "extra": [
-      "p2_m3"
+      "a_l"
     ]
   },
   {
     "name": "Libre 2",
     "targetMacros": {
-      "calories": 1900,
-      "protein": 140,
-      "carbs": 195
+      "calories": 1979,
+      "protein": 156,
+      "carbs": 84
     },
     "baselineTotals": {
-      "calories": 2135,
-      "protein": 141,
-      "carbs": 194,
-      "fats": 83
+      "calories": 1978.7000000000003,
+      "protein": 156.4,
+      "carbs": 83.76,
+      "fats": 109.45
     },
     "desayuno": [
-      "p3_m0"
+      "a_m"
     ],
     "comida": [
-      "p3_m1"
+      "a_n"
     ],
     "cena": [
-      "p3_m2"
+      "a_o"
     ],
     "extra": [
-      "p3_m3"
+      "a_p",
+      "a_q"
     ]
   }
 ];
