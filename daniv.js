@@ -1748,6 +1748,526 @@ const foodDatabase = {
     "protein": 23.264999999999997,
     "carbs": 0,
     "fats": 15.84
+  },
+  "invierno_0": {
+    "name": "Tortilla de claras, champiñones y queso de cabra",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/tortilla-claras-champinones-cabra.jpg",
+    "preparation": "1. Saltear champiñones y espinacas con el aceite medido. 2. Añadir las claras y cocinar hasta cuajar por completo. 3. Repartir el queso de cabra, doblar la tortilla y servir.",
+    "calories": 364.65,
+    "protein": 33.85,
+    "carbs": 7.2775,
+    "fats": 22.2975,
+    "ingredients": [
+      {
+        "name": "Claras de huevo",
+        "quantity": "175",
+        "unit": "g",
+        "calories": 91,
+        "protein": 19.075,
+        "carbs": 1.2775,
+        "fats": 0.2975,
+        "baseCalories": 0.52,
+        "baseProtein": 0.109,
+        "baseCarbs": 0.0073,
+        "baseFats": 0.0017
+      },
+      {
+        "name": "Champiñones",
+        "quantity": "150",
+        "unit": "g",
+        "calories": 33,
+        "protein": 4.5,
+        "carbs": 4.5,
+        "fats": 0.45,
+        "baseCalories": 0.22,
+        "baseProtein": 0.03,
+        "baseCarbs": 0.03,
+        "baseFats": 0.003
+      },
+      {
+        "name": "Espinacas",
+        "quantity": "75",
+        "unit": "g",
+        "calories": 17.25,
+        "protein": 2.175,
+        "carbs": 1.05,
+        "fats": 0.3,
+        "baseCalories": 0.23,
+        "baseProtein": 0.029,
+        "baseCarbs": 0.014,
+        "baseFats": 0.004
+      },
+      {
+        "name": "Queso de cabra",
+        "quantity": "45",
+        "unit": "g",
+        "calories": 135,
+        "protein": 8.1,
+        "carbs": 0.45,
+        "fats": 11.25,
+        "baseCalories": 3,
+        "baseProtein": 0.18,
+        "baseCarbs": 0.01,
+        "baseFats": 0.25
+      },
+      {
+        "name": "Aceite de oliva virgen extra",
+        "quantity": "10",
+        "unit": "g",
+        "calories": 88.4,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 10,
+        "baseCalories": 8.84,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 1
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Tortilla de claras, champiñones y queso de cabra"
+    }
+  },
+  "invierno_1": {
+    "name": "Estofado de Lentejas con Verduras y Costilla",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cf648c174dc51742182c.png",
+    "ingredients": [
+      {
+        "name": "Lentejas Cocidas",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 1.3,
+        "baseProtein": 0.08,
+        "baseCarbs": 0.22,
+        "baseFats": 0.005,
+        "calories": 260,
+        "protein": 16,
+        "carbs": 44,
+        "fats": 1
+      },
+      {
+        "name": "Costilla de Cerdo",
+        "quantity": "150",
+        "unit": "g",
+        "baseCalories": 2.2,
+        "baseProtein": 0.22,
+        "baseCarbs": 0,
+        "baseFats": 0.14,
+        "calories": 330,
+        "protein": 33,
+        "carbs": 0,
+        "fats": 21,
+        "weighing": "En crudo, parte comestible sin hueso"
+      },
+      {
+        "name": "Zanahoria",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "calories": 22.5,
+        "protein": 1.5,
+        "carbs": 3.75,
+        "fats": 0.15
+      },
+      {
+        "name": "Pimiento Rojo",
+        "quantity": "75",
+        "unit": "g",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "calories": 22.5,
+        "protein": 1.5,
+        "carbs": 3.75,
+        "fats": 0.15
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "50",
+        "unit": "g",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "calories": 15,
+        "protein": 1,
+        "carbs": 2.5,
+        "fats": 0.1
+      },
+      {
+        "name": "Ajo",
+        "quantity": "5",
+        "unit": "g",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "calories": 1.5,
+        "protein": 0.1,
+        "carbs": 0.25,
+        "fats": 0.01
+      },
+      {
+        "name": "Agua",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Laurel",
+        "quantity": "1",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Pimentón",
+        "quantity": "1",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "unit": "g",
+        "baseCalories": 8.99,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0.999,
+        "nutritionReference": "Base AOVE del plan verificado: 899 kcal/100 g",
+        "calories": 89.9,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 9.99
+      }
+    ],
+    "preparation": "1. Sofreír la costilla troceada hasta dorar. 2. Añadir las verduras picadas y pochar. 3. Añadir las lentejas (si son de bote, lavadas; si son secas, remojadas) y cubrir con agua/caldo. 4. Cocer hasta que todo esté tierno. Sazonar con laurel y pimentón.",
+    "calories": 741.4,
+    "protein": 53.1,
+    "carbs": 54.25,
+    "fats": 32.4,
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Estofado de Lentejas con Verduras y Costilla"
+    }
+  },
+  "invierno_2": {
+    "name": "Boniato asado con ensalada de tomate",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/684efcd1f6c48df26aa5ba5b.png",
+    "preparation": "1. Precalentar el horno a 200°C (390°F). Lavar bien el boniato, pincharlo varias veces con un tenedor para que no reviente durante la cocción. 2. Asar el boniato entero directamente sobre la rejilla del horno o en una bandeja durante 45-60 minutos, o hasta que esté tierno al pincharlo. 3. Mientras se asa el boniato, preparar la ensalada: lavar y cortar el tomate en dados pequeños. Picar la cebolla y el ajo muy finamente. 4. En un bol, mezclar el tomate, la cebolla y el ajo. Aliñar con aceite de oliva virgen extra, vinagre y sal al gusto. 5. Una vez el boniato esté asado y tierno, sacarlo del horno, dejarlo templar unos minutos, y luego abrirlo por la mitad a lo largo. Servirlo caliente o templado, acompañado de la ensalada de tomate.",
+    "ingredients": [
+      {
+        "name": "Boniato",
+        "quantity": "250",
+        "baseCalories": 0.86,
+        "baseProtein": 0.016,
+        "baseCarbs": 0.201,
+        "baseFats": 0.001,
+        "unit": "g",
+        "nutrientSource": "GitHub: juadel / ivandt / framoh, lectura 30-11-2026",
+        "calories": 215,
+        "protein": 4,
+        "carbs": 50.25,
+        "fats": 0.25
+      },
+      {
+        "name": "Tomate",
+        "quantity": "125",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Tomate",
+        "calories": 37.5,
+        "protein": 2.5,
+        "carbs": 6.25,
+        "fats": 0.25
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "40",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Cebolla",
+        "calories": 12,
+        "protein": 0.8,
+        "carbs": 2,
+        "fats": 0.08
+      },
+      {
+        "name": "Ajo",
+        "quantity": "4",
+        "baseCalories": 1.49,
+        "baseProtein": 0.0636,
+        "baseCarbs": 0.3306,
+        "baseFats": 0.005,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Ajo",
+        "calories": 5.96,
+        "protein": 0.2544,
+        "carbs": 1.3224,
+        "fats": 0.02
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "baseCalories": 8.84,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 1,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Aceite de Oliva Virgen Extra",
+        "calories": 88.4,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 10
+      },
+      {
+        "name": "Vinagre de vino tinto",
+        "quantity": "5",
+        "baseCalories": 0.19,
+        "baseProtein": 0.0004,
+        "baseCarbs": 0.0027,
+        "baseFats": 0,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Vinagre de vino tinto",
+        "calories": 0.95,
+        "protein": 0.002,
+        "carbs": 0.0135,
+        "fats": 0
+      },
+      {
+        "name": "Sal",
+        "quantity": "1",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Sal",
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Boniato asado con ensalada de tomate"
+    },
+    "calories": 359.81,
+    "protein": 7.5564,
+    "carbs": 59.8359,
+    "fats": 10.6
+  },
+  "invierno_3": {
+    "name": "Merluza a la Plancha",
+    "image": "https://assets.cdn.filesafe.space/dikOTQ4DE3OClw85d5oB/media/69b66b6dad027629d2f1e944.png",
+    "preparation": "1. Sazonar los filetes o rodajas de merluza con sal, pimienta y opcionalmente un poco de ajo en polvo o perejil picado. 2. Calentar una plancha o sartén antiadherente a fuego medio-alto con un chorrito de aceite de oliva virgen extra. 3. Cuando el aceite esté caliente, colocar la merluza en la plancha. Cocinar durante unos 3-5 minutos por cada lado, dependiendo del grosor del pescado, hasta que esté opaca, bien cocida por dentro y se desmenuce fácilmente con un tenedor. 4. Servir inmediatamente, opcionalmente con un chorrito de zumo de limón fresco por encima.",
+    "ingredients": [
+      {
+        "name": "Filete de Merluza",
+        "quantity": "200",
+        "baseCalories": 0.8,
+        "baseProtein": 0.149,
+        "baseCarbs": 0,
+        "baseFats": 0.023,
+        "unit": "g",
+        "nutrientSource": "https://dev.pescanova.es/tienda/pescados/merluza/filetes-de-merluza-400g/",
+        "calories": 160,
+        "protein": 29.8,
+        "carbs": 0,
+        "fats": 4.6
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "10",
+        "baseCalories": 8.84,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 1,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Aceite de Oliva Virgen Extra",
+        "calories": 88.4,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 10
+      },
+      {
+        "name": "Sal",
+        "quantity": "1",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Sal",
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Pimienta Negra",
+        "quantity": "0.5",
+        "baseCalories": 2.51,
+        "baseProtein": 0.1039,
+        "baseCarbs": 0.6395000000000001,
+        "baseFats": 0.0326,
+        "unit": "g",
+        "nutrientSource": "GitHub raugar/juadel/ivandt; Pimienta Negra",
+        "calories": 1.255,
+        "protein": 0.05195,
+        "carbs": 0.31975,
+        "fats": 0.0163
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Merluza a la Plancha"
+    },
+    "calories": 249.655,
+    "protein": 29.852,
+    "carbs": 0.3198,
+    "fats": 14.6163
+  },
+  "invierno_4": {
+    "name": "Pudding de chía alto en proteína",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687d043e9b0c67b6db9b08b8.png",
+    "preparation": "1. Mezclar las semillas de chía, la leche (o bebida vegetal) y la proteína en polvo en un recipiente. 2. Remover bien y dejar reposar en la nevara durante al menos 4 horas o toda la noche. 3. Servir frío, opcionalmente con fruta o frutos secos.",
+    "ingredients": [
+      {
+        "name": "Semillas de Chía",
+        "quantity": "20",
+        "unit": "g",
+        "baseCalories": 4.86,
+        "baseProtein": 0.1654,
+        "baseCarbs": 0.0772,
+        "baseFats": 0.3074,
+        "baseFiber": 0.344,
+        "nutrientSource": "USDA SR28 NDB12006; CH disponibles =42.12−34.4 g fibra por 100g",
+        "calories": 97.2,
+        "protein": 3.308,
+        "carbs": 1.544,
+        "fats": 6.148
+      },
+      {
+        "name": "Leche",
+        "quantity": "250",
+        "unit": "ml",
+        "baseCalories": 0.46,
+        "baseProtein": 0.035,
+        "baseCarbs": 0.047,
+        "baseFats": 0.017,
+        "nutrientSource": "CoFID 2021 12-313 · Milk, semi-skimmed, pasteurised, average",
+        "weighing": "crudo, parte comestible",
+        "calories": 115,
+        "protein": 8.75,
+        "carbs": 11.75,
+        "fats": 4.25
+      },
+      {
+        "name": "Proteína en Polvo",
+        "quantity": "25",
+        "unit": "g",
+        "baseCalories": 3.8,
+        "baseProtein": 0.8,
+        "baseCarbs": 0.05,
+        "baseFats": 0.04,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 95,
+        "protein": 20,
+        "carbs": 1.25,
+        "fats": 1
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Pudding de chía alto en proteína"
+    },
+    "calories": 307.2,
+    "protein": 32.058,
+    "carbs": 14.544,
+    "fats": 11.398
+  },
+  "invierno_5": {
+    "name": "Tortita de arroz con crema de almendra",
+    "image": "https://raw.githubusercontent.com/hombresenforma/ivan-diet/main/assets/ivandt/dias-4-7/tortita-arroz-crema-almendra.jpg",
+    "calories": 276,
+    "protein": 8.1,
+    "carbs": 21.6,
+    "fats": 17.4,
+    "ingredients": [
+      {
+        "name": "Tortita de arroz",
+        "quantity": "3",
+        "unit": "ud",
+        "category": "cereals",
+        "calories": 90,
+        "protein": 1.8,
+        "carbs": 19.5,
+        "fats": 0.6,
+        "baseCalories": 30,
+        "baseProtein": 0.6,
+        "baseCarbs": 6.5,
+        "baseFats": 0.2
+      },
+      {
+        "name": "Crema de almendra 100%",
+        "quantity": "30",
+        "unit": "g",
+        "category": "nuts",
+        "calories": 186,
+        "protein": 6.3,
+        "carbs": 2.1,
+        "fats": 16.8,
+        "baseCalories": 6.2,
+        "baseProtein": 0.21,
+        "baseCarbs": 0.07,
+        "baseFats": 0.56
+      }
+    ],
+    "preparation": "1. Untar la crema de almendra sobre la tortita de arroz. 2. Consumir recién preparada para mantener la textura crujiente.",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Tortita de arroz con crema de almendra"
+    }
   }
 };
 
@@ -1870,5 +2390,34 @@ const dailyMenus = [
       "nov23_d3_m2",
       "nov23_d3_m3"
     ]
+  },
+  {
+    "name": "Invierno",
+    "targetMacros": {
+      "calories": 2300,
+      "protein": 165,
+      "carbs": 158,
+      "fats": 109
+    },
+    "desayuno": [
+      "invierno_0"
+    ],
+    "comida": [
+      "invierno_1"
+    ],
+    "cena": [
+      "invierno_2",
+      "invierno_3"
+    ],
+    "extra": [
+      "invierno_4",
+      "invierno_5"
+    ],
+    "baselineTotals": {
+      "calories": 2298.715,
+      "protein": 164.5164,
+      "carbs": 157.8272,
+      "fats": 108.7118
+    }
   }
 ];
