@@ -1174,6 +1174,408 @@ const foodDatabase = {
     "protein": 60.425000000000004,
     "carbs": 6.550000000000001,
     "fats": 13.729999999999999
+  },
+  "invierno_desayuno": {
+    "name": "Tortitas de Avena con Frutos Rojos",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/682ad5d9e819fce58fa8a30c.png",
+    "calories": 393.65,
+    "protein": 31.325,
+    "carbs": 48.995,
+    "fats": 8.428,
+    "ingredients": [
+      {
+        "name": "Harina de Avena",
+        "quantity": "45",
+        "unit": "g",
+        "calories": 164.25,
+        "protein": 5.4,
+        "carbs": 33.75,
+        "fats": 0.9,
+        "baseCalories": 3.65,
+        "baseProtein": 0.12,
+        "baseCarbs": 0.75,
+        "baseFats": 0.02,
+        "category": "grain_carb_dry"
+      },
+      {
+        "name": "Claras de Huevo",
+        "quantity": "150",
+        "unit": "g",
+        "calories": 78,
+        "protein": 16.5,
+        "carbs": 1,
+        "fats": 0.333,
+        "baseCalories": 0.52,
+        "baseProtein": 0.11,
+        "baseCarbs": 0.006666666666666666,
+        "baseFats": 0.0022222222222222222,
+        "category": "egg_whites"
+      },
+      {
+        "name": "Huevo",
+        "quantity": "1",
+        "unit": "ud",
+        "calories": 85.3,
+        "protein": 7.2,
+        "carbs": 0.6,
+        "fats": 6.1,
+        "baseCalories": 85.3,
+        "baseProtein": 7.2,
+        "baseCarbs": 0.6,
+        "baseFats": 6.1,
+        "category": "egg"
+      },
+      {
+        "name": "Frutos Rojos",
+        "quantity": "100",
+        "unit": "g",
+        "calories": 50,
+        "protein": 1,
+        "carbs": 12,
+        "fats": 0.5,
+        "baseCalories": 0.5,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.12,
+        "baseFats": 0.005,
+        "category": "berries"
+      },
+      {
+        "name": "Leche",
+        "quantity": "35",
+        "unit": "ml",
+        "baseCalories": 0.46,
+        "baseProtein": 0.035,
+        "baseCarbs": 0.047,
+        "baseFats": 0.017,
+        "nutrientSource": "CoFID 2021 12-313 · Milk, semi-skimmed, pasteurised, average",
+        "weighing": "crudo, parte comestible",
+        "calories": 16.1,
+        "protein": 1.225,
+        "carbs": 1.645,
+        "fats": 0.595
+      }
+    ],
+    "preparation": "1. Mezclar la harina de avena, claras de huevo, y huevo entero (si se usa) con un poco de leche o bebida vegetal hasta obtener una masa homogénea. 2. Cocinar las tortitas en una sartén antiadherente caliente por ambos lados hasta que estén doradas. 3. Servir con los frutos rojos por encima.",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Tortitas de Avena con Frutos Rojos"
+    }
+  },
+  "invierno_comida": {
+    "name": "Estofado de Lentejas con Verduras y Costilla",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cf648c174dc51742182c.png",
+    "ingredients": [
+      {
+        "name": "Lentejas Cocidas",
+        "quantity": "175",
+        "unit": "g",
+        "baseCalories": 1.3,
+        "baseProtein": 0.08,
+        "baseCarbs": 0.22,
+        "baseFats": 0.005,
+        "calories": 227.5,
+        "protein": 14,
+        "carbs": 38.5,
+        "fats": 0.875
+      },
+      {
+        "name": "Costilla de Cerdo",
+        "quantity": "125",
+        "unit": "g",
+        "baseCalories": 2.2,
+        "baseProtein": 0.22,
+        "baseCarbs": 0,
+        "baseFats": 0.14,
+        "calories": 275,
+        "protein": 27.5,
+        "carbs": 0,
+        "fats": 17.5,
+        "weighing": "En crudo, parte comestible sin hueso"
+      },
+      {
+        "name": "Zanahoria",
+        "quantity": "100",
+        "unit": "g",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "calories": 30,
+        "protein": 2,
+        "carbs": 5,
+        "fats": 0.2
+      },
+      {
+        "name": "Pimiento Rojo",
+        "quantity": "100",
+        "unit": "g",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "calories": 30,
+        "protein": 2,
+        "carbs": 5,
+        "fats": 0.2
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "50",
+        "unit": "g",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "calories": 15,
+        "protein": 1,
+        "carbs": 2.5,
+        "fats": 0.1
+      },
+      {
+        "name": "Ajo",
+        "quantity": "5",
+        "unit": "g",
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "calories": 1.5,
+        "protein": 0.1,
+        "carbs": 0.25,
+        "fats": 0.01
+      },
+      {
+        "name": "Agua",
+        "quantity": "200",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Laurel",
+        "quantity": "1",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Pimentón",
+        "quantity": "1",
+        "unit": "g",
+        "baseCalories": 0,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0,
+        "calories": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 0
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "5",
+        "unit": "g",
+        "baseCalories": 8.99,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0.999,
+        "nutritionReference": "Base AOVE del plan verificado: 899 kcal/100 g",
+        "calories": 44.95,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 4.995
+      }
+    ],
+    "preparation": "1. Sofreír la costilla troceada hasta dorar. 2. Añadir las verduras picadas y pochar. 3. Añadir las lentejas (si son de bote, lavadas; si son secas, remojadas) y cubrir con agua/caldo. 4. Cocer hasta que todo esté tierno. Sazonar con laurel y pimentón.",
+    "calories": 623.95,
+    "protein": 46.6,
+    "carbs": 51.25,
+    "fats": 23.88,
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Estofado de Lentejas con Verduras y Costilla"
+    }
+  },
+  "invierno_cena": {
+    "name": "Berenjenas Rellenas de Pavo al Horno",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/6922cdf6e7de6638e2767e27.png",
+    "calories": 446.95,
+    "protein": 58.8,
+    "carbs": 14.7,
+    "fats": 14.995,
+    "ingredients": [
+      {
+        "name": "Berenjena",
+        "quantity": "200",
+        "unit": "g",
+        "calories": 30,
+        "protein": 1.8,
+        "carbs": 4.4,
+        "fats": 0.8,
+        "baseCalories": 0.15,
+        "baseProtein": 0.009000000000000001,
+        "baseCarbs": 0.022000000000000002,
+        "baseFats": 0.004,
+        "category": "default_veg",
+        "nutritionReference": "CoFID 2021 13-161 Aubergine, raw"
+      },
+      {
+        "name": "Carne Picada de Pavo",
+        "quantity": "175",
+        "unit": "g",
+        "calories": 280,
+        "protein": 49,
+        "carbs": 0,
+        "fats": 7,
+        "baseCalories": 1.6,
+        "baseProtein": 0.28,
+        "baseCarbs": 0,
+        "baseFats": 0.04,
+        "category": "lean_protein",
+        "nutritionReference": "Base del plan vigente del cliente; confirmar etiqueta de la marca. "
+      },
+      {
+        "name": "Cebolla",
+        "quantity": "60",
+        "unit": "g",
+        "calories": 21,
+        "protein": 0.6,
+        "carbs": 4.8,
+        "fats": 0.06,
+        "baseCalories": 0.35,
+        "baseProtein": 0.01,
+        "baseCarbs": 0.08,
+        "baseFats": 0.001,
+        "category": "default_veg",
+        "nutritionReference": "CoFID 2021 13-499 Onions, raw"
+      },
+      {
+        "name": "Tomate Frito",
+        "quantity": "70",
+        "unit": "g",
+        "calories": 21,
+        "protein": 1.4,
+        "carbs": 3.5,
+        "fats": 0.14,
+        "baseCalories": 0.3,
+        "baseProtein": 0.02,
+        "baseCarbs": 0.05,
+        "baseFats": 0.002,
+        "category": "default_veg",
+        "nutritionReference": "Base del plan vigente del cliente; confirmar etiqueta de la marca. "
+      },
+      {
+        "name": "Queso Havarti Light",
+        "quantity": "50",
+        "unit": "g",
+        "calories": 50,
+        "protein": 6,
+        "carbs": 2,
+        "fats": 2,
+        "baseCalories": 1,
+        "baseProtein": 0.12,
+        "baseCarbs": 0.04,
+        "baseFats": 0.04,
+        "category": "light_cheese",
+        "nutritionReference": "Base del plan vigente del cliente; confirmar etiqueta de la marca. "
+      },
+      {
+        "name": "Aceite de Oliva Virgen Extra",
+        "quantity": "5",
+        "unit": "g",
+        "baseCalories": 8.99,
+        "baseProtein": 0,
+        "baseCarbs": 0,
+        "baseFats": 0.999,
+        "nutritionReference": "Base AOVE del plan verificado: 899 kcal/100 g",
+        "calories": 44.95,
+        "protein": 0,
+        "carbs": 0,
+        "fats": 4.995
+      }
+    ],
+    "preparation": "1. Asar las berenjenas partidas por la mitad. Vaciar la carne. 2. Sofreír cebolla y carne de pavo. Añadir la carne de berenjena picada y tomate. 3. Rellenar las pieles, cubrir con queso y gratinar.",
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Berenjenas Rellenas de Pavo al Horno"
+    },
+    "notes": "Pesos: pasta, patata y verduras en crudo; pollo y pavo según el perfil de ración cocinada del plan vigente. Fruta y frutos secos conservados, sin introducir variedades nuevas. Cantidades sencillas para preparar varias raciones."
+  },
+  "invierno_extra": {
+    "name": "Pudding de chía alto en proteína",
+    "image": "https://storage.googleapis.com/msgsndr/dikOTQ4DE3OClw85d5oB/media/687d043e9b0c67b6db9b08b8.png",
+    "preparation": "1. Mezclar las semillas de chía, la leche (o bebida vegetal) y la proteína en polvo en un recipiente. 2. Remover bien y dejar reposar en la nevara durante al menos 4 horas o toda la noche. 3. Servir frío, opcionalmente con fruta o frutos secos.",
+    "ingredients": [
+      {
+        "name": "Semillas de Chía",
+        "quantity": "15",
+        "unit": "g",
+        "baseCalories": 4.86,
+        "baseProtein": 0.1654,
+        "baseCarbs": 0.0772,
+        "baseFats": 0.3074,
+        "baseFiber": 0.344,
+        "nutrientSource": "USDA SR28 NDB12006; CH disponibles =42.12−34.4 g fibra por 100g",
+        "calories": 72.9,
+        "protein": 2.481,
+        "carbs": 1.158,
+        "fats": 4.611
+      },
+      {
+        "name": "Leche",
+        "quantity": "200",
+        "unit": "ml",
+        "baseCalories": 0.46,
+        "baseProtein": 0.035,
+        "baseCarbs": 0.047,
+        "baseFats": 0.017,
+        "nutrientSource": "CoFID 2021 12-313 · Milk, semi-skimmed, pasteurised, average",
+        "weighing": "crudo, parte comestible",
+        "calories": 92,
+        "protein": 7,
+        "carbs": 9.4,
+        "fats": 3.4
+      },
+      {
+        "name": "Proteína en Polvo",
+        "quantity": "20",
+        "unit": "g",
+        "baseCalories": 3.8,
+        "baseProtein": 0.8,
+        "baseCarbs": 0.05,
+        "baseFats": 0.04,
+        "nutrientSource": "GitHub marc-juadel.js · consulta 07/12/2026",
+        "weighing": "crudo/seco; lácteos y conservas listos para consumir",
+        "calories": 76,
+        "protein": 16,
+        "carbs": 1,
+        "fats": 0.8
+      }
+    ],
+    "canonicalRecipe": {
+      "spreadsheetId": "1mOofR4T4__X4yXdUmVPPtI5lFyrOyB1UkbkBC8GUUv8",
+      "sheet": "NUTR_DATA",
+      "name": "Pudding de chía alto en proteína"
+    },
+    "calories": 240.9,
+    "protein": 25.481,
+    "carbs": 11.558,
+    "fats": 8.811
   }
 };
 const dailyMenus = [
@@ -1283,6 +1685,32 @@ const dailyMenus = [
       "protein": 151.825,
       "carbs": 68.95,
       "fats": 67.555
+    }
+  },
+  {
+    "name": "Invierno",
+    "targetMacros": {
+      "calories": 1700,
+      "protein": 160,
+      "carbs": 135
+    },
+    "desayuno": [
+      "invierno_desayuno"
+    ],
+    "comida": [
+      "invierno_comida"
+    ],
+    "cena": [
+      "invierno_cena"
+    ],
+    "extra": [
+      "invierno_extra"
+    ],
+    "baselineTotals": {
+      "calories": 1705.45,
+      "protein": 162.206,
+      "carbs": 126.503,
+      "fats": 56.114
     }
   }
 ];
